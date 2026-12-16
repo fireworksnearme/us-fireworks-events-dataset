@@ -4,7 +4,29 @@
 
 **[Browse all Oregon fireworks →](https://fireworksnearme.top/en/us/or/fireworks)**
 
-1 verified event · Last updated: 2026-11-24
+2 verified events · Last updated: 2026-12-16
+
+---
+
+## Portland New Year’s Eve Drone Shows at Pioneer Courthouse Square
+
+| Field | Value |
+|---|---|
+| Date | December 31, 2026 at 8:00 PM PST |
+| Ends | January 1, 2027 at 12:30 AM PST |
+| Venue | Pioneer Courthouse Square |
+| Address | 701 SW 6th Ave., Portland, OR 97204 |
+| Free | Yes |
+| Status | Confirmed |
+| Coordinates | 45.5189007, -122.6792966 |
+
+**Viewing tips:**
+- Two drone shows means a family-friendly 9 PM option and a 11:50 PM countdown option from the same square.
+- The Square is open air and the drone displays are weather dependent — the city notes the shows depend on conditions.
+
+**[Full details & viewing guide →](https://fireworksnearme.top/en/us/or/portland/fireworks)**
+**[This event →](https://fireworksnearme.top/en/events/portland-pioneer-square-new-year-2027)**
+**[Official page →](https://www.thesquarepdx.org/event/new-years-eve-downtown-presented-by-boeing-live-drones-dancing-and-fun-in-the-square/)**
 
 ---
 

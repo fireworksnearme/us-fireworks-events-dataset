@@ -4,7 +4,7 @@
 
 **[Browse all Arizona fireworks →](https://fireworksnearme.top/en/us/az/fireworks)**
 
-3 verified events · Last updated: 2026-11-24
+3 verified events · Last updated: 2026-12-16
 
 ---
 

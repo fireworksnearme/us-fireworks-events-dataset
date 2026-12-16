@@ -4,7 +4,7 @@
 
 **[Browse all Tennessee fireworks →](https://fireworksnearme.top/en/us/tn/fireworks)**
 
-3 verified events · Last updated: 2026-11-24
+3 verified events · Last updated: 2026-12-16
 
 ---
 
@@ -12,7 +12,7 @@
 
 | Field | Value |
 |---|---|
-| Date | December 31, 2026 at 5:00 PM CST |
+| Date | December 31, 2026 at 5:30 PM CST |
 
 | Venue | Bicentennial Capitol Mall State Park |
 | Address | 600 James Robertson Pkwy, Nashville, TN 37243 |

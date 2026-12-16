@@ -4,7 +4,29 @@
 
 **[Browse all Colorado fireworks →](https://fireworksnearme.top/en/us/co/fireworks)**
 
-4 verified events · Last updated: 2026-11-24
+5 verified events · Last updated: 2026-12-16
+
+---
+
+## Denver New Year’s Eve Fireworks over 16th Street
+
+| Field | Value |
+|---|---|
+| Date | December 31, 2026 at 9:00 PM MST |
+| Ends | January 1, 2027 at 12:00 AM MST |
+| Venue | 16th Street Mall |
+| Address | 1001 16th St., Denver, CO 80202 |
+| Free | Yes |
+| Status | Confirmed |
+| Coordinates | 39.7482315, -104.9945439 |
+
+**Viewing tips:**
+- The organizer names 16th Street as the best viewing spot, and the shells launch from rooftop locations along the mall.
+- Two shows at 9 PM and midnight means you can time your visit to either one.
+
+**[Full details & viewing guide →](https://fireworksnearme.top/en/us/co/fireworks)**
+**[This event →](https://fireworksnearme.top/en/events/denver-downtown-fireworks-new-year-2027)**
+**[Official page →](https://visitdenver.com/event/new-years-eve-fireworks/141286/)**
 
 ---
 

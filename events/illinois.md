@@ -4,7 +4,7 @@
 
 **[Browse all Illinois fireworks →](https://fireworksnearme.top/en/us/il/fireworks)**
 
-10 verified events · Last updated: 2026-11-24
+11 verified events · Last updated: 2026-12-16
 
 ---
 
@@ -17,7 +17,7 @@
 | Venue | Navy Pier |
 | Address | 600 E Grand Ave, Chicago, IL 60611 |
 | Free | Yes |
-| Status | Confirmed |
+| Status | Past |
 | Coordinates | 41.8916, -87.6079 |
 
 **Viewing tips:**
@@ -39,7 +39,7 @@
 | Venue | Navy Pier |
 | Address | 600 E Grand Ave, Chicago, IL 60611 |
 | Free | Yes |
-| Status | Confirmed |
+| Status | Past |
 | Coordinates | 41.8916, -87.6079 |
 
 **Viewing tips:**
@@ -61,7 +61,7 @@
 | Venue | Navy Pier |
 | Address | 600 E Grand Ave, Chicago, IL 60611 |
 | Free | Yes |
-| Status | Confirmed |
+| Status | Past |
 | Coordinates | 41.8916, -87.6079 |
 
 **Viewing tips:**
@@ -122,8 +122,8 @@
 
 | Field | Value |
 |---|---|
-| Date | December 31, 2026 at 11:59 PM CST |
-| Ends | January 1, 2027 at 12:10 AM CST |
+| Date | December 31, 2026 at 11:53 PM CST |
+
 | Venue | Navy Pier |
 | Address | 600 E Grand Ave, Chicago, IL 60611 |
 | Free | Yes |
@@ -131,12 +131,34 @@
 | Coordinates | 41.8916, -87.6079 |
 
 **Viewing tips:**
-- Face the lake from the pier's east end for the closest view of the midnight launch.
-- Claim a spot before 11:30 PM — the pier reaches holiday-week capacity quickly on NYE.
+- Face the lake from the pier's east end for the closest view of the 11:53 PM drone show and midnight fireworks.
+- Claim a spot well before 11:30 PM — the pier reaches holiday-week capacity quickly on NYE.
 
 **[Full details & viewing guide →](https://fireworksnearme.top/en/us/il/chicago/fireworks)**
 **[This event →](https://fireworksnearme.top/en/events/chicago-navy-pier-new-years-eve-fireworks-2026)**
 **[Official page →](https://navypier.org/pier-events/new-years-eve-fireworks/)**
+
+---
+
+## Chicago River New Year 2027 Fireworks
+
+| Field | Value |
+|---|---|
+| Date | January 1, 2027 at 12:00 AM CST |
+
+| Venue | Chicago River |
+| Address | Chicago River, downtown Chicago, IL |
+| Free | Yes |
+| Status | Confirmed |
+| Coordinates | 41.887, -87.632 |
+
+**Viewing tips:**
+- Fireworks launch from bridges between Franklin Street and Columbus Drive.
+- Check the official city announcement for permitted viewing locations, access restrictions and street closures. Do not assume the Riverwalk is open.
+
+**[Full details & viewing guide →](https://fireworksnearme.top/en/us/il/chicago/fireworks)**
+**[This event →](https://fireworksnearme.top/en/events/chicago-river-new-year-2027)**
+**[Official page →](https://www.chicago.gov/city/en/depts/dca/supp_info/nye.html)**
 
 ---
 

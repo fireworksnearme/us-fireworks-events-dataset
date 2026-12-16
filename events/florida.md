@@ -4,7 +4,7 @@
 
 **[Browse all Florida fireworks →](https://fireworksnearme.top/en/us/fl/fireworks)**
 
-10 verified events · Last updated: 2026-11-24
+13 verified events · Last updated: 2026-12-16
 
 ---
 
@@ -48,6 +48,72 @@
 **[Full details & viewing guide →](https://fireworksnearme.top/en/us/fl/orlando/fireworks)**
 **[This event →](https://fireworksnearme.top/en/events/orlando-new-year-2027-fireworks-at-the-fountain)**
 **[Official page →](https://www.orlando.gov/)**
+
+---
+
+## Tampa New Year’s Eve Fireworks over the Hillsborough River
+
+| Field | Value |
+|---|---|
+| Date | December 31, 2026 at 9:00 PM EST |
+| Ends | January 1, 2027 at 1:00 AM EST |
+| Venue | Tampa Convention Center basin (viewing along the Tampa Riverwalk) |
+| Address | 201 N Franklin St Suite 2900, Tampa, FL 33602 |
+| Free | Yes |
+| Status | Confirmed |
+| Coordinates | 27.9419672, -82.4566185 |
+
+**Viewing tips:**
+- The whole Riverwalk is the free viewing corridor for the display over the Convention Center basin.
+- A paid VIP terrace at Jackson’s Bistro gives a closer patio view; general viewing along the Riverwalk is free.
+
+**[Full details & viewing guide →](https://fireworksnearme.top/en/us/fl/tampa/fireworks)**
+**[This event →](https://fireworksnearme.top/en/events/tampa-riverwalk-new-year-2027)**
+**[Official page →](https://thetampariverwalk.com/events/new-years-eve.html)**
+
+---
+
+## Miami Beach New Year’s Eve Fireworks on Ocean Drive
+
+| Field | Value |
+|---|---|
+| Date | December 31, 2026 at 11:00 PM EST |
+
+| Venue | Lummus Park beachfront, Ocean Drive |
+| Address | Lummus Park, 1100 Ocean Drive, Miami Beach, FL 33139 |
+| Free | Yes |
+| Status | Confirmed |
+| Coordinates | 25.7806133, -80.1298933 |
+
+**Viewing tips:**
+- The launch is at the Lummus Park beachfront, and the listed viewing span runs along Ocean Drive from 5 to 13 streets.
+- A 11:59 PM launch means the show starts before the midnight hour — arrive early if you want a clear line of sight.
+
+**[Full details & viewing guide →](https://fireworksnearme.top/en/us/fl/fireworks)**
+**[This event →](https://fireworksnearme.top/en/events/miami-beach-ocean-drive-new-year-2027)**
+**[Official page →](https://events.miamibeachfl.gov/event/new-years-eve-fireworks-on-ocean-drive/)**
+
+---
+
+## Jacksonville New Year’s Eve Fireworks over the St. Johns River
+
+| Field | Value |
+|---|---|
+| Date | December 31, 2026 at 11:59 PM EST |
+| Ends | January 1, 2027 at 12:08 AM EST |
+| Venue | St. Johns River (barge between the Acosta and Main Street bridges) |
+| Address | Downtown Jacksonville riverfront, Jacksonville, FL |
+| Free | Yes |
+| Status | Confirmed |
+| Coordinates | 30.3201204, -81.6383666 |
+
+**Viewing tips:**
+- The launch barge sits between the Acosta and Main Street bridges, so the stretches of riverbank on either side of that span line up with the display.
+- The show runs about eight minutes, so claim a spot well before midnight rather than arriving as the countdown starts.
+
+**[Full details & viewing guide →](https://fireworksnearme.top/en/us/fl/fireworks)**
+**[This event →](https://fireworksnearme.top/en/events/jacksonville-st-johns-river-new-year-2027)**
+**[Official page →](https://events.jacksonville.gov/special-events/new-year-s-eve)**
 
 ---
 
@@ -215,7 +281,7 @@
 | Venue | Magic Kingdom Park, Walt Disney World Resort |
 | Address | 1180 Seven Seas Dr, Lake Buena Vista, FL 32830 |
 | Free | No |
-| Status | Tentative |
+| Status | Past |
 | Coordinates | 28.4177, -81.5812 |
 
 **Viewing tips:**

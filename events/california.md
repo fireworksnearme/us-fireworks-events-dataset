@@ -4,7 +4,7 @@
 
 **[Browse all California fireworks →](https://fireworksnearme.top/en/us/ca/fireworks)**
 
-20 verified events · Last updated: 2026-11-24
+22 verified events · Last updated: 2026-12-16
 
 ---
 
@@ -12,8 +12,8 @@
 
 | Field | Value |
 |---|---|
-| Date | December 31, 2026 at 11:30 PM PST |
-
+| Date | January 1, 2027 at 12:00 AM PST |
+| Ends | January 1, 2027 at 12:15 AM PST |
 | Venue | Embarcadero Waterfront / Ferry Building |
 | Address | 1 Ferry Building, San Francisco, CA 94111 |
 | Free | Yes |
@@ -21,12 +21,12 @@
 | Coordinates | 37.7955, -122.3937 |
 
 **Viewing tips:**
-- The Embarcadero waterfront is the traditional free public viewing stretch for the barge-launched show; official viewing areas for the current edition are posted on the Port's fireworks page.
-- Arrive by late evening — the waterfront fills quickly ahead of the show, and the final launch time is confirmed only on the Port's official page.
+- Per the Port of San Francisco, the best viewing areas are around the Ferry Building, the open Promenade, and along the eastern Embarcadero waterfront.
+- Arrive early along the Embarcadero to secure your viewing spot; portable restrooms are staged along the waterfront.
 
 **[Full details & viewing guide →](https://fireworksnearme.top/en/us/ca/san-francisco/fireworks)**
 **[This event →](https://fireworksnearme.top/en/events/san-francisco-waterfront-nye-2027)**
-**[Official page →](https://www.sfport.com/fireworks)**
+**[Official page →](https://www.sfport.com/blog/nye)**
 
 ---
 
@@ -35,7 +35,7 @@
 | Field | Value |
 |---|---|
 | Date | December 31, 2026 at 7:00 PM PST |
-
+| Ends | January 1, 2027 at 12:09 AM PST |
 | Venue | Burton Chace Park |
 | Address | 13650 Mindanao Way, Marina del Rey, CA 90292 |
 | Free | Yes |
@@ -43,12 +43,56 @@
 | Coordinates | 33.9784, -118.4419 |
 
 **Viewing tips:**
-- Burton Chace Park and Fisherman's Village are the best free public waterfront viewing spots for the breakwater-launched show.
-- Sightlines face the main channel — harbor-adjacent stretches also work, but arrive early, as prime lawn and rail space fills hours before midnight.
+- Burton Chace Park and Fisherman's Village are popular public waterfront viewing spots, and the official county guide notes the south jetty show is visible from nearly anywhere in Marina del Rey.
+- Arrive early — westbound Mindanao Way closes at 5:00 PM PT and marina parking lots fill quickly.
 
 **[Full details & viewing guide →](https://fireworksnearme.top/en/us/ca/fireworks)**
 **[This event →](https://fireworksnearme.top/en/events/los-angeles-marina-del-rey-nye-2027)**
 **[Official page →](https://beaches.lacounty.gov/events/marina-del-rey-nye-fireworks-glow-party/)**
+
+---
+
+## SeaWorld San Diego New Year's Eve Fireworks 2027
+
+| Field | Value |
+|---|---|
+| Date | December 31, 2026 at 5:00 PM PST |
+
+| Venue | SeaWorld San Diego |
+| Address | 500 Sea World Dr, San Diego, CA 92109 |
+| Free | No |
+| Status | Confirmed |
+| Coordinates | 32.7648, -117.2266 |
+
+**Viewing tips:**
+- In-park viewing around Skytower Lawn and bayfront walkways is included with paid SeaWorld San Diego admission; private viewing upgrades are sold separately.
+- High aerial bursts over Mission Bay may also be visible from public bay shorelines such as South Shores Park or Fiesta Island, subject to posted park hours.
+
+**[Full details & viewing guide →](https://fireworksnearme.top/en/us/ca/san-diego/fireworks)**
+**[This event →](https://fireworksnearme.top/en/events/san-diego-seaworld-nye-2027)**
+**[Official page →](https://seaworld.com/san-diego/events/new-years-eve/)**
+
+---
+
+## Queen Mary New Year’s Eve Masquerade and Harbor Fireworks
+
+| Field | Value |
+|---|---|
+| Date | December 31, 2026 at 8:00 PM PST |
+| Ends | January 1, 2027 at 12:00 AM PST |
+| Venue | The Queen Mary |
+| Address | 1126 Queens Hwy, Long Beach, CA 90802 |
+| Free | No |
+| Status | Confirmed |
+| Coordinates | 33.7528971, -118.1898134 |
+
+**Viewing tips:**
+- The display is over Long Beach Harbor rather than inside the venue, so the harbor waterfront is the natural public vantage for the shells.
+- The published window ends at 12:00 AM and the fireworks run about 15 minutes, so treat it as a midnight-adjacent finale.
+
+**[Full details & viewing guide →](https://fireworksnearme.top/en/us/ca/fireworks)**
+**[This event →](https://fireworksnearme.top/en/events/long-beach-queen-mary-new-year-2027)**
+**[Official page →](https://www.visitlongbeach.com/events/new-years-eve-masquerade-on-the-queen-mary/)**
 
 ---
 
@@ -414,7 +458,7 @@
 | Venue | Disneyland Park |
 | Address | 1313 Disneyland Dr, Anaheim, CA 92802 |
 | Free | No |
-| Status | Tentative |
+| Status | Past |
 | Coordinates | 33.8121, -117.919 |
 
 **Viewing tips:**
@@ -435,7 +479,7 @@
 | Venue | Mission Bay & SeaWorld San Diego |
 | Address | 500 Sea World Dr, San Diego, CA 92109 |
 | Free | No |
-| Status | Tentative |
+| Status | Past |
 | Coordinates | 32.7648, -117.2266 |
 
 **Viewing tips:**

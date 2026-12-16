@@ -4,7 +4,7 @@
 
 **[Browse all New York fireworks →](https://fireworksnearme.top/en/us/ny/fireworks)**
 
-7 verified events · Last updated: 2026-11-24
+8 verified events · Last updated: 2026-12-16
 
 ---
 
@@ -13,7 +13,7 @@
 | Field | Value |
 |---|---|
 | Date | December 31, 2026 at 6:00 PM EST |
-| Ends | January 1, 2027 at 12:30 AM EST |
+| Ends | January 1, 2027 at 12:00 AM EST |
 | Venue | Times Square |
 | Address | Times Square, New York, NY 10036 |
 | Free | Yes |
@@ -21,13 +21,34 @@
 | Coordinates | 40.7128, -74.006 |
 
 **Viewing tips:**
-- Spectator pens form between 42nd and 47th streets — gates open early afternoon.
-- After 3pm bags are screened; after 5pm pens lock and re-entry is impossible.
-- Liberty Lounge ticketed venues offer indoor warm-up with view of the ball.
+- Viewing areas along Broadway (43rd–50th St) and 7th Ave (up to 59th St) open at 3:00 PM EST via access points at 45th, 49th, 52nd, and 56th Streets on 6th and 8th Avenues.
+- Spectator pens fill first-come, first-served with security screening and no re-entry once you leave.
 
 **[Full details & viewing guide →](https://fireworksnearme.top/en/us/ny/new-york-city/fireworks)**
 **[This event →](https://fireworksnearme.top/en/events/nyc-times-square-new-year-2027)**
-**[Official page →](https://www.timessquarenyc.org/)**
+**[Official page →](https://www.timessquarenyc.org/nye/nye-landing)**
+
+---
+
+## 39th Annual City of Buffalo New Year’s Eve Ball Drop and Fireworks
+
+| Field | Value |
+|---|---|
+| Date | December 31, 2026 at 10:00 PM EST |
+
+| Venue | Electric Tower, Roosevelt Plaza |
+| Address | Main St at Huron St., Buffalo, NY 14202 |
+| Free | Yes |
+| Status | Confirmed |
+| Coordinates | 42.8886146, -78.8718721 |
+
+**Viewing tips:**
+- The Electric Tower at Main and Huron is the focal point; Roosevelt Plaza around it is where the crowd gathers.
+- Arriving for the 10 PM start keeps you in place for both the ball drop and the midnight fireworks.
+
+**[Full details & viewing guide →](https://fireworksnearme.top/en/us/ny/fireworks)**
+**[This event →](https://fireworksnearme.top/en/events/buffalo-electric-tower-new-year-2027)**
+**[Official page →](https://buffalopal.com/new-years-eve-ball-drop/)**
 
 ---
 

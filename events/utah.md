@@ -4,7 +4,29 @@
 
 **[Browse all Utah fireworks →](https://fireworksnearme.top/en/us/ut/fireworks)**
 
-2 verified events · Last updated: 2026-11-24
+3 verified events · Last updated: 2026-12-16
+
+---
+
+## Last Hurrah! New Year’s Eve Fireworks at The Gateway, Salt Lake City
+
+| Field | Value |
+|---|---|
+| Date | December 31, 2026 at 8:00 PM MST |
+| Ends | January 1, 2027 at 12:00 AM MST |
+| Venue | The Gateway |
+| Address | 400 West 200 South, Salt Lake City, UT 84101 |
+| Free | Yes |
+| Status | Confirmed |
+| Coordinates | 40.7678347, -111.9038429 |
+
+**Viewing tips:**
+- The fireworks are the midnight anchor of the event, so the outdoor stage and plaza fill early — treat the earlier DJ sets as part of the show.
+- Come with a small clutch: the published bag policy caps bags at 4.5 by 6.5 inches.
+
+**[Full details & viewing guide →](https://fireworksnearme.top/en/us/ut/fireworks)**
+**[This event →](https://fireworksnearme.top/en/events/salt-lake-city-last-hurrah-new-year-2027)**
+**[Official page →](https://atthegateway.com/calendars/last-hurrah-2026/)**
 
 ---
 

@@ -4,7 +4,29 @@
 
 **[Browse all Louisiana fireworks →](https://fireworksnearme.top/en/us/la/fireworks)**
 
-1 verified event · Last updated: 2026-11-24
+2 verified events · Last updated: 2026-12-16
+
+---
+
+## NOLA New Year’s Eve Midnight Fireworks over the Mississippi
+
+| Field | Value |
+|---|---|
+| Date | December 31, 2026 at 9:00 PM CST |
+
+| Venue | Goldring Woldenberg Riverfront Park |
+| Address | Goldring Woldenberg Riverfront Park, New Orleans, LA 70130 |
+| Free | Yes |
+| Status | Confirmed |
+| Coordinates | 29.9542868, -90.0628556 |
+
+**Viewing tips:**
+- The organizers say the display is visible from both the East and West Banks of the Mississippi, so the riverfront stretches well beyond the concert crowd at the park.
+- Arrive before 9 PM for the concert headliners; the fireworks themselves only start at midnight.
+
+**[Full details & viewing guide →](https://fireworksnearme.top/en/us/la/fireworks)**
+**[This event →](https://fireworksnearme.top/en/events/new-orleans-riverfront-new-year-2027)**
+**[Official page →](https://www.crescentcitycountdown.com/schedule.html)**
 
 ---
 

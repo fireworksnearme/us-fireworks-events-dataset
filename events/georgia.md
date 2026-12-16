@@ -4,7 +4,29 @@
 
 **[Browse all Georgia fireworks →](https://fireworksnearme.top/en/us/ga/fireworks)**
 
-4 verified events · Last updated: 2026-11-24
+5 verified events · Last updated: 2026-12-16
+
+---
+
+## Atlanta New Year’s Eve Peach Drop Drone Show at Underground Atlanta
+
+| Field | Value |
+|---|---|
+| Date | December 31, 2026 at 7:00 PM EST |
+
+| Venue | Underground Atlanta |
+| Address | 50 Upper Alabama Street, Atlanta, GA 30303 |
+| Free | Yes |
+| Status | Confirmed |
+| Coordinates | 33.7523516, -84.3901302 |
+
+**Viewing tips:**
+- The drones form the countdown above Downtown Atlanta, so open sightlines from the plaza level and from nearby elevated walkways both work.
+- Festivities begin at 7 PM, giving families time to settle before the midnight drone display.
+
+**[Full details & viewing guide →](https://fireworksnearme.top/en/us/ga/atlanta/fireworks)**
+**[This event →](https://fireworksnearme.top/en/events/atlanta-peach-drop-new-year-2027)**
+**[Official page →](https://www.atlantaga.gov/Home/Components/News/News/16848/1338)**
 
 ---
 

@@ -4,7 +4,7 @@
 
 **[Browse all Nevada fireworks →](https://fireworksnearme.top/en/us/nv/fireworks)**
 
-4 verified events · Last updated: 2026-11-24
+6 verified events · Last updated: 2026-12-16
 
 ---
 
@@ -12,7 +12,7 @@
 
 | Field | Value |
 |---|---|
-| Date | December 31, 2026 at 11:59 PM PST |
+| Date | January 1, 2027 at 12:00 AM PST |
 | Ends | January 1, 2027 at 12:08 AM PST |
 | Venue | Las Vegas Strip |
 | Address | Las Vegas Boulevard, Las Vegas, NV |
@@ -26,7 +26,51 @@
 
 **[Full details & viewing guide →](https://fireworksnearme.top/en/us/nv/las-vegas/fireworks)**
 **[This event →](https://fireworksnearme.top/en/events/las-vegas-strip-new-year-2027-fireworks)**
-**[Official page →](https://www.lasvegasevents.com/signature-events/181/americas-party-las-vegas-new-year-2025)**
+**[Official page →](https://www.lasvegasevents.com/signature-events/181/americas-party)**
+
+---
+
+## Lake Las Vegas New Year’s Eve Fireworks Over the Lake
+
+| Field | Value |
+|---|---|
+| Date | December 31, 2026 at 9:00 PM PST |
+
+| Venue | Lake Las Vegas |
+| Address | Lake Las Vegas, Henderson, NV |
+| Free | No |
+| Status | Confirmed |
+| Coordinates | 36.114479, -114.9180874 |
+
+**Viewing tips:**
+- The show is over the lake itself, so shoreline and lakefront viewing is the natural vantage — check the community’s own notices on designated viewing areas.
+- A 9 PM start keeps it well before the Strip’s midnight finales, which suits families driving back to the Las Vegas Valley.
+
+**[Full details & viewing guide →](https://fireworksnearme.top/en/us/nv/fireworks)**
+**[This event →](https://fireworksnearme.top/en/events/lake-las-vegas-new-year-2027)**
+**[Official page →](https://lakelasvegas.com/events/)**
+
+---
+
+## Downtown Reno New Year’s Eve Fireworks at the Reno Arch
+
+| Field | Value |
+|---|---|
+| Date | December 31, 2026 at 11:30 PM PST |
+
+| Venue | Virginia Street and the Reno Arch (launched from THE ROW casino rooftops) |
+| Address | Virginia Street, Reno, NV 89501 |
+| Free | Yes |
+| Status | Confirmed |
+| Coordinates | 39.5281346, -119.813659 |
+
+**Viewing tips:**
+- The shells are fired from the rooftops of THE ROW casinos, so Virginia Street and the surrounding downtown blocks give the clearest view.
+- The Reno Arch is the visual anchor the show is centered on — position along the arch corridor before midnight.
+
+**[Full details & viewing guide →](https://fireworksnearme.top/en/us/nv/reno/fireworks)**
+**[This event →](https://fireworksnearme.top/en/events/reno-downtown-new-year-2027)**
+**[Official page →](https://www.newtoreno.com/new-years-eve-reno-lake-tahoe.htm)**
 
 ---
 

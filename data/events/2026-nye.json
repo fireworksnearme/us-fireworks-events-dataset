@@ -8,8 +8,7 @@
     "city": "Sydney",
     "venue": "Sydney Harbour",
     "address": "Sydney Harbour, Sydney NSW",
-    "startDate": "2026-12-31T23:45:00+11:00",
-    "endDate": "2027-01-01T00:30:00+11:00",
+    "startDate": "2026-12-31T19:30:00+11:00",
     "fireworksAt": "2027-01-01T00:00:00+11:00",
     "timezone": "Australia/Sydney",
     "eventType": "nye",
@@ -17,12 +16,13 @@
     "isFree": true,
     "admissionType": "free",
     "displayType": "aerial-fireworks",
-    "officialUrl": "https://www.sydneynewyearseve.com/",
+    "verificationStatus": "verified",
+    "officialUrl": "https://www.sydneynewyearseve.com/fireworks",
     "sourceName": "Sydney New Year's Eve Official Site",
-    "verifiedAt": "2026-05-26",
-    "lastUpdated": "2026-05-26",
-    "summary": "Official Sydney Harbour New Year's Eve fireworks information.",
-    "description": "Sydney New Year's Eve is the official public source for harbour fireworks timing, viewing areas, accessibility notes, and event-day safety updates.",
+    "verifiedAt": "2026-12-14",
+    "lastUpdated": "2026-12-14",
+    "summary": "Official Sydney Harbour New Year's Eve program with evening harbour events from 7:30 PM, 9:00 PM Calling Country fireworks, and midnight fireworks from the Sydney Harbour Bridge and Opera House.",
+    "description": "Sydney New Year's Eve confirms its 2026–2027 harbour schedule beginning with the 7:30 PM Smoking Ceremony, 8:30 PM bridge pylon projections, 9:00 PM Calling Country fireworks, and the headline Midnight Fireworks produced by Foti International Fireworks from the Sydney Harbour Bridge, Sydney Opera House, and harbour landmarks. Public viewing spans 49 official vantage points with both free open-access locations and free or paid ticketed areas; confirm entry times, capacity, and transport updates on the official schedule and vantage points map.",
     "viewingTips": [
       "Use the official vantage point guide before choosing a viewing area.",
       "Arrive early and follow capacity updates on the official site."
@@ -52,8 +52,8 @@
     "city": "London",
     "venue": "Central London",
     "address": "Central London, United Kingdom",
-    "startDate": "2026-12-31T23:55:00+00:00",
-    "endDate": "2027-01-01T00:40:00+00:00",
+    "startDate": "2026-12-31T20:00:00+00:00",
+    "endDate": "2027-01-01T00:30:00+00:00",
     "fireworksAt": "2027-01-01T00:00:00+00:00",
     "timezone": "Europe/London",
     "eventType": "nye",
@@ -61,12 +61,16 @@
     "isFree": false,
     "admissionType": "paid",
     "displayType": "aerial-fireworks",
-    "officialUrl": "https://nye.london.gov.uk/",
-    "sourceName": "London New Year's Eve Official Site",
-    "verifiedAt": "2026-05-26",
-    "lastUpdated": "2026-05-26",
-    "summary": "Official London New Year's Eve fireworks and event guidance.",
-    "description": "London's official New Year's Eve site provides ticketing, viewing, transport, and safety updates for the city's public celebration.",
+    "verificationStatus": "verified",
+    "officialUrl": "https://www.london.gov.uk/events/londons-new-years-eve-2026",
+    "sourceName": "Greater London Authority (Mayor of London)",
+    "organizer": {
+      "name": "Greater London Authority (Mayor of London)"
+    },
+    "verifiedAt": "2026-12-14",
+    "lastUpdated": "2026-12-14",
+    "summary": "Ticketed Mayor of London New Year's Eve fireworks on Thursday, December 31, 2026: viewing gates open 8:00 PM–10:30 PM GMT, midnight fireworks, event ends 12:30 AM.",
+    "description": "The Greater London Authority confirms London's New Year's Eve 2026 fireworks run from 8:00 PM GMT on Thursday, December 31, 2026 to 12:30 AM GMT on Friday, January 1, 2027, with viewing area entry from 8:00 PM to 10:30 PM across six ticketed zones (Blue, Red, Pink, Green, White, and Orange accessible area). Advance tickets (£20–£55 via official partner Ticketmaster, with London postcode discounts) are strictly required—visitors without tickets cannot enter viewing zones.",
     "viewingTips": [
       "Check official ticketing and viewing guidance before travelling.",
       "Bring warm layers and allow time for crowd-managed access."
@@ -97,7 +101,7 @@
     "venue": "Times Square",
     "address": "Times Square, New York, NY 10036",
     "startDate": "2026-12-31T18:00:00-05:00",
-    "endDate": "2027-01-01T00:30:00-05:00",
+    "endDate": "2027-01-01T00:00:00-05:00",
     "timezone": "America/New_York",
     "eventType": "nye",
     "status": "confirmed",
@@ -105,28 +109,27 @@
     "admissionType": "free",
     "displayType": "ball-drop",
     "verificationStatus": "verified",
-    "officialUrl": "https://www.timessquarenyc.org/",
+    "officialUrl": "https://www.timessquarenyc.org/nye/nye-landing",
     "sourceName": "Times Square Alliance",
-    "verifiedAt": "2026-11-23",
-    "lastUpdated": "2026-11-23",
+    "verifiedAt": "2026-12-14",
+    "lastUpdated": "2026-12-14",
     "summary": "The Times Square Ball Drop is a crystal-ball descent with stage pyrotechnics and confetti — not an aerial fireworks show.",
-    "description": "The Times Square Alliance and Countdown Entertainment co-host New York City's official New Year's Eve countdown, headlined by the Waterford crystal ball lowering at midnight. The celebration is a ball drop with stage pyrotechnic effects and confetti, not a city-wide aerial fireworks display, so we list it for planning reference but keep it out of our aerial fireworks listings. Spectator pens, bag screening, and early afternoon arrivals are managed by NYPD and event staff.",
+    "description": "The Times Square Alliance and Countdown Entertainment co-host New York City's official 2027 New Year's Eve countdown. Per the official FAQ, viewing areas officially open at 3:00 PM EST, the Ball rises around 6:00 PM EST, and the 60-second Ball Drop begins at 11:59 PM EST. The celebration is a ball drop with confetti and stage effects rather than a city-wide aerial fireworks display, so we list it for planning reference and keep it out of confirmed aerial fireworks counts.",
     "viewingTips": [
-      "Spectator pens form between 42nd and 47th streets — gates open early afternoon.",
-      "After 3pm bags are screened; after 5pm pens lock and re-entry is impossible.",
-      "Liberty Lounge ticketed venues offer indoor warm-up with view of the ball."
+      "Viewing areas along Broadway (43rd–50th St) and 7th Ave (up to 59th St) open at 3:00 PM EST via access points at 45th, 49th, 52nd, and 56th Streets on 6th and 8th Avenues.",
+      "Spectator pens fill first-come, first-served with security screening and no re-entry once you leave."
     ],
     "parkingTips": [
-      "All Times Square garages close to incoming traffic from 4pm December 31.",
-      "Best transit is from Midtown East via subway."
+      "Times Square area streets and garages face heavy NYPD closures on December 31.",
+      "Use public transit rather than driving into Midtown."
     ],
     "transitTips": [
-      "MTA subway 1, 2, 3, 7, N, Q, R, S, W lines exit at Times Square - 42nd Street.",
-      "Eighth Avenue subway lines A, C, E also exit near Port Authority."
+      "MTA subway 1, 2, 3, 7, N, Q, R, S, W lines serve Times Square - 42nd Street; check MTA holiday advisories for station entrance closures.",
+      "Eighth Avenue subway lines A, C, E exit near Port Authority."
     ],
     "safetyNotes": [
-      "NYPD restricts umbrellas, large bags, and folding chairs after 3pm.",
-      "No restroom access inside pens — restaurants east of Sixth Avenue stay open."
+      "NYPD restricts backpacks, large bags, umbrellas, and folding chairs inside viewing areas.",
+      "Plan ahead: there are no public restrooms inside the secured viewing pens."
     ],
     "image": "/images/photos/new-york-fireworks-04.webp",
     "latitude": 40.7128,
@@ -141,7 +144,7 @@
     "city": "Las Vegas",
     "venue": "Las Vegas Strip",
     "address": "Las Vegas Boulevard, Las Vegas, NV",
-    "startDate": "2026-12-31T23:59:00-08:00",
+    "startDate": "2027-01-01T00:00:00-08:00",
     "endDate": "2027-01-01T00:08:00-08:00",
     "fireworksAt": "2027-01-01T00:00:00-08:00",
     "timezone": "America/Los_Angeles",
@@ -152,12 +155,12 @@
     "displayType": "aerial-fireworks",
     "verificationStatus": "verified",
     "seriesId": "las-vegas-americas-party-nye",
-    "officialUrl": "https://www.lasvegasevents.com/signature-events/181/americas-party-las-vegas-new-year-2025",
+    "officialUrl": "https://www.lasvegasevents.com/signature-events/181/americas-party",
     "sourceName": "Las Vegas Events",
-    "verifiedAt": "2026-11-23",
-    "lastUpdated": "2026-11-23",
-    "summary": "America's Party — nine Strip resort rooftops fire a synchronized midnight pyrotechnic show lasting roughly eight minutes.",
-    "description": "Las Vegas Events produces America's Party, the Strip's New Year's Eve celebration. At midnight on December 31, 2026, pyrotechnics launch synchronously from the rooftops of nine resort casinos along Las Vegas Boulevard for approximately eight minutes, visible for free from the public corridor. The producer's official event page is the source for participating resorts, road closures, and any weather or safety updates for the 2026/2027 edition.",
+    "verifiedAt": "2026-12-14",
+    "lastUpdated": "2026-12-14",
+    "summary": "America's Party: Las Vegas New Year 2027 — Fireworks by Grucci launches an eight-minute midnight display from nine Strip hotel-casino rooftops.",
+    "description": "Las Vegas Events confirms America's Party: Las Vegas New Year 2027 for December 31, 2026 – January 1, 2027. At midnight Pacific Time, Fireworks by Grucci launches a synchronized eight-minute pyrotechnic display from the rooftops of nine hotel-casinos along the Las Vegas Strip, visible for free from the public Strip corridor (separate live concerts with fireworks also take place at Fremont Street Experience). Check the official Las Vegas Events page for participating resorts, road closures, and weather or safety updates.",
     "viewingTips": [
       "Sightlines along the public Strip corridor cover the rooftop launches; curbside spots fill hours before midnight.",
       "Resort pool decks and venues host ticketed viewing parties — book in advance where offered."
@@ -199,10 +202,13 @@
     "seriesId": "the-countdown-miami-nye",
     "officialUrl": "https://thecountdownmiami.com/2027/",
     "sourceName": "The Countdown Miami",
-    "verifiedAt": "2026-11-23",
-    "lastUpdated": "2026-11-23",
-    "summary": "The Countdown Miami brings a free New Year's Eve celebration to Bayfront Park with fireworks over Biscayne Bay at midnight.",
-    "description": "The Countdown Miami is the official New Year's Eve celebration at Bayfront Park on December 31, 2026. Gates open at 5 PM ET for an evening of programming leading to fireworks over Biscayne Bay at midnight, welcoming 2027. General admission is free, with a free RSVP option and separately ticketed VIP upgrades published on the organizer's official event page, which is also the authoritative source for timing changes, entry requirements, and day-of updates.",
+    "organizer": {
+      "name": "Bayfront Park Management Trust"
+    },
+    "verifiedAt": "2026-12-14",
+    "lastUpdated": "2026-12-14",
+    "summary": "The Countdown Miami brings a free New Year's Eve celebration to Bayfront Park with doors at 5:00 PM ET and fireworks over Biscayne Bay at midnight.",
+    "description": "The Countdown Miami (presented by Bayfront Park Management Trust) is confirmed for Thursday, December 31, 2026 at Bayfront Park (301 Biscayne Blvd). Doors open at 5:00 PM ET for live music and programming running 'til late, leading to a midnight fireworks show over Biscayne Bay welcoming 2027. General admission is free and open to the public with a free RSVP option and separately ticketed VIP upgrades on the official page; no fixed end time is published.",
     "viewingTips": [
       "The Bayfront Park lawn and amphitheater area is the main official viewing area for the midnight show.",
       "Arrive early: entry screening and crowds build through the evening at one of Miami's largest free NYE gatherings."
@@ -231,7 +237,7 @@
     "city": "Nashville",
     "venue": "Bicentennial Capitol Mall State Park",
     "address": "600 James Robertson Pkwy, Nashville, TN 37243",
-    "startDate": "2026-12-31T17:00:00-06:00",
+    "startDate": "2026-12-31T17:30:00-06:00",
     "timezone": "America/Chicago",
     "eventType": "nye",
     "status": "tentative",
@@ -242,10 +248,10 @@
     "seriesId": "nashville-big-bash-nye",
     "officialUrl": "https://www.visitmusiccity.com/media/press-release/2026/little-big-town-red-clay-strays-and-hardy-to-headline-new-years-eve-live",
     "sourceName": "Nashville Convention & Visitors Corp",
-    "verifiedAt": "2026-11-23",
-    "lastUpdated": "2026-11-23",
-    "summary": "New Year's Eve Live: Nashville's Big Bash is confirmed for December 31, 2026 at Bicentennial Capitol Mall State Park with gates at 5:00 PM CT and headline concerts — the specific fireworks time is still to be determined.",
-    "description": "The Nashville Convention & Visitors Corp has announced that New Year's Eve Live: Nashville's Big Bash takes place December 31, 2026 at Bicentennial Capitol Mall State Park, with gates at 5:00 PM CT and headline performances by Little Big Town, The Red Clay Strays, and HARDY. The music celebration is confirmed, but the producer has not yet published the final fireworks timing for this edition — the specific fireworks moment is still to be determined — so this listing is marked tentative and excluded from our confirmed fireworks counts until the official schedule is released. Confirm show details on the official source before planning your night.",
+    "verifiedAt": "2026-12-06",
+    "lastUpdated": "2026-12-06",
+    "summary": "New Year's Eve Live: Nashville's Big Bash is confirmed for December 31, 2026 at Bicentennial Capitol Mall State Park with gates at 5:30 PM CT and headline concerts — the official release still lists no fireworks time, so this listing stays tentative.",
+    "description": "The Nashville Convention & Visitors Corp has announced that New Year's Eve Live: Nashville's Big Bash takes place December 31, 2026 at Bicentennial Capitol Mall State Park, with gates at 5:30 PM CT and headline performances by Little Big Town, The Red Clay Strays, and HARDY. The concert is free and open to the public. Re-checked on the official press release on December 6, 2026: it describes a 4.5-hour concert and the famed red Music Note dropped from a 138-foot tower at midnight, but still publishes no fireworks time or display for this edition — so the listing stays tentative and excluded from our confirmed fireworks counts until an official schedule is released. Confirm show details on the official source before planning your night.",
     "viewingTips": [
       "The park's great lawn faces the main stage area where the New Year's celebration is centered.",
       "Arrive before gates reach capacity — this free event draws one of the largest NYE crowds in the Southeast."
@@ -285,10 +291,10 @@
     "verificationStatus": "unverified",
     "officialUrl": "https://www.orlando.gov/",
     "sourceName": "City of Orlando",
-    "verifiedAt": "2026-11-23",
-    "lastUpdated": "2026-11-23",
-    "summary": "Unconfirmed for New Year's Eve: the City of Orlando's Fireworks at the Fountain is documented as a July 4th event, with no official NYE edition announced.",
-    "description": "Correction notice: the City of Orlando's official Fireworks at the Fountain event at Lake Eola Park is documented as an Independence Day celebration held around July 4th, and we could not find an official announcement of a New Year's Eve edition for December 31, 2026. This listing is therefore marked tentative and excluded from our confirmed fireworks counts and listings. If the city announces a NYE show, we will verify the date, time, and details against the official source and update this page.",
+    "verifiedAt": "2026-12-14",
+    "lastUpdated": "2026-12-14",
+    "summary": "Unconfirmed for New Year's Eve: re-checked December 14, 2026 — the City of Orlando's Fireworks at the Fountain is documented as a July 4th event, with no official NYE edition announced.",
+    "description": "Correction notice (re-checked December 14, 2026): the City of Orlando's official Fireworks at the Fountain event at Lake Eola Park is documented as an Independence Day celebration held around July 4th, and no official City of Orlando announcement of a New Year's Eve fireworks edition for December 31, 2026 was found. This listing remains marked tentative/unverified and excluded from confirmed fireworks counts and directories.",
     "viewingTips": [
       "If a NYE edition is confirmed, the Lake Eola waterfront is the traditional viewing area for downtown Orlando fireworks."
     ],
@@ -315,8 +321,7 @@
     "venue": "Seattle Center & Space Needle",
     "address": "400 Broad St, Seattle, WA 98109",
     "startDate": "2026-12-31T20:00:00-08:00",
-    "endDate": "2027-01-01T00:15:00-08:00",
-    "fireworksAt": "2026-12-31T23:56:00-08:00",
+    "fireworksAt": "2027-01-01T00:00:00-08:00",
     "timezone": "America/Los_Angeles",
     "eventType": "nye",
     "status": "confirmed",
@@ -326,25 +331,24 @@
     "verificationStatus": "verified",
     "officialUrl": "https://www.spaceneedle.com/newyears",
     "sourceName": "Space Needle Official Site",
-    "verifiedAt": "2026-11-23",
-    "lastUpdated": "2026-11-23",
-    "summary": "Seattle's landmark New Year's at the Needle celebration fills Seattle Center on December 31, 2026, with a free public party on the grounds and a synchronized Space Needle show of structural fireworks, drones, and lights counting down to 2027.",
-    "description": "New Year's at the Needle is Seattle's signature New Year's Eve celebration at Seattle Center, built around the Space Needle. The free public celebration on the grounds begins at 8:00 PM PT on December 31, 2026, leading to the headline moment at 11:56 PM PT, when a coordinated display of tower lighting, drones, and structural fireworks launches from the Space Needle, counting down to midnight and running until roughly 12:09 AM. Access to the Seattle Center grounds is open and free to the public, while tickets to the Space Needle observation deck are sold separately for those who want to watch from the top of the tower. KING 5 broadcasts the show on television and radio for those celebrating at home. The Space Needle's official New Year's page is the authoritative source for showtime confirmations, broadcast details, and day-of updates.",
+    "verifiedAt": "2026-12-14",
+    "lastUpdated": "2026-12-14",
+    "summary": "Alaska Airlines New Year's at the Needle rings in 2027 with a free Seattle Center celebration starting at 8:00 PM PT and a midnight pyrotechnic and light show from the Space Needle.",
+    "description": "Verified against Space Needle and Seattle Center official pages on December 14, 2026: Seattle Center hosts a free New Year's Eve celebration starting at 8:00 PM PT (live music in the Armory, 9:00 PM Fountain of Light at International Fountain, and 10-minute Space Needle light shows at 10:00, 10:30, 11:00, and 11:30 PM), culminating in a midnight pyrotechnic and light show launched from the Space Needle to welcome 2027. No official fireworks end time is published. KING 5 and KONG begin live broadcast coverage at 11:30 PM PT.",
     "viewingTips": [
-      "The International Fountain Lawn and the space around Fisher Pavilion are the classic open viewing spots for the tower show.",
-      "Arrive well before the 8 PM opening bell — prime lawn space near the fountain fills hours before the 11:56 PM launch.",
-      "Watching from the Space Needle observation deck requires a separate ticket that typically sells out; book only through the official site."
+      "The Space Needle official guide recommends the International Fountain Lawn and the area near Fisher Pavilion; arrive early.",
+      "Progressively limited access exclusion zones near the Space Needle begin at 4:30 PM PT on December 31 for fireworks safety."
     ],
     "parkingTips": [
       "Parking around Seattle Center is limited on New Year's Eve; campus lots fill early and surrounding streets close as crowds build.",
       "The standard plan is to park downtown or in South Lake Union and walk, or arrive by transit."
     ],
     "transitTips": [
-      "The Seattle Center Monorail runs from Westlake Center in about two minutes and drops you inside the campus.",
+      "Per Seattle Center, Monorail service pauses for fireworks safety from approximately 10:30 PM to 12:20 AM, with the final train departing Seattle Center at 1:00 AM.",
       "King County Metro buses and Link light rail serve the area; check holiday and extended late-night schedules before you travel."
     ],
     "safetyNotes": [
-      "Follow Seattle Center staff and police direction inside the grounds; barriers around the tower base keep spectators clear of the fireworks fall zone.",
+      "Follow Seattle Center staff and police direction around the 4:30 PM exclusion zones and barriers near the Space Needle base.",
       "Dress in warm, waterproof layers — late-December nights in Seattle are cold and frequently wet."
     ],
     "image": "/images/photos/seattle-fireworks-01.webp",
@@ -360,7 +364,8 @@
     "city": "San Francisco",
     "venue": "Embarcadero Waterfront / Ferry Building",
     "address": "1 Ferry Building, San Francisco, CA 94111",
-    "startDate": "2026-12-31T23:30:00-08:00",
+    "startDate": "2027-01-01T00:00:00-08:00",
+    "endDate": "2027-01-01T00:15:00-08:00",
     "fireworksAt": "2027-01-01T00:00:00-08:00",
     "timezone": "America/Los_Angeles",
     "eventType": "nye",
@@ -369,27 +374,27 @@
     "admissionType": "free",
     "displayType": "aerial-fireworks",
     "verificationStatus": "verified",
-    "officialUrl": "https://www.sfport.com/fireworks",
+    "officialUrl": "https://www.sfport.com/blog/nye",
     "sourceName": "Port of San Francisco",
-    "verifiedAt": "2026-11-23",
-    "lastUpdated": "2026-11-23",
-    "summary": "The Port of San Francisco traditionally closes the year with free New Year's Eve fireworks over the Bay on December 31, 2026 — final launch timing and official viewing areas were still TBD at our last verification, so confirm details on the Port's fireworks page.",
-    "description": "The Port of San Francisco hosts San Francisco's traditional New Year's Eve fireworks over the waterfront. The Port's official fireworks page is the authoritative source for the December 31, 2026 edition: the exact fireworks time, show duration, and official viewing areas were still being finalized (TBD) at our last verification, so we do not publish a specific duration here. Historically the display has fired from barges on the Bay around midnight, drawing spectators to the free public waterfront along the Embarcadero anchored by the landmark Ferry Building; confirm the final schedule, safety perimeters, and day-of notices on the official page before you plan your night. Late-night travelers can also check for the free Muni rides and extended BART service traditionally offered during the New Year's Eve window; confirm exact hours on official transit channels before you travel.",
+    "verifiedAt": "2026-12-14",
+    "lastUpdated": "2026-12-14",
+    "summary": "Confirmed by the Port of San Francisco (Dec 11, 2026 notice): free public New Year's Eve fireworks launch at midnight over the Bay and last approximately 15 minutes.",
+    "description": "The Port of San Francisco published its official New Year's Eve waterfront notice on December 11, 2026, confirming that the free public fireworks display begins at midnight (12:00 AM PT, January 1, 2027) and lasts approximately 15 minutes over San Francisco Bay. Best viewing areas identified by the Port are around the Ferry Building, the open Promenade, and along the eastern Embarcadero waterfront; portable restrooms are placed along the Embarcadero and emergency alerts are available by texting NYESF to 888-777.",
     "viewingTips": [
-      "The Embarcadero waterfront is the traditional free public viewing stretch for the barge-launched show; official viewing areas for the current edition are posted on the Port's fireworks page.",
-      "Arrive by late evening — the waterfront fills quickly ahead of the show, and the final launch time is confirmed only on the Port's official page."
+      "Per the Port of San Francisco, the best viewing areas are around the Ferry Building, the open Promenade, and along the eastern Embarcadero waterfront.",
+      "Arrive early along the Embarcadero to secure your viewing spot; portable restrooms are staged along the waterfront."
     ],
     "parkingTips": [
-      "Street parking and lots near the Ferry Building are scarce on New Year's Eve, and sections of the Embarcadero close to traffic.",
-      "Rideshare or transit is the standard plan; if you must drive, park farther inland and walk to the waterfront."
+      "The Port of San Francisco notes parking is limited on the waterfront and recommends taking public transit if possible.",
+      "If driving, park inland away from the Embarcadero and walk in."
     ],
     "transitTips": [
-      "BART and Muni traditionally run free New Year's Eve service during a designated late-night window — verify the exact hours with the transit agencies.",
-      "Embarcadero Station and the Ferry Building stops serve the viewing area directly; expect heavy crowds and station management after the show."
+      "Use public transit (BART/Muni) to Embarcadero Station or Ferry Building stops and verify holiday late-night service schedules directly with the transit agencies.",
+      "Expect heavy crowds and station crowd management immediately after the 15-minute midnight show."
     ],
     "safetyNotes": [
-      "Stay behind the seawall railings and follow police and Port of San Francisco direction along the waterfront.",
-      "Watch your footing on crowded piers and cross at signalized intersections when leaving after the finale."
+      "Text NYESF to 888-777 for official San Francisco NYE emergency alerts, and follow SFPD and Port staff directions.",
+      "Dress in warm layers for cold waterfront winds, bring ear protection if sensitive to noise, and leave pets at home."
     ],
     "image": "/images/photos/san-francisco-fireworks-01.webp",
     "latitude": 37.7955,
@@ -404,7 +409,7 @@
     "city": "Dallas",
     "venue": "Reunion Tower",
     "address": "300 Reunion Blvd E, Dallas, TX 75207",
-    "startDate": "2026-12-31T22:00:00-06:00",
+    "startDate": "2026-12-31T23:59:00-06:00",
     "fireworksAt": "2026-12-31T23:59:00-06:00",
     "timezone": "America/Chicago",
     "eventType": "nye",
@@ -415,23 +420,23 @@
     "verificationStatus": "verified",
     "officialUrl": "https://reuniontower.com/things-to-do/new-years-eve/",
     "sourceName": "Reunion Tower Official",
-    "verifiedAt": "2026-11-23",
-    "lastUpdated": "2026-11-23",
-    "summary": "Lone Star NYE at Reunion Tower lights up the Dallas skyline on December 31, 2026, with more than 5,000 pyrotechnic effects fired 360 degrees around the tower's structure, synchronized with its 259-fixture LED array and a drone light display.",
-    "description": "Lone Star NYE is Dallas's flagship New Year's Eve spectacle at Reunion Tower. At 11:59 PM CT on December 31, 2026, more than 5,000 pyrotechnic effects launch in a 360-degree pattern around the tower's structure, synchronized with the tower's 259-fixture LED display and a drone light component, building through the midnight countdown into 2027. The tower itself is not open to the public during the show — spectators watch for free from the surrounding city lawns, the civic plaza, and designated viewing zones with clear sightlines to the skyline. NBC 5 DFW broadcasts the celebration on television and streams it online for those staying home. Reunion Tower's official event page is the authoritative source for viewing zones, road closures, and any timing updates closer to the night.",
+    "verifiedAt": "2026-12-14",
+    "lastUpdated": "2026-12-14",
+    "summary": "Lone Star NYE at Reunion Tower lights up the Dallas skyline at 11:59 PM CT on December 31, 2026 with over 5,000 pyrotechnic effects, 259 LEDs, and 500 drones — view from nearby off-site areas (no public viewing on Reunion Tower lawn).",
+    "description": "Reunion Tower confirms the eleventh edition of Lone Star NYE for Thursday, December 31, 2026, launching precisely at 11:59 PM CT with over 5,000 pyrotechnic special effects, a 259-LED light display, and 500 drones. Important official access policy: there is NO public onsite viewing from the GeO-Deck or Reunion Tower Lawn unless you are a guest of Hyatt Regency Dallas or Crown Block. Free public spectators should watch from nearby vantage points such as Trinity Groves, the Ronald Kirk Bridge, Riverfront Blvd., or North Beckley Ave. Street closures on Reunion Blvd., Hotel St., and surrounding streets begin around 7:30 PM CT; NBC5-KXAS broadcasts 11:30 PM–12:30 AM.",
     "viewingTips": [
-      "Reunion Tower is closed to the public for the show; the free viewing areas are the surrounding lawns, the civic plaza, and the designated zones published each year.",
-      "Arrive early to claim a spot with a clear sightline to the tower, and confirm the official viewing zones before you head out."
+      "Important: No public viewing is permitted on the GeO-Deck or Reunion Tower Lawn (reserved for Hyatt Regency Dallas and Crown Block guests).",
+      "Official nearby public viewing locations include Trinity Groves, the Ronald Kirk Bridge, Riverfront Blvd., and North Beckley Ave."
     ],
     "parkingTips": [
-      "Lots around Reunion Tower and Victory Park fill early on New Year's Eve, with street closures around the tower as midnight approaches.",
-      "Downtown garages plus a short walk, or rideshare, are the reliable options."
+      "Street closures around Reunion Blvd. and Hotel St. begin around 7:30 PM CT on December 31.",
+      "Park near your chosen off-site viewing area (e.g., Trinity Groves or downtown garages away from the closure perimeter) or use rideshare/transit."
     ],
     "transitTips": [
-      "DART light rail serves Union Station, a short walk from the Reunion Tower lawn area; check holiday timetables for late-night return trips."
+      "Check DART holiday timetables for late-night return trips if traveling into downtown Dallas for off-site viewing."
     ],
     "safetyNotes": [
-      "Follow police barriers around the tower — the 360-degree firing pattern requires a strict safety perimeter.",
+      "Respect police barriers and 7:30 PM road closures around Reunion Tower — the 360-degree pyrotechnic launch requires a strict fallout perimeter.",
       "Bundle up: a windy North Texas night can drop to near freezing while you wait for midnight."
     ],
     "image": "/images/photos/skyline-fireworks.webp",
@@ -447,7 +452,7 @@
     "city": "Boston",
     "venue": "Boston Inner Harbor",
     "address": "Boston Inner Harbor, Boston, MA",
-    "startDate": "2026-12-31T12:00:00-05:00",
+    "startDate": "2027-01-01T00:00:00-05:00",
     "fireworksAt": "2027-01-01T00:00:00-05:00",
     "timezone": "America/New_York",
     "eventType": "nye",
@@ -459,10 +464,10 @@
     "seriesId": "first-night-boston-2026",
     "officialUrl": "https://www.firstnightboston.org/fireworks/",
     "sourceName": "First Night Boston Official",
-    "verifiedAt": "2026-11-23",
-    "lastUpdated": "2026-11-23",
+    "verifiedAt": "2026-12-14",
+    "lastUpdated": "2026-12-14",
     "summary": "First Night Boston, the country's oldest New Year's Eve festival of the arts, culminates in a free high-altitude midnight fireworks display over the Boston Inner Harbor on December 31, 2026, welcoming 2027. The festival's earlier 7 PM family fireworks at Boston Common are listed separately.",
-    "description": "First Night Boston is America's original First Night celebration: a full day of free public arts programming across downtown Boston on December 31, 2026. Festivities begin at noon at Copley Square with performances, ice sculptures, and family activities, building to the signature Grand Procession parade down Boylston Street in the evening. This listing covers the festival's headline finale: at midnight, high-altitude fireworks launch over the Boston Inner Harbor to ring in 2027. Admission to the festival and the midnight fireworks show is free. Families looking for an earlier finish can catch the separate 7:00 PM ET family fireworks over Boston Common, which we list on its own page. The First Night Boston official site is the authoritative source for the full schedule, procession route, viewing recommendations, and day-of weather or safety updates.",
+    "description": "This listing covers the First Night Boston Harbor Fireworks at 12:00 AM on January 1, 2027, welcoming the new year. Its start time refers to the fireworks, not the opening of the wider festival. The official fireworks page also confirms a separate Boston Common display at 7:00 PM on December 31, 2026. Consult the organizer for festival programming, viewing access and weather updates.",
     "viewingTips": [
       "Copley Square anchors the daytime festival and the Grand Procession parade — claim curb space along the parade route well before the evening step-off.",
       "Prime midnight harbor viewing stretches along the Harborwalk, Fan Pier in the Seaport District, Christopher Columbus Park in the North End, and the East Boston waterfront across the channel."
@@ -504,8 +509,8 @@
     "verificationStatus": "verified",
     "officialUrl": "https://www.firstnightboston.org/fireworks/",
     "sourceName": "First Night Boston Official",
-    "verifiedAt": "2026-11-23",
-    "lastUpdated": "2026-11-23",
+    "verifiedAt": "2026-12-14",
+    "lastUpdated": "2026-12-14",
     "summary": "First Night Boston's early New Year's Eve finale: free family fireworks over Boston Common at 7:00 PM ET on December 31, 2026, part of the country's oldest First Night celebration.",
     "description": "First Night Boston traditionally closes the family portion of its December 31 program with an early fireworks display over Boston Common, so young spectators can celebrate before bedtime. The show fires at 7:00 PM ET on December 31, 2026, over the country's oldest public park, and admission is free. It runs alongside the festival's full day of programming — noon performances and ice sculptures at Copley Square and the evening Grand Procession down Boylston Street — and is followed by the separate midnight high-altitude fireworks over the Boston Inner Harbor, which we list on its own page. The First Night Boston official site is the authoritative source for the full schedule, procession route, and day-of weather or safety updates.",
     "viewingTips": [
@@ -538,32 +543,36 @@
     "venue": "Burton Chace Park",
     "address": "13650 Mindanao Way, Marina del Rey, CA 90292",
     "startDate": "2026-12-31T19:00:00-08:00",
+    "endDate": "2027-01-01T00:09:00-08:00",
     "fireworksAt": "2026-12-31T23:59:00-08:00",
     "timezone": "America/Los_Angeles",
     "eventType": "nye",
     "status": "confirmed",
     "isFree": true,
-    "admissionType": "free",
+    "admissionType": "rsvp",
     "displayType": "aerial-fireworks",
     "verificationStatus": "verified",
     "seriesId": "marina-del-rey-nye",
     "officialUrl": "https://beaches.lacounty.gov/events/marina-del-rey-nye-fireworks-glow-party/",
     "sourceName": "LA County Department of Beaches and Harbors",
-    "verifiedAt": "2026-11-23",
-    "lastUpdated": "2026-11-23",
-    "summary": "Los Angeles County's free New Year's Eve celebration at Marina del Rey returns on December 31, 2026 — a Glow Party at Burton Chace Park from 7 PM, a countdown rehearsal at 8:59 PM, and a roughly ten-minute fireworks finale fired from the south breakwater at 11:59 PM.",
-    "description": "The Los Angeles County Department of Beaches & Harbors presents the Marina del Rey New Year's Eve celebration on December 31, 2026. The free public event centers on Burton Chace Park, where the Glow Party begins at 7:00 PM PT with music, glow giveaways, and waterfront festivities. A countdown rehearsal with a short pyrotechnic moment runs at 8:59 PM, ahead of the main event: a roughly ten-minute fireworks display launched from the marina's south breakwater at 11:59 PM, lighting up the harbor as 2027 arrives. No tickets or RSVP are required to attend. The Department of Beaches & Harbors event page is the authoritative source for parking, shuttle details, and day-of updates.",
+    "organizer": {
+      "name": "Los Angeles County Department of Beaches and Harbors"
+    },
+    "verifiedAt": "2026-12-14",
+    "lastUpdated": "2026-12-14",
+    "summary": "LA County's free Marina del Rey NYE Fireworks & Glow Party runs 7:00 PM–midnight on December 31, 2026 at Burton Chace Park, with a 10-minute fireworks display starting at 11:59 PM PT from the south jetty.",
+    "description": "The Los Angeles County Department of Beaches & Harbors confirms the Marina del Rey NYE Fireworks & Glow Party for Thursday, December 31, 2026 (rain or shine) at Burton Chace Park, 13650 Mindanao Way. Free Glow Party festivities run from 7:00 PM to midnight PT (with a free ticket RSVP option published on beaches.lacounty.gov/nye/), including music, food trucks, performers, and a live Times Square LED screen. A 10-minute aerial fireworks display begins at 11:59 PM PT from the south jetty and is visible across Marina del Rey. Westbound Mindanao Way closes at 5:00 PM PT.",
     "viewingTips": [
-      "Burton Chace Park and Fisherman's Village are the best free public waterfront viewing spots for the breakwater-launched show.",
-      "Sightlines face the main channel — harbor-adjacent stretches also work, but arrive early, as prime lawn and rail space fills hours before midnight."
+      "Burton Chace Park and Fisherman's Village are popular public waterfront viewing spots, and the official county guide notes the south jetty show is visible from nearly anywhere in Marina del Rey.",
+      "Arrive early — westbound Mindanao Way closes at 5:00 PM PT and marina parking lots fill quickly."
     ],
     "parkingTips": [
-      "Marina parking is limited and fills fast on New Year's Eve; county lots near Burton Chace Park are closest but reach capacity early.",
-      "Arriving by rideshare, or parking outside the harbor and shuttling in, is the standard plan for this event."
+      "County lots (Lot 1 / Fisherman's Village, Lot 2, Lot 5, and Marina Towers flat rate $20) serve the event; Burton Chace Park's 90-minute lot is closed for event parking.",
+      "Westbound Mindanao Way closes 5:00 PM–12:30 AM and Fiji Way restricts left turns onto NB Admiralty."
     ],
     "transitTips": [
-      "The free Circuit shuttle serving Marina del Rey and Playa Vista is a popular car-free option — expect longer waits as crowds build toward midnight.",
-      "Rideshare drop-off and pickup zones sit back from the densest harbor frontage; confirm the current-year plan on the county event page before you travel."
+      "Rideshare pickup and drop-off may be pushed outside the Marina boundaries due to NYE street closures and heavy traffic.",
+      "The Marvin Braude Coastal Bike Trail connects nearby coastal neighborhoods to Marina del Rey."
     ],
     "safetyNotes": [
       "Stay off private docks and slips; watch children near the water and keep behind railings along the harbor walk.",
@@ -572,5 +581,1411 @@
     "image": "/images/photos/los-angeles-fireworks-01.webp",
     "latitude": 33.9784,
     "longitude": -118.4419
+  },
+  {
+    "country": "US",
+    "state": "IL",
+    "city": "Chicago",
+    "timezone": "America/Chicago",
+    "eventType": "nye",
+    "status": "confirmed",
+    "isFree": true,
+    "admissionType": "free",
+    "displayType": "aerial-fireworks",
+    "verificationStatus": "verified",
+    "officialUrl": "https://www.chicago.gov/city/en/depts/dca/supp_info/nye.html",
+    "sourceName": "City of Chicago DCASE",
+    "verifiedAt": "2026-12-14",
+    "lastUpdated": "2026-12-14",
+    "image": "/images/photos/nye-fireworks.webp",
+    "id": "chicago-river-nye-2026",
+    "title": "Chicago River New Year 2027 Fireworks",
+    "slug": "chicago-river-new-year-2027",
+    "venue": "Chicago River",
+    "address": "Chicago River, downtown Chicago, IL",
+    "startDate": "2027-01-01T00:00:00-06:00",
+    "fireworksAt": "2027-01-01T00:00:00-06:00",
+    "summary": "Free midnight fireworks launched along the Chicago River in downtown Chicago.",
+    "description": "The City of Chicago confirms free public midnight fireworks from bridges spanning the Chicago River between Franklin Street and Columbus Drive to welcome 2027. The listed start time is the confirmed fireworks launch at midnight, not an announced opening or gathering time. No end time has been confirmed. Check the official city page for viewing access and street closures; this listing does not confirm that the Riverwalk is open.",
+    "viewingTips": [
+      "Fireworks launch from bridges between Franklin Street and Columbus Drive.",
+      "Check the official city announcement for permitted viewing locations, access restrictions and street closures. Do not assume the Riverwalk is open."
+    ],
+    "parkingTips": [
+      "Confirm road closures and parking options on the official city page before traveling."
+    ],
+    "transitTips": [
+      "Plan extra time for crowds when leaving downtown."
+    ],
+    "safetyNotes": [
+      "Any changes due to weather or other circumstances are announced through official DCASE channels."
+    ],
+    "latitude": 41.887,
+    "longitude": -87.632
+  },
+  {
+    "id": "san-diego-seaworld-nye-2026",
+    "title": "SeaWorld San Diego New Year's Eve Fireworks 2027",
+    "slug": "san-diego-seaworld-nye-2027",
+    "country": "US",
+    "state": "CA",
+    "city": "San Diego",
+    "venue": "SeaWorld San Diego",
+    "address": "500 Sea World Dr, San Diego, CA 92109",
+    "startDate": "2026-12-31T17:00:00-08:00",
+    "fireworksAt": "2026-12-31T21:00:00-08:00",
+    "timezone": "America/Los_Angeles",
+    "eventType": "nye",
+    "status": "confirmed",
+    "isFree": false,
+    "admissionType": "paid",
+    "displayType": "aerial-fireworks",
+    "verificationStatus": "verified",
+    "officialUrl": "https://seaworld.com/san-diego/events/new-years-eve/",
+    "sourceName": "SeaWorld San Diego Official Site",
+    "organizer": {
+      "name": "SeaWorld San Diego"
+    },
+    "verifiedAt": "2026-12-14",
+    "lastUpdated": "2026-12-14",
+    "summary": "SeaWorld San Diego rings in 2027 on Thursday, December 31, 2026 with a 5:00 PM PT DJ party at Skytower Lawn and a 9:00 PM PT fireworks show included with park admission.",
+    "description": "Verified against SeaWorld San Diego's official New Year's Eve page on December 14, 2026: on December 31, 2026, the park hosts evening NYE festivities starting with a 5:00 PM PT DJ Dance Party at Skytower Lawn, leading to a family countdown and 2027 New Year's Eve fireworks display at 9:00 PM PT. The fireworks show is included with paid SeaWorld San Diego theme park admission, while an optional New Year's Eve Family Bash private viewing upgrade is sold separately. No fireworks end time is published; confirm park operating hours and weather notices on SeaWorld's official site before traveling.",
+    "viewingTips": [
+      "In-park viewing around Skytower Lawn and bayfront walkways is included with paid SeaWorld San Diego admission; private viewing upgrades are sold separately.",
+      "High aerial bursts over Mission Bay may also be visible from public bay shorelines such as South Shores Park or Fiesta Island, subject to posted park hours."
+    ],
+    "parkingTips": [
+      "On-site paid SeaWorld San Diego parking is available off Sea World Drive; arrive before 5:00 PM on holiday nights for smoother entry.",
+      "Check posted Mission Bay park gate closing hours before relying on external shoreline lots."
+    ],
+    "transitTips": [
+      "MTS bus routes serve SeaWorld Drive from Old Town Transit Center; confirm December 31 evening return service before relying on transit."
+    ],
+    "safetyNotes": [
+      "Confirm day-of park hours and wind or weather advisories directly on SeaWorld San Diego's official page.",
+      "Follow park security screening rules and Mission Bay shoreline barriers after dark."
+    ],
+    "image": "/images/photos/beach-fireworks.webp",
+    "latitude": 32.7648,
+    "longitude": -117.2266
+  },
+  {
+    "id": "philadelphia-waterfront-fireworks-early-2026",
+    "title": "Philadelphia Waterfront Fireworks — 6 PM Rocky Tribute Show",
+    "slug": "philadelphia-waterfront-fireworks-6pm-2027",
+    "country": "US",
+    "state": "PA",
+    "city": "Philadelphia",
+    "venue": "Delaware River Waterfront (Race Street Pier, Penn’s Landing)",
+    "address": "Race Street & North Christopher Columbus Boulevard, Philadelphia, PA 19106",
+    "startDate": "2026-12-31T18:00:00-05:00",
+    "fireworksAt": "2026-12-31T18:00:00-05:00",
+    "timezone": "America/New_York",
+    "eventType": "nye",
+    "status": "confirmed",
+    "isFree": true,
+    "admissionType": "free",
+    "displayType": "aerial-fireworks",
+    "verificationStatus": "verified",
+    "officialUrl": "https://www.delawareriverwaterfront.com/what-to-do/new-year-s-eve-fireworks-on-the-waterfront-2027",
+    "sourceName": "Delaware River Waterfront Corporation",
+    "organizer": {
+      "name": "Delaware River Waterfront Corporation"
+    },
+    "verifiedAt": "2026-12-16",
+    "lastUpdated": "2026-12-16",
+    "summary": "Philadelphia’s waterfront opens New Year’s Eve with a free 6:00 PM fireworks show along the Delaware River, a soundtrack tribute to Rocky and the city.",
+    "description": "The Delaware River Waterfront Corporation runs two free New Year’s Eve fireworks displays on December 31, 2026, and the first one fires at 6:00 PM. The early show is billed as “Fireworks: A Tribute to Rocky and Philadelphia,” marking the film’s 50th anniversary with a soundtrack celebrating the city’s fighting spirit, and NBC10 and Telemundo62 broadcast it live during the evening newscasts. Viewing is free along the Waterfront at Race Street Pier, Penn’s Landing, Spruce Street Harbor Park, Pier 68, and Washington Avenue Pier. A second midnight show follows, so early-evening arrivals can watch one display and leave before the late-night rush.",
+    "viewingTips": [
+      "Race Street Pier and Penn’s Landing face the launch corridor across the river; the organizer lists Race Street Pier, Penn’s Landing, Spruce Street Harbor Park, Pier 68, and Washington Avenue Pier as free viewing locations.",
+      "The 6 PM show is broadcast live on NBC10 and Telemundo62, so an early arrival still catches a full display before the midnight crowd builds."
+    ],
+    "parkingTips": [
+      "Waterfront garages and street parking fill quickly on New Year’s Eve — arrive in the early evening and follow posted event-area closures."
+    ],
+    "transitTips": [
+      "SEPTA and River LINE service into Center City is the practical option; check the holiday timetable and any event-specific station closures before leaving."
+    ],
+    "safetyNotes": [
+      "Stay behind waterfront barriers and follow the perimeter signage posted along the piers.",
+      "Cold wind off the Delaware arrives quickly at sunset — dress for wind, not just for the temperature."
+    ],
+    "image": "/images/photos/waterfront-fireworks.webp",
+    "latitude": 39.9530994,
+    "longitude": -75.1386646
+  },
+  {
+    "id": "philadelphia-waterfront-fireworks-midnight-2026",
+    "title": "Philadelphia Waterfront Fireworks — Midnight New Year Show",
+    "slug": "philadelphia-waterfront-fireworks-midnight-2027",
+    "country": "US",
+    "state": "PA",
+    "city": "Philadelphia",
+    "venue": "Delaware River Waterfront (Race Street Pier, Penn’s Landing)",
+    "address": "Race Street & North Christopher Columbus Boulevard, Philadelphia, PA 19106",
+    "startDate": "2027-01-01T00:00:00-05:00",
+    "fireworksAt": "2027-01-01T00:00:00-05:00",
+    "endDate": "2027-01-01T00:30:00-05:00",
+    "timezone": "America/New_York",
+    "eventType": "nye",
+    "status": "confirmed",
+    "isFree": true,
+    "admissionType": "free",
+    "displayType": "aerial-fireworks",
+    "verificationStatus": "verified",
+    "officialUrl": "https://www.delawareriverwaterfront.com/what-to-do/new-year-s-eve-fireworks-on-the-waterfront-2027",
+    "sourceName": "Delaware River Waterfront Corporation",
+    "organizer": {
+      "name": "Delaware River Waterfront Corporation"
+    },
+    "verifiedAt": "2026-12-16",
+    "lastUpdated": "2026-12-16",
+    "summary": "The second free Philadelphia New Year’s Eve waterfront show fires at midnight with a soundtrack built around new beginnings and the year ahead.",
+    "description": "The Delaware River Waterfront Corporation pairs an early 6:00 PM show with a midnight display on December 31, 2026, and the midnight show is titled “Fireworks: A Fresh Start for 2027.” The organizer describes a spectacular fireworks display with a soundtrack celebrating new beginnings, fresh starts, and the excitement of the year ahead, and the published program window runs from 6:00 PM to 12:30 AM. Viewing is free along the Waterfront at Race Street Pier, Penn’s Landing, Spruce Street Harbor Park, Pier 68, and Washington Avenue Pier, with the finale visible from across the river as well.",
+    "viewingTips": [
+      "The published program runs to 12:30 AM, so plan for the crowd to begin moving during the finale rather than at the first shell.",
+      "Spruce Street Harbor Park and Washington Avenue Pier are listed free viewing areas and spread the late-night crowd along the waterfront."
+    ],
+    "parkingTips": [
+      "Riverfront parking is at its worst after midnight — use a garage outside the closure zone and walk in rather than circling the piers."
+    ],
+    "transitTips": [
+      "Expect heavier-than-normal ridership on SEPTA and the River LINE after midnight; confirm the last departures for your line before committing to a ride back."
+    ],
+    "safetyNotes": [
+      "Keep the pier walkways clear of standing spectators near the railings once the countdown starts.",
+      "Follow police and event staff instructions in the waterfront perimeter and during the exit."
+    ],
+    "image": "/images/photos/nye-fireworks-03.webp",
+    "latitude": 39.9530994,
+    "longitude": -75.1386646
+  },
+  {
+    "id": "st-louis-winterfest-nye-2026",
+    "title": "St. Louis Winterfest New Year’s Eve “Neon Nights” Fireworks",
+    "slug": "st-louis-winterfest-new-year-2027",
+    "country": "US",
+    "state": "MO",
+    "city": "St. Louis",
+    "venue": "Kiener Plaza, Gateway Arch Park",
+    "address": "Kiener Plaza, Gateway Arch Park, St. Louis, MO",
+    "startDate": "2026-12-31T16:00:00-06:00",
+    "fireworksAt": "2026-12-31T20:00:00-06:00",
+    "endDate": "2026-12-31T20:00:00-06:00",
+    "timezone": "America/Chicago",
+    "eventType": "nye",
+    "status": "confirmed",
+    "isFree": true,
+    "admissionType": "free",
+    "displayType": "aerial-fireworks",
+    "verificationStatus": "verified",
+    "officialUrl": "https://www.archpark.org/events/winterfest",
+    "sourceName": "Gateway Arch Park Foundation",
+    "organizer": {
+      "name": "Gateway Arch Park Foundation"
+    },
+    "verifiedAt": "2026-12-16",
+    "lastUpdated": "2026-12-16",
+    "summary": "Winterfest’s “Neon Nights” New Year’s Eve celebration runs 4–8 PM at Kiener Plaza in Gateway Arch Park and ends with an 8:00 PM fireworks finale.",
+    "description": "The Gateway Arch Park Foundation’s Winterfest festival returns to Kiener Plaza for its eleventh year from November 21, 2026 through January 3, 2027, and its New Year’s Eve “Neon Nights” celebration is listed for Thursday, December 31 from 4 to 8 PM with fireworks starting at 8 PM. The organizer describes a family-friendly evening with a live concert performance by The Dirty Muggz, a DJ, fire dancers, characters, and party favors, topped off by a fireworks spectacular framed by monumental Arch views. The celebration is made possible with support from Greater St. Louis, Inc., and the show is a free, early-evening option for families who want fireworks well before midnight.",
+    "viewingTips": [
+      "Kiener Plaza sits directly under the Gateway Arch, which is the organizer’s own framing for the finale — the Arch grounds are the intended backdrop.",
+      "An 8 PM start means this works for families with young children; arrive in the early afternoon for a settled spot on the plaza."
+    ],
+    "parkingTips": [
+      "Downtown garage and metered parking near Gateway Arch Park fills ahead of the 8 PM finale — reserve a garage space early in the day."
+    ],
+    "transitTips": [
+      "MetroLink stops near the Gateway Arch Park footprint put you inside walking distance of Kiener Plaza without a downtown parking hunt."
+    ],
+    "safetyNotes": [
+      "Fire dancers and open flame effects are part of the program; keep a clear path for performers and follow crowd staff instructions.",
+      "The plaza is exposed and cold after dark — pack warm layers for an early-evening outdoor event."
+    ],
+    "image": "/images/photos/civic-fireworks.webp",
+    "latitude": 38.6260859,
+    "longitude": -90.1910091
+  },
+  {
+    "id": "kansas-city-nye-live-2026",
+    "title": "NYE Live! New Year’s Eve Fireworks at KC Live! in the Power & Light District",
+    "slug": "kansas-city-nye-live-new-year-2027",
+    "country": "US",
+    "state": "MO",
+    "city": "Kansas City",
+    "venue": "KC Live! in the Power & Light District",
+    "address": "50 East 13th Street, Kansas City, MO 64106",
+    "startDate": "2026-12-31T19:00:00-06:00",
+    "fireworksAt": "2027-01-01T00:00:00-06:00",
+    "timezone": "America/Chicago",
+    "eventType": "nye",
+    "status": "confirmed",
+    "isFree": false,
+    "admissionType": "paid",
+    "displayType": "hybrid",
+    "verificationStatus": "verified",
+    "officialUrl": "https://www.visitkc.com/events/nye-live/",
+    "sourceName": "Visit KC (Greater Kansas City Convention & Visitors Bureau)",
+    "organizer": {
+      "name": "KC Live!"
+    },
+    "verifiedAt": "2026-12-16",
+    "lastUpdated": "2026-12-16",
+    "summary": "Ticketed NYE Live! at KC Live! in the Power & Light District runs from 7 PM and ends with the midnight firework show and ball drop.",
+    "description": "NYE Live! takes over KC Live! in the Power & Light District on December 31, 2026, with doors at 7 PM and a midnight finale. Visit KC describes the celebration as 10-plus bars and nightclubs with all-inclusive food and drink packages, live entertainment, laser light shows, confetti, and the iconic midnight firework show and ball drop, and the venue’s own listing confirms a 7 PM start with tickets required and a 21-and-over age limit. Elevated viewing areas overlooking the ball drop and firework show are sold as part of the ticket tiers, so this is a ticketed indoor-and-outdoor district event rather than a free public viewing spot.",
+    "viewingTips": [
+      "This is a ticketed venue event rather than a street display — buy the tier that includes the elevated viewing area if you want the ball drop and firework show in view.",
+      "The 21-and-over age limit means it is an adults’ night out, not a family option."
+    ],
+    "parkingTips": [
+      "Power & Light District garages fill well before the 7 PM doors — reserve or arrive early rather than circling the district late."
+    ],
+    "transitTips": [
+      "Downtown Kansas City streetcar and bus service reach the district; plan the ride home after midnight in advance because crowds leave at once."
+    ],
+    "safetyNotes": [
+      "It is a ticketed, age-restricted club environment — follow venue staff instructions and keep walkways clear.",
+      "Outdoor viewing areas are exposed to December cold; bring layers for the walk back to transit."
+    ],
+    "image": "/images/photos/skyline-fireworks.webp",
+    "latitude": 39.0970031,
+    "longitude": -94.583286
+  },
+  {
+    "id": "salt-lake-city-last-hurrah-2026",
+    "title": "Last Hurrah! New Year’s Eve Fireworks at The Gateway, Salt Lake City",
+    "slug": "salt-lake-city-last-hurrah-new-year-2027",
+    "country": "US",
+    "state": "UT",
+    "city": "Salt Lake City",
+    "venue": "The Gateway",
+    "address": "400 West 200 South, Salt Lake City, UT 84101",
+    "startDate": "2026-12-31T20:00:00-07:00",
+    "fireworksAt": "2027-01-01T00:00:00-07:00",
+    "endDate": "2027-01-01T00:00:00-07:00",
+    "timezone": "America/Denver",
+    "eventType": "nye",
+    "status": "confirmed",
+    "isFree": true,
+    "admissionType": "free",
+    "displayType": "aerial-fireworks",
+    "verificationStatus": "verified",
+    "officialUrl": "https://atthegateway.com/calendars/last-hurrah-2026/",
+    "sourceName": "The Gateway (Downtown Salt Lake City)",
+    "organizer": {
+      "name": "The Gateway and Downtown Alliance"
+    },
+    "verifiedAt": "2026-12-16",
+    "lastUpdated": "2026-12-16",
+    "summary": "Last Hurrah! turns The Gateway mall into a free New Year’s Eve party from 8 PM to midnight, ending with downtown Salt Lake City’s only fireworks show.",
+    "description": "The Gateway and Downtown Alliance present Last Hurrah! on Thursday, December 31, 2026, from 8 PM to midnight as a free New Year’s Eve celebration at The Gateway. The organizers call it downtown SLC’s only New Year’s Eve fireworks show, lighting up the sky at midnight, alongside DJs on an outdoor stage, street performers, food trucks, vendors, and hot chocolate, with Gateway restaurants and shops open late. Entry is free and open to the public, and the published bag policy allows only small clutch bags up to 4.5 by 6.5 inches, with medical and diaper bags permitted.",
+    "viewingTips": [
+      "The fireworks are the midnight anchor of the event, so the outdoor stage and plaza fill early — treat the earlier DJ sets as part of the show.",
+      "Come with a small clutch: the published bag policy caps bags at 4.5 by 6.5 inches."
+    ],
+    "parkingTips": [
+      "Gateway and downtown Salt Lake City garages fill long before the 8 PM start; use a garage or transit rather than late street parking."
+    ],
+    "transitTips": [
+      "TRAX and FrontRunner serve downtown Salt Lake City; check the holiday schedule and plan for crowded platforms after midnight."
+    ],
+    "safetyNotes": [
+      "The open-air plaza is cold after dark in the valley — bring warm layers and stay with your group in the crowded countdown.",
+      "Follow event staff instructions near the outdoor stage and pyrotechnic launch area."
+    ],
+    "image": "/images/photos/citywide-fireworks-01.webp",
+    "latitude": 40.7678347,
+    "longitude": -111.9038429
+  },
+  {
+    "id": "new-orleans-nye-fireworks-2026",
+    "title": "NOLA New Year’s Eve Midnight Fireworks over the Mississippi",
+    "slug": "new-orleans-riverfront-new-year-2027",
+    "country": "US",
+    "state": "LA",
+    "city": "New Orleans",
+    "venue": "Goldring Woldenberg Riverfront Park",
+    "address": "Goldring Woldenberg Riverfront Park, New Orleans, LA 70130",
+    "startDate": "2026-12-31T21:00:00-06:00",
+    "fireworksAt": "2027-01-01T00:00:00-06:00",
+    "timezone": "America/Chicago",
+    "eventType": "nye",
+    "status": "confirmed",
+    "isFree": true,
+    "admissionType": "free",
+    "displayType": "aerial-fireworks",
+    "verificationStatus": "verified",
+    "officialUrl": "https://www.crescentcitycountdown.com/schedule.html",
+    "sourceName": "Crescent City Countdown Club (French Quarter Festivals, Inc.)",
+    "organizer": {
+      "name": "French Quarter Festivals, Inc."
+    },
+    "verifiedAt": "2026-12-16",
+    "lastUpdated": "2026-12-16",
+    "summary": "New Orleans Eve returns to Woldenberg Park from 9 PM to midnight, capped by the NOLA New Year’s Eve midnight fireworks show over the Mississippi.",
+    "description": "The third annual New Orleans Eve celebration returns to Woldenberg Park on Thursday, December 31, 2026, from 9 PM to midnight, with French Quarter Festivals, Inc. hosting the free New Orleans Eve concert along the Mississippi River at Goldring Woldenberg Riverfront Park, supported by New Orleans Co. The organizer’s published schedule lists the 9:00 PM concert and a MIDNIGHT NOLA New Year’s Eve Fireworks Show, with the display set over the Mississippi River. The press release states the free fireworks can be seen along the historic New Orleans Riverfront from the East and West Banks of the Mississippi River, from the Hilton New Orleans Riverside to Goldring Woldenberg Riverfront Park.",
+    "viewingTips": [
+      "The organizers say the display is visible from both the East and West Banks of the Mississippi, so the riverfront stretches well beyond the concert crowd at the park.",
+      "Arrive before 9 PM for the concert headliners; the fireworks themselves only start at midnight."
+    ],
+    "parkingTips": [
+      "Downtown riverfront parking is limited and closes early for the holiday — park outside the core and walk to the riverfront."
+    ],
+    "transitTips": [
+      "Streetcars and buses serve the French Quarter and riverfront; expect heavy boarding after midnight and check your ride plan in advance."
+    ],
+    "safetyNotes": [
+      "Riverfront viewing areas are open with no seating structure — stay clear of the seawall edge and follow police and event staff directions.",
+      "Confetti, sound, and cold wind all peak at midnight; secure loose items and dress for wind off the river."
+    ],
+    "image": "/images/photos/waterfront-fireworks.webp",
+    "latitude": 29.9542868,
+    "longitude": -90.0628556
+  },
+  {
+    "id": "austin-new-year-2026",
+    "title": "Austin’s New Year Fireworks at Auditorium Shores",
+    "slug": "austin-new-year-fireworks-2027",
+    "country": "US",
+    "state": "TX",
+    "city": "Austin",
+    "venue": "Auditorium Shores",
+    "address": "800 W Riverside Dr., Austin, TX 78704",
+    "startDate": "2026-12-31T18:00:00-06:00",
+    "fireworksAt": "2027-01-01T00:00:00-06:00",
+    "endDate": "2027-01-01T00:30:00-06:00",
+    "timezone": "America/Chicago",
+    "eventType": "nye",
+    "status": "confirmed",
+    "isFree": true,
+    "admissionType": "free",
+    "displayType": "aerial-fireworks",
+    "verificationStatus": "verified",
+    "officialUrl": "https://www.austintexas.gov/ace/events/austins-new-year",
+    "sourceName": "City of Austin — Austin Center for Events",
+    "organizer": {
+      "name": "City of Austin — Austin Center for Events"
+    },
+    "verifiedAt": "2026-12-16",
+    "lastUpdated": "2026-12-16",
+    "summary": "Austin’s New Year returns to Auditorium Shores on Lady Bird Lake for a 6 PM-to-12:30 AM festival ending with a midnight fireworks show over the lake.",
+    "description": "The City of Austin’s Austin Center for Events lists Austin’s New Year as a recurring event running December 31, 2026 through January 1, 2027, from 6:00 PM to 12:30 AM at Auditorium Shores, 800 W Riverside Dr. Visit Austin, the official city tourism bureau, describes the same event as free and open to the public, with live music and festive programming capped by a dazzling fireworks display over Lady Bird Lake at midnight. It is one of the largest free New Year’s Eve celebrations in Texas, and the city listing marks it as a recurring event, so it returns to the same lakeside venue year after year.",
+    "viewingTips": [
+      "The show fires over Lady Bird Lake, so shoreline stretches south of the Auditorium Shores main lawn give a wide view of the reflection.",
+      "Gates open at 6 PM for a six-hour block of programming before the midnight finale — the earlier hours are family-friendly."
+    ],
+    "parkingTips": [
+      "Auditorium Shores and Riverside garage capacity is limited on New Year’s Eve; arrive by early afternoon and check posted event closures."
+    ],
+    "transitTips": [
+      "CapMetro buses and the MetroRail serve the Auditorium Shores area; check the holiday timetable and expect slow post-midnight boarding."
+    ],
+    "safetyNotes": [
+      "Follow posted perimeter rules on the lakeside lawn and keep clear of the launch corridor.",
+      "Bottles and glass are typically prohibited at this event — check the current event policy before arriving."
+    ],
+    "image": "/images/photos/waterfront-fireworks.webp",
+    "latitude": 30.2602413,
+    "longitude": -97.7500989
+  },
+  {
+    "id": "san-antonio-celebrate-sa-nye-2026",
+    "title": "Celebrate SA New Year’s Eve Party and Countdown Fireworks",
+    "slug": "san-antonio-celebrate-sa-new-year-2027",
+    "country": "US",
+    "state": "TX",
+    "city": "San Antonio",
+    "venue": "Hemisfair (Civic Park at Hemisfair)",
+    "address": "434 South Alamo Street, San Antonio, TX",
+    "startDate": "2026-12-31T18:00:00-06:00",
+    "fireworksAt": "2027-01-01T00:00:00-06:00",
+    "endDate": "2027-01-01T00:00:00-06:00",
+    "timezone": "America/Chicago",
+    "eventType": "nye",
+    "status": "confirmed",
+    "isFree": true,
+    "admissionType": "free",
+    "displayType": "aerial-fireworks",
+    "verificationStatus": "verified",
+    "officialUrl": "https://saparks.org/events/celebrate-sa-nye-party-and-countdown-4/",
+    "sourceName": "San Antonio Parks Foundation",
+    "organizer": {
+      "name": "San Antonio Parks Foundation"
+    },
+    "verifiedAt": "2026-12-16",
+    "lastUpdated": "2026-12-16",
+    "summary": "Celebrate SA brings a free downtown New Year’s Eve party to Hemisfair from 6 PM to midnight with a spectacular midnight fireworks show.",
+    "description": "The San Antonio Parks Foundation presents Celebrate SA, its New Year’s Eve Party and Countdown 2027, on Thursday, December 31, 2026 from 6 PM to midnight at Hemisfair, 434 South Alamo Street, with programming extending along South Alamo Street, Hemisfair, and La Villita. The organizer calls it downtown San Antonio’s biggest New Year’s Eve celebration, featuring the World’s Greatest Dance Party, live music, carnival rides and games, food, local artisan shopping, and family-friendly activities topped by a spectacular midnight fireworks show. Admission is free, and the event is organized with support from San Antonio businesses.",
+    "viewingTips": [
+      "The party footprint covers Civic Park at Hemisfair plus the South Alamo Street and La Villita blocks, so sightlines vary by where you settle.",
+      "The fireworks are the midnight closer, so an early arrival gets the full dance party and rides before the finale."
+    ],
+    "parkingTips": [
+      "Downtown San Antonio street and garage parking closes down around the event footprint — park outside the perimeter and walk in."
+    ],
+    "transitTips": [
+      "VIA buses serve the downtown Hemisfair corridor; check the holiday schedule and expect crowding on the first post-midnight departures."
+    ],
+    "safetyNotes": [
+      "Carnival rides, fire effects, and dense crowds share the park — supervise children closely and keep bags closed in the crush.",
+      "Follow event staff directions around the launch zone and during the exit."
+    ],
+    "image": "/images/photos/citywide-fireworks-02.webp",
+    "latitude": 29.419853,
+    "longitude": -98.4840819
+  },
+  {
+    "id": "san-antonio-six-flags-nye-2026",
+    "title": "Six Flags Fiesta Texas New Year’s 360 Fireworks",
+    "slug": "san-antonio-six-flags-new-year-2027",
+    "country": "US",
+    "state": "TX",
+    "city": "San Antonio",
+    "venue": "Six Flags Fiesta Texas",
+    "address": "17000 IH-10 West, San Antonio, TX 78257",
+    "startDate": "2026-12-31T22:00:00-06:00",
+    "fireworksAt": "2026-12-31T22:00:00-06:00",
+    "endDate": "2026-12-31T23:00:00-06:00",
+    "timezone": "America/Chicago",
+    "eventType": "nye",
+    "status": "confirmed",
+    "isFree": false,
+    "admissionType": "paid",
+    "displayType": "aerial-fireworks",
+    "verificationStatus": "verified",
+    "officialUrl": "https://www.sixflags.com/fiestatexas/events/new-years-fireworks-celebration",
+    "sourceName": "Six Flags Fiesta Texas",
+    "organizer": {
+      "name": "Six Flags Fiesta Texas"
+    },
+    "verifiedAt": "2026-12-16",
+    "lastUpdated": "2026-12-16",
+    "summary": "Six Flags Fiesta Texas launches South Texas’s largest fireworks display at 10:00 PM on New Year’s Eve, with the park open until 11:00 PM.",
+    "description": "The park’s official event page lists the New Year’s 360 Fireworks Celebration on December 31, 2026 with a 10:00 PM fireworks launch time. Six Flags Fiesta Texas describes it as South Texas’s largest fireworks display, with thousands of fireworks launching from atop the towering quarry walls surrounding the park to create a 360-degree spectacle, and confirms the park stays open until 11:00 PM on New Year’s Eve. Because the display happens inside the park, it is a ticketed event: park admission is required to watch it in person, and the in-park vantage points are what make the quarry-wall effect work.",
+    "viewingTips": [
+      "The quarry walls are the backdrop, so in-park sightlines are dramatically different from anything visible from the highway.",
+      "The 10:00 PM launch is a family-friendly hour and the park closes at 11:00 PM, which makes it an easy early finish."
+    ],
+    "parkingTips": [
+      "Park-admitted vehicles fill the Fiesta Texas lots quickly on holiday nights; arrive in the afternoon if you want a close spot."
+    ],
+    "transitTips": [
+      "There is no practical transit for the late return trip — plan for a designated driver or rideshare pickup outside the gates."
+    ],
+    "safetyNotes": [
+      "Pyrotechnics launch from the quarry walls around the park — stay behind the marked fall-out zones and follow park staff instructions.",
+      "Wind can cancel or delay aerial displays, so check the park’s same-day announcements."
+    ],
+    "image": "/images/photos/festival-fireworks.webp",
+    "latitude": 29.5997891,
+    "longitude": -98.6088715
+  },
+  {
+    "id": "charlotte-clt-nye-2026",
+    "title": "CLT NYE Fireworks at Truist Field",
+    "slug": "charlotte-clt-nye-new-year-2027",
+    "country": "US",
+    "state": "NC",
+    "city": "Charlotte",
+    "venue": "Truist Field",
+    "address": "324 S. Mint St., Charlotte, NC 28202",
+    "startDate": "2026-12-31T20:00:00-05:00",
+    "fireworksAt": "2027-01-01T00:00:00-05:00",
+    "timezone": "America/New_York",
+    "eventType": "nye",
+    "status": "confirmed",
+    "isFree": false,
+    "admissionType": "paid",
+    "displayType": "aerial-fireworks",
+    "verificationStatus": "verified",
+    "officialUrl": "https://charlottenewsroom.com/2026/12/14/clt-nye-returns-to-truist-field-for-new-years-eve-celebrations/",
+    "sourceName": "Charlotte Newsroom (City of Charlotte)",
+    "organizer": {
+      "name": "City of Charlotte"
+    },
+    "verifiedAt": "2026-12-16",
+    "lastUpdated": "2026-12-16",
+    "summary": "Charlotte’s official New Year’s Eve celebration returns to Truist Field with a ticketed festival and a fireworks show at midnight.",
+    "description": "The City of Charlotte announced on December 14, 2026, that CLT NYE returns to Truist Field at 324 S. Mint St. for New Year’s Eve celebrations on Thursday, December 31. The event begins at 8 PM and concludes after the fireworks, with a fireworks show kicking off at midnight to usher in 2027. The program includes Light the Knights activities, light displays, and a market inside the ballpark, and the city newsroom and the venue’s own event page both list general admission at $16, with a $46 ticket option that also includes access to skating and snow tubing. It is a ticketed in-ballpark event rather than a free street viewing.",
+    "viewingTips": [
+      "The show fires inside the ballpark bowl, so a general-admission ticket puts you inside the seating bowl looking up at the shells.",
+      "Skating and snow tubing activities run as part of the premium ticket, which gives families something to do between 8 PM and midnight."
+    ],
+    "parkingTips": [
+      "Uptown Charlotte garages and the Truist Field lots fill well before the 8 PM start — plan for a walk from an adjacent garage."
+    ],
+    "transitTips": [
+      "The LYNX light rail serves Uptown Charlotte and stops near the ballpark; check the holiday schedule for late-night service."
+    ],
+    "safetyNotes": [
+      "Follow ballpark staff instructions and posted entry rules, and keep the walkways clear during the fireworks.",
+      "Cold weather applies for an outdoor ballpark evening from 8 PM to midnight — dress in layers."
+    ],
+    "image": "/images/photos/stadium-fireworks.webp",
+    "latitude": 35.2282809,
+    "longitude": -80.8487706
+  },
+  {
+    "id": "raleigh-first-night-2026",
+    "title": "First Night Raleigh 2027 — Acorn Drop and New Year’s Eve Countdown",
+    "slug": "raleigh-first-night-new-year-2027",
+    "country": "US",
+    "state": "NC",
+    "city": "Raleigh",
+    "venue": "Fayetteville Street and City Plaza, Downtown Raleigh",
+    "address": "400 Fayetteville St, Raleigh, NC 27601",
+    "startDate": "2026-12-31T14:00:00-05:00",
+    "endDate": "2027-01-01T00:00:00-05:00",
+    "timezone": "America/New_York",
+    "eventType": "nye",
+    "status": "tentative",
+    "isFree": false,
+    "admissionType": "paid",
+    "displayType": "hybrid",
+    "verificationStatus": "pending",
+    "officialUrl": "https://www.visitraleigh.com/event/first-night-raleigh-2027/113238/",
+    "sourceName": "Visit Raleigh / Greater Raleigh Convention and Visitors Bureau",
+    "organizer": {
+      "name": "Artsplosure"
+    },
+    "verifiedAt": "2026-12-16",
+    "lastUpdated": "2026-12-16",
+    "summary": "First Night Raleigh 2027 runs 2 PM to midnight on Fayetteville Street with the Raleigh Acorn Drop, and pyrotechnics remain unconfirmed by the organizer.",
+    "description": "Visit Raleigh lists First Night Raleigh 2027 for December 31, 2026 from 2 PM to midnight on Fayetteville Street, presented by Artsplosure, with adult tickets at $17.43, children $16, and children five and under free. The visitor bureau describes the night as capped off with the famous Raleigh Acorn Drop and a spectacular fireworks show. The organizer’s own published schedule, however, lists an early Acorn Drop at 7:00 PM and a late Acorn Drop at 12:00 AM alongside an early countdown and laser light show at 7:00 PM and a midnight countdown and laser light show at 12:00 AM, with no fireworks entry and no launch time. Because the official sources disagree on whether pyrotechnics are part of the program, this listing is marked pending and no fireworks launch time is recorded.",
+    "viewingTips": [
+      "The Acorn Drop is the confirmed centerpiece and is visible from Fayetteville Street and City Plaza; it happens twice, at 7:00 PM and again at midnight.",
+      "A ticket is required for the Acorn Drop, the amusement rides, and the indoor venues — pick up credentials early to avoid the queue."
+    ],
+    "parkingTips": [
+      "Downtown Raleigh street and deck parking is closed or restricted for the festival footprint; use a deck outside the closure and walk."
+    ],
+    "transitTips": [
+      "GoRaleigh buses and the downtown park-and-ride cover the festival area; check the holiday timetable and expect long post-midnight queues."
+    ],
+    "safetyNotes": [
+      "Crowds concentrate at the Acorn Drop in City Plaza at 7 PM and midnight — keep children close and follow street team instructions.",
+      "The event is alcohol-adjacent and late-running; agree on a meeting point in advance."
+    ],
+    "image": "/images/photos/citywide-fireworks-03.webp",
+    "latitude": 35.7753341,
+    "longitude": -78.6399624
+  },
+  {
+    "id": "kemah-boardwalk-nye-2026",
+    "title": "Kemah Boardwalk New Year’s Eve Fireworks over Galveston Bay",
+    "slug": "kemah-boardwalk-new-year-2027",
+    "country": "US",
+    "state": "TX",
+    "city": "Kemah",
+    "venue": "Kemah Boardwalk",
+    "address": "215 Kipp Avenue, Kemah, TX 77565",
+    "startDate": "2026-12-31T13:00:00-06:00",
+    "fireworksAt": "2026-12-31T21:30:00-06:00",
+    "endDate": "2026-12-31T21:30:00-06:00",
+    "timezone": "America/Chicago",
+    "eventType": "nye",
+    "status": "confirmed",
+    "isFree": true,
+    "admissionType": "free",
+    "displayType": "aerial-fireworks",
+    "verificationStatus": "verified",
+    "officialUrl": "https://www.kemahboardwalk.com/nye-celebration",
+    "sourceName": "Kemah Boardwalk",
+    "organizer": {
+      "name": "Kemah Boardwalk"
+    },
+    "verifiedAt": "2026-12-16",
+    "lastUpdated": "2026-12-16",
+    "summary": "Kemah Boardwalk celebrates New Year’s Eve from 1 PM with free live music and entertainment, capping the night with 9:30 PM fireworks over Galveston Bay.",
+    "description": "Kemah Boardwalk’s official New Year’s Eve page invites guests to ring in 2027 on December 31, 2026 from 1 to 9:30 PM, with live music, entertainment, and fireworks free to the public, and states plainly that fireworks begin at 9:30 PM. The show is fired over Galveston Bay, with the Boardwalk’s Clear Lake and bay frontage as the viewing ground. This is a free evening celebration roughly half an hour from downtown Houston, and the 9:30 PM launch makes it one of the earliest fireworks of the Houston-area holiday night.",
+    "viewingTips": [
+      "The boardwalk frontage onto Clear Lake and Galveston Bay is the viewing ground; arrive in the afternoon for a frontage spot.",
+      "Fireworks at 9:30 PM means you are home before the worst of the midnight traffic on the Houston side of the bay."
+    ],
+    "parkingTips": [
+      "Kemah Boardwalk parking fills quickly on holiday nights — use the boardwalk’s own lots early and check for closures before heading back."
+    ],
+    "transitTips": [
+      "There is no rail service to Kemah; driving from the Houston area is the norm, so plan the return trip around the 9:30 PM show."
+    ],
+    "safetyNotes": [
+      "Stay back from the bay edge during the launch and follow boardwalk staff instructions.",
+      "Sea wind picks up in the evening; secure loose items and dress for wind."
+    ],
+    "image": "/images/photos/beach-fireworks.webp",
+    "latitude": 29.546962,
+    "longitude": -95.0179043
+  },
+  {
+    "id": "houston-post-nye-2026",
+    "title": "POST Houston Skylawn New Year’s Eve Fireworks",
+    "slug": "houston-post-new-year-2027",
+    "country": "US",
+    "state": "TX",
+    "city": "Houston",
+    "venue": "POST Houston — Skylawn rooftop",
+    "address": "401 Franklin St, Houston, TX 77201",
+    "startDate": "2026-12-31T21:00:00-06:00",
+    "fireworksAt": "2027-01-01T00:00:00-06:00",
+    "endDate": "2027-01-01T02:00:00-06:00",
+    "timezone": "America/Chicago",
+    "eventType": "nye",
+    "status": "confirmed",
+    "isFree": false,
+    "admissionType": "paid",
+    "displayType": "aerial-fireworks",
+    "verificationStatus": "verified",
+    "officialUrl": "https://www.posthtx.com/event/post-new-years-eve-celebration-2",
+    "sourceName": "POST Houston",
+    "organizer": {
+      "name": "POST Houston"
+    },
+    "verifiedAt": "2026-12-16",
+    "lastUpdated": "2026-12-16",
+    "summary": "POST Houston’s ticketed Skylawn rooftop party runs 9 PM to 2 AM and builds to a midnight fireworks show by Celestial Displays.",
+    "description": "POST Houston stages a New Year’s Eve celebration on Skylawn from 9 PM to 2 AM on December 31, 2026, and the official page states that it builds to a midnight fireworks show by Celestial Displays, with fireworks launching from multiple zones across the Houston skyline. The rooftop program includes the Winter Wonderlawn holiday installation, cirque performers, roaming characters, caricature artists, multiple DJs, rooftop bars, and late-night bites. The event is ticketed for every guest — the organizer states that tickets are required to access the rooftop and that general admission and VIP tickets are available, with a clear bag policy in place. This is a private, paid rooftop celebration rather than a free public viewing site.",
+    "viewingTips": [
+      "The fireworks launch from multiple zones, so the whole rooftop has a view rather than one designated stage — upgrade to a VIP tier only if you want a specific vantage.",
+      "Tickets are required for every individual and prices rise as the date approaches."
+    ],
+    "parkingTips": [
+      "POST Houston sits in the downtown warehouse district; reserve a garage space ahead of time and expect the exit to be slow after 2 AM."
+    ],
+    "transitTips": [
+      "METRORail and the downtown bus network stop near the site, but check the holiday timetable — the party ends after the last express runs."
+    ],
+    "safetyNotes": [
+      "A clear bag policy applies to rooftop entry — check the published rules before you arrive.",
+      "Rooftop wind exposure is real in December; bring layers for the outdoor portion of the night."
+    ],
+    "image": "/images/photos/skyline-fireworks.webp",
+    "latitude": 29.7661433,
+    "longitude": -95.3645401
+  },
+  {
+    "id": "atlanta-peach-drop-nye-2026",
+    "title": "Atlanta New Year’s Eve Peach Drop Drone Show at Underground Atlanta",
+    "slug": "atlanta-peach-drop-new-year-2027",
+    "country": "US",
+    "state": "GA",
+    "city": "Atlanta",
+    "venue": "Underground Atlanta",
+    "address": "50 Upper Alabama Street, Atlanta, GA 30303",
+    "startDate": "2026-12-31T19:00:00-05:00",
+    "fireworksAt": "2027-01-01T00:00:00-05:00",
+    "timezone": "America/New_York",
+    "eventType": "nye",
+    "status": "confirmed",
+    "isFree": true,
+    "admissionType": "free",
+    "displayType": "drone-show",
+    "verificationStatus": "verified",
+    "officialUrl": "https://www.atlantaga.gov/Home/Components/News/News/16848/1338",
+    "sourceName": "City of Atlanta — Office of Communications",
+    "organizer": {
+      "name": "City of Atlanta"
+    },
+    "verifiedAt": "2026-12-16",
+    "lastUpdated": "2026-12-16",
+    "summary": "Atlanta’s Peach Drop returns to Underground Atlanta on December 31, with festivities from 7 PM and a drone countdown display at midnight.",
+    "description": "The City of Atlanta announced on December 14, 2026, that the New Year’s Eve Peach Drop Festival returns to Underground Atlanta on Thursday, December 31, 2026, with festivities beginning at 7:00 PM and the Peach Drop drone show at midnight. The city describes the Peach Drop as Atlanta’s signature special drone countdown display, a revived Downtown tradition with free entry to the festival, and notes that Live Nation will produce the event. This is a drone display rather than a pyrotechnic fireworks show — the countdown is formed by illuminated drones over Downtown, which is why it is catalogued separately from the confirmed aerial fireworks listings.",
+    "viewingTips": [
+      "The drones form the countdown above Downtown Atlanta, so open sightlines from the plaza level and from nearby elevated walkways both work.",
+      "Festivities begin at 7 PM, giving families time to settle before the midnight drone display."
+    ],
+    "parkingTips": [
+      "Underground Atlanta’s own garages and the surrounding deck fill quickly on New Year’s Eve — arrive early and check posted closure routes."
+    ],
+    "transitTips": [
+      "MARTA stations serve Downtown Atlanta within a short walk of the plaza; check holiday service levels for the post-midnight exit."
+    ],
+    "safetyNotes": [
+      "Follow event staff directions in the plaza and keep clear of the festival footprint during the countdown.",
+      "The drone display is not pyrotechnics, but the surrounding festival crowd still fills the streets around the plaza."
+    ],
+    "image": "/images/photos/skyline-fireworks.webp",
+    "latitude": 33.7523516,
+    "longitude": -84.3901302
+  },
+  {
+    "id": "portland-new-year-square-2026",
+    "title": "Portland New Year’s Eve Drone Shows at Pioneer Courthouse Square",
+    "slug": "portland-pioneer-square-new-year-2027",
+    "country": "US",
+    "state": "OR",
+    "city": "Portland",
+    "venue": "Pioneer Courthouse Square",
+    "address": "701 SW 6th Ave., Portland, OR 97204",
+    "startDate": "2026-12-31T20:00:00-08:00",
+    "fireworksAt": "2026-12-31T21:00:00-08:00",
+    "endDate": "2027-01-01T00:30:00-08:00",
+    "timezone": "America/Los_Angeles",
+    "eventType": "nye",
+    "status": "confirmed",
+    "isFree": true,
+    "admissionType": "free",
+    "displayType": "drone-show",
+    "verificationStatus": "verified",
+    "officialUrl": "https://www.thesquarepdx.org/event/new-years-eve-downtown-presented-by-boeing-live-drones-dancing-and-fun-in-the-square/",
+    "sourceName": "Pioneer Courthouse Square (The Square)",
+    "organizer": {
+      "name": "Pioneer Courthouse Square"
+    },
+    "verifiedAt": "2026-12-16",
+    "lastUpdated": "2026-12-16",
+    "summary": "Portland’s New Year’s Eve returns to Pioneer Courthouse Square with two free drone shows, at 9 PM and 11:50 PM, plus an all-ages dance party.",
+    "description": "The Square’s New Year’s Eve Downtown event runs December 31, 2026 from 8 PM to 12:30 AM on January 1, and the organizer describes two free live drone shows and a large-scale, all-ages dance party. The published schedule lists an 8 PM Video Dance Attack party, a first family-friendly drone show at 9 PM, a second countdown drone display at 11:50 PM, and the party wrapping up at 12:30 AM, with food, hot cocoa, and mocktails for sale throughout the night. The City of Portland separately confirmed that the Square hosts a free dance party with weather-dependent drone shows from 8 PM to 12:30 AM on December 31. This is a drone display rather than a pyrotechnic fireworks show.",
+    "viewingTips": [
+      "Two drone shows means a family-friendly 9 PM option and a 11:50 PM countdown option from the same square.",
+      "The Square is open air and the drone displays are weather dependent — the city notes the shows depend on conditions."
+    ],
+    "parkingTips": [
+      "Downtown Portland garages and street parking are restricted around the Square for the event — park outside the closure and walk."
+    ],
+    "transitTips": [
+      "MAX light rail and the downtown streetcar loop stop within a few blocks of the Square; expect crowded platforms after midnight."
+    ],
+    "safetyNotes": [
+      "The square fills to standing-room capacity; keep children close near the stage and stage-front area.",
+      "Wet December weather is common in Portland — the drone displays are weather dependent and may be shortened or dropped."
+    ],
+    "image": "/images/photos/citywide-fireworks-04.webp",
+    "latitude": 45.5189007,
+    "longitude": -122.6792966
+  },
+  {
+    "id": "denver-downtown-nye-2026",
+    "title": "Denver New Year’s Eve Fireworks over 16th Street",
+    "slug": "denver-downtown-fireworks-new-year-2027",
+    "country": "US",
+    "state": "CO",
+    "city": "Denver",
+    "venue": "16th Street Mall",
+    "address": "1001 16th St., Denver, CO 80202",
+    "startDate": "2026-12-31T21:00:00-07:00",
+    "fireworksAt": "2026-12-31T21:00:00-07:00",
+    "endDate": "2027-01-01T00:00:00-07:00",
+    "timezone": "America/Denver",
+    "eventType": "nye",
+    "status": "confirmed",
+    "isFree": true,
+    "admissionType": "free",
+    "displayType": "aerial-fireworks",
+    "verificationStatus": "verified",
+    "officialUrl": "https://visitdenver.com/event/new-years-eve-fireworks/141286/",
+    "sourceName": "Visit Denver Convention & Visitors Bureau",
+    "organizer": {
+      "name": "Visit Denver and the Downtown Denver BID"
+    },
+    "verifiedAt": "2026-12-16",
+    "lastUpdated": "2026-12-16",
+    "summary": "Denver’s downtown fireworks return on 16th Street with two free shows at 9 PM and midnight, fired from rooftop locations.",
+    "description": "Visit Denver lists the New Year’s Eve Fireworks on December 31, 2026 at 16th Street, 1001 16th St., and describes a long-running downtown tradition in which there are two free shows, 9 PM and midnight, fired from two rooftop locations. The bureau names 16th Street as the best spot to see the shows, and the event is produced with the Downtown Denver Business Improvement District. The early 9 PM show makes Denver one of the easiest midnight celebrations to attend with children, since the second display starts after most families have already been home for a while.",
+    "viewingTips": [
+      "The organizer names 16th Street as the best viewing spot, and the shells launch from rooftop locations along the mall.",
+      "Two shows at 9 PM and midnight means you can time your visit to either one."
+    ],
+    "parkingTips": [
+      "Downtown Denver garages and street parking are heavily restricted on New Year’s Eve — use a garage outside the closure zone and walk to the mall."
+    ],
+    "transitTips": [
+      "RTD light rail and free MallRide shuttles serve 16th Street; check holiday service hours for the trip home after midnight."
+    ],
+    "safetyNotes": [
+      "Rooftop launch sites mean the mall and adjacent rooftops are closed or restricted — follow the closure signage.",
+      "Free rideshare hail points sit outside the mall; agree on a meeting corner several blocks away before the countdown."
+    ],
+    "image": "/images/photos/citywide-fireworks-05.webp",
+    "latitude": 39.7482315,
+    "longitude": -104.9945439
+  },
+  {
+    "id": "baltimore-inner-harbor-nye-2026",
+    "title": "Baltimore New Year’s Eve Spectacular on the Inner Harbor",
+    "slug": "baltimore-inner-harbor-new-year-2027",
+    "country": "US",
+    "state": "MD",
+    "city": "Baltimore",
+    "venue": "Inner Harbor (fireworks barges between Point Park and Domino Sugar)",
+    "address": "401 Light Street, Baltimore, MD 21202",
+    "startDate": "2026-12-31T19:00:00-05:00",
+    "fireworksAt": "2027-01-01T00:00:00-05:00",
+    "timezone": "America/New_York",
+    "eventType": "nye",
+    "status": "confirmed",
+    "isFree": true,
+    "admissionType": "free",
+    "displayType": "aerial-fireworks",
+    "verificationStatus": "verified",
+    "officialUrl": "https://www.baltimorecity.gov/mayor/news-media/press-releases/2026-12-01-mayor-brandon-m-scott-and-the-mayors-office-of-arts-culture-entertainment-to-present-baltimores-second-annual-new-years-eve-spectacular",
+    "sourceName": "City of Baltimore — Mayor’s Office of Arts, Culture & Entertainment",
+    "organizer": {
+      "name": "City of Baltimore — Mayor's Office of Arts, Culture & Entertainment"
+    },
+    "verifiedAt": "2026-12-16",
+    "lastUpdated": "2026-12-16",
+    "summary": "Baltimore’s free New Year’s Eve Spectacular starts at 7 PM along the Inner Harbor, with fireworks launching at midnight from multiple waterfront locations.",
+    "description": "Mayor Brandon M. Scott and the Mayor’s Office of Arts, Culture and Entertainment announced on December 1, 2026, that they will host the annual New Year’s Eve Spectacular on Thursday, December 31, 2026. The free celebration begins at 7 PM along the Inner Harbor with live performances, DJ sets, food vendors, and family-friendly activities, and the Inner Harbor serves as the backdrop with fireworks launching at midnight from multiple locations along the waterfront. The city notes the display is designed to extend the celebration beyond a single viewing area, and Visit Baltimore adds that barges are positioned between Point Park and Domino Sugar and in the Inner Harbor Channel so spectators at both the Inner Harbor and Federal Hill can take part.",
+    "viewingTips": [
+      "Barges sit between Point Park and Domino Sugar and in the Inner Harbor Channel, so the display reads from the Harbor and from Federal Hill.",
+      "Pre-firework entertainment begins in the early evening, giving families a long window before the midnight launch."
+    ],
+    "parkingTips": [
+      "Inner Harbor garages and lots fill ahead of the 7 PM start — park early and walk to the waterfront."
+    ],
+    "transitTips": [
+      "Light Rail and MARC serve the Inner Harbor area; check the holiday timetable for service after midnight."
+    ],
+    "safetyNotes": [
+      "The waterfront perimeter closes for the launch — follow the city and event staff instructions around the barge exclusion areas.",
+      "Harbor wind picks up after dark; bring layers and keep a safe distance from the seawall."
+    ],
+    "image": "/images/photos/waterfront-fireworks.webp",
+    "latitude": 39.2859597,
+    "longitude": -76.6120433
+  },
+  {
+    "id": "tampa-riverwalk-nye-2026",
+    "title": "Tampa New Year’s Eve Fireworks over the Hillsborough River",
+    "slug": "tampa-riverwalk-new-year-2027",
+    "country": "US",
+    "state": "FL",
+    "city": "Tampa",
+    "venue": "Tampa Convention Center basin (viewing along the Tampa Riverwalk)",
+    "address": "201 N Franklin St Suite 2900, Tampa, FL 33602",
+    "startDate": "2026-12-31T21:00:00-05:00",
+    "fireworksAt": "2027-01-01T00:00:00-05:00",
+    "endDate": "2027-01-01T01:00:00-05:00",
+    "timezone": "America/New_York",
+    "eventType": "nye",
+    "status": "confirmed",
+    "isFree": true,
+    "admissionType": "free",
+    "displayType": "aerial-fireworks",
+    "verificationStatus": "verified",
+    "officialUrl": "https://thetampariverwalk.com/events/new-years-eve.html",
+    "sourceName": "Friends of the Tampa Riverwalk",
+    "organizer": {
+      "name": "Friends of the Tampa Riverwalk"
+    },
+    "verifiedAt": "2026-12-16",
+    "lastUpdated": "2026-12-16",
+    "summary": "Friends of the Tampa Riverwalk stages free New Year’s Eve fireworks over the Tampa Convention Center basin, with viewing along the Riverwalk.",
+    "description": "Friends of the Tampa Riverwalk will welcome 2027 with a New Year’s Eve fireworks display over the Tampa Convention Center basin on Thursday, December 31, 2026. The organizer states the fireworks are free and open to the public with viewing along the Riverwalk, and lists the show above the Hillsborough River at 12 AM, with a paid VIP viewing area at Jackson’s Bistro, Bar & Sushi open from 9 PM to 1 AM. The organizer’s event calendar entry runs the celebration from 9 PM on December 31 to 1 AM on January 1, and notes an age restriction for attending the event.",
+    "viewingTips": [
+      "The whole Riverwalk is the free viewing corridor for the display over the Convention Center basin.",
+      "A paid VIP terrace at Jackson’s Bistro gives a closer patio view; general viewing along the Riverwalk is free."
+    ],
+    "parkingTips": [
+      "Downtown Tampa garages and the Riverwalk parking system are restricted on New Year’s Eve — use a garage outside the closure zone."
+    ],
+    "transitTips": [
+      "HART buses and the downtown streetcar serve the Riverwalk; check the holiday schedule for post-midnight service."
+    ],
+    "safetyNotes": [
+      "Follow event staff instructions along the Riverwalk and stay out of the launch area in the Convention Center basin.",
+      "The organizer lists an age restriction for the event — check the current terms before bringing children."
+    ],
+    "image": "/images/photos/waterfront-fireworks.webp",
+    "latitude": 27.9419672,
+    "longitude": -82.4566185
+  },
+  {
+    "id": "miami-beach-ocean-drive-nye-2026",
+    "title": "Miami Beach New Year’s Eve Fireworks on Ocean Drive",
+    "slug": "miami-beach-ocean-drive-new-year-2027",
+    "country": "US",
+    "state": "FL",
+    "city": "Miami Beach",
+    "venue": "Lummus Park beachfront, Ocean Drive",
+    "address": "Lummus Park, 1100 Ocean Drive, Miami Beach, FL 33139",
+    "startDate": "2026-12-31T23:00:00-05:00",
+    "fireworksAt": "2026-12-31T23:59:00-05:00",
+    "timezone": "America/New_York",
+    "eventType": "nye",
+    "status": "confirmed",
+    "isFree": true,
+    "admissionType": "free",
+    "displayType": "aerial-fireworks",
+    "verificationStatus": "verified",
+    "officialUrl": "https://events.miamibeachfl.gov/event/new-years-eve-fireworks-on-ocean-drive/",
+    "sourceName": "City of Miami Beach",
+    "organizer": {
+      "name": "City of Miami Beach and the Ocean Drive Association"
+    },
+    "verifiedAt": "2026-12-16",
+    "lastUpdated": "2026-12-16",
+    "summary": "Miami Beach fires New Year’s Eve fireworks at Lummus Park at 11:59 PM on Ocean Drive, presented by the city and the Ocean Drive Association.",
+    "description": "The City of Miami Beach’s official events calendar lists New Year’s Eve Fireworks on Ocean Drive for Thursday, December 31, and states that fireworks will be launched at the Lummus Park beachfront beginning at 11:59 PM on Dec. 31. The event is presented by the city and the Ocean Drive Association with support from local businesses, and the listed venue is Ocean Drive from 5 to 13 streets. The 11:59 PM launch makes this one of the earliest midnight displays in the country and a natural extension of the downtown Miami Bayfront celebration for anyone already on the barrier islands.",
+    "viewingTips": [
+      "The launch is at the Lummus Park beachfront, and the listed viewing span runs along Ocean Drive from 5 to 13 streets.",
+      "A 11:59 PM launch means the show starts before the midnight hour — arrive early if you want a clear line of sight."
+    ],
+    "parkingTips": [
+      "Ocean Drive street parking and nearby garages fill hours ahead on New Year’s Eve — use a garage and walk, and check event closures."
+    ],
+    "transitTips": [
+      "Miami Beach Trolley and the city’s free shuttle pattern cover Ocean Drive on holiday nights; expect heavy boarding after the show."
+    ],
+    "safetyNotes": [
+      "The beachfront is open with no fixed seating — stay clear of the surf line and follow city and police instructions.",
+      "Ocean Drive crowds are dense; keep valuables close and watch for pickpockets in the packed viewing zone."
+    ],
+    "image": "/images/photos/beach-fireworks.webp",
+    "latitude": 25.7806133,
+    "longitude": -80.1298933
+  },
+  {
+    "id": "lake-las-vegas-nye-2026",
+    "title": "Lake Las Vegas New Year’s Eve Fireworks Over the Lake",
+    "slug": "lake-las-vegas-new-year-2027",
+    "country": "US",
+    "state": "NV",
+    "city": "Henderson",
+    "venue": "Lake Las Vegas",
+    "address": "Lake Las Vegas, Henderson, NV",
+    "startDate": "2026-12-31T21:00:00-08:00",
+    "fireworksAt": "2026-12-31T21:00:00-08:00",
+    "timezone": "America/Los_Angeles",
+    "eventType": "nye",
+    "status": "confirmed",
+    "admissionType": "unknown",
+    "displayType": "aerial-fireworks",
+    "verificationStatus": "verified",
+    "officialUrl": "https://lakelasvegas.com/events/",
+    "sourceName": "Lake Las Vegas",
+    "organizer": {
+      "name": "Lake Las Vegas"
+    },
+    "verifiedAt": "2026-12-16",
+    "lastUpdated": "2026-12-16",
+    "summary": "Lake Las Vegas lists New Year’s Eve Fireworks Over The Lake on December 31 at 9 PM, a separate Henderson-area display from the Strip celebration.",
+    "description": "The official Lake Las Vegas events page lists “New Year’s Eve Fireworks Over The Lake” for Thursday, December 31 at 9 PM under the headline “Ring In 2027 at Lake Las Vegas.” Lake Las Vegas is a master-planned community in Henderson, roughly half an hour southeast of the Las Vegas Strip, so this display is a separate option from the Strip’s America’s Party celebration. The official listing does not state admission terms or a viewing map, so entry details should be confirmed with the community before travelling, and no end time is published.",
+    "viewingTips": [
+      "The show is over the lake itself, so shoreline and lakefront viewing is the natural vantage — check the community’s own notices on designated viewing areas.",
+      "A 9 PM start keeps it well before the Strip’s midnight finales, which suits families driving back to the Las Vegas Valley."
+    ],
+    "parkingTips": [
+      "The official listing does not publish parking or access details — contact the community before driving in for the fireworks."
+    ],
+    "transitTips": [
+      "There is no fixed rail service in Henderson; plan a driving trip and check for community shuttle information before you leave."
+    ],
+    "safetyNotes": [
+      "Set your own meeting point away from the launch shoreline — the community publishes its own rules for the evening.",
+      "December desert nights drop fast after sunset; bring warm layers for the drive home."
+    ],
+    "image": "/images/photos/lake-fireworks.webp",
+    "latitude": 36.114479,
+    "longitude": -114.9180874
+  },
+  {
+    "id": "jacksonville-st-johns-nye-2026",
+    "title": "Jacksonville New Year’s Eve Fireworks over the St. Johns River",
+    "slug": "jacksonville-st-johns-river-new-year-2027",
+    "country": "US",
+    "state": "FL",
+    "city": "Jacksonville",
+    "venue": "St. Johns River (barge between the Acosta and Main Street bridges)",
+    "address": "Downtown Jacksonville riverfront, Jacksonville, FL",
+    "startDate": "2026-12-31T23:59:00-05:00",
+    "fireworksAt": "2027-01-01T00:00:00-05:00",
+    "endDate": "2027-01-01T00:08:00-05:00",
+    "timezone": "America/New_York",
+    "eventType": "nye",
+    "status": "confirmed",
+    "isFree": true,
+    "admissionType": "free",
+    "displayType": "aerial-fireworks",
+    "verificationStatus": "verified",
+    "officialUrl": "https://events.jacksonville.gov/special-events/new-year-s-eve",
+    "sourceName": "City of Jacksonville",
+    "organizer": {
+      "name": "City of Jacksonville"
+    },
+    "verifiedAt": "2026-12-16",
+    "lastUpdated": "2026-12-16",
+    "summary": "The City of Jacksonville fires its New Year’s Eve display at midnight from a barge on the St. Johns River between the Acosta and Main Street bridges.",
+    "description": "The City of Jacksonville’s official special events page lists New Year’s Eve Fireworks on December 31, 2026 at midnight and states that the city will present its annual display at 12:00 a.m. on January 1, 2027. Fireworks launch from a barge on the St. Johns River located between the Acosta and Main Street bridges, and the presentation lasts approximately eight minutes. The city directs attendees to the downtown waterfront to find a viewing spot before midnight, with viewing from the north and south riverbanks, the Brooklyn area, and Riverside along the downtown stretch.",
+    "viewingTips": [
+      "The launch barge sits between the Acosta and Main Street bridges, so the stretches of riverbank on either side of that span line up with the display.",
+      "The show runs about eight minutes, so claim a spot well before midnight rather than arriving as the countdown starts."
+    ],
+    "parkingTips": [
+      "Downtown Jacksonville street and garage parking closes down around the event — park outside the closure zone and walk to the riverfront."
+    ],
+    "transitTips": [
+      "JAX Ride buses and the Skyway monorail serve the downtown riverfront; check the holiday schedule for service after the finale."
+    ],
+    "safetyNotes": [
+      "Follow the city’s road closures and riverfront exclusion zones around the barge launch corridor.",
+      "The riverfront is exposed — bring layers and keep children close near the seawall."
+    ],
+    "image": "/images/photos/bridge-fireworks.webp",
+    "latitude": 30.3201204,
+    "longitude": -81.6383666
+  },
+  {
+    "id": "cincinnati-elm-street-early-fireworks-2026",
+    "title": "Cincinnati Elm Street Plaza Early New Year’s Eve Fireworks",
+    "slug": "cincinnati-elm-street-plaza-early-fireworks-2027",
+    "country": "US",
+    "state": "OH",
+    "city": "Cincinnati",
+    "venue": "Elm Street Plaza",
+    "address": "150 West Fifth Street, Cincinnati, OH 45202",
+    "startDate": "2026-12-31T18:00:00-05:00",
+    "fireworksAt": "2026-12-31T19:30:00-05:00",
+    "timezone": "America/New_York",
+    "eventType": "nye",
+    "status": "confirmed",
+    "isFree": true,
+    "admissionType": "free",
+    "displayType": "aerial-fireworks",
+    "verificationStatus": "verified",
+    "officialUrl": "https://elmstreetplazacincy.com/event/new-years-eve-at-elm-street-plaza/",
+    "sourceName": "Elm Street Plaza (3CDC)",
+    "organizer": {
+      "name": "3CDC"
+    },
+    "seriesId": "cincinnati-elm-street-plaza-2026",
+    "verifiedAt": "2026-12-16",
+    "lastUpdated": "2026-12-16",
+    "summary": "Downtown Cincinnati’s Elm Street Plaza kicks off its New Year’s Eve celebration with a free 7:30 PM fireworks show over the ice rink.",
+    "description": "Elm Street Plaza in downtown Cincinnati runs its New Year’s Eve celebration on Thursday, December 31, from 6:00 PM to 1:00 AM, and the official listing states that at 7:30 PM attendees can enjoy an early fireworks show paired with a kid-friendly bubble toast. The plaza is an outdoor ice rink, so the evening includes skating, DJ sets, Bengals-themed photo ops, a disco tunnel, and face painting alongside the show. A second midnight fireworks display follows later in the same evening for guests who stay on, and the event itself is free to attend.",
+    "viewingTips": [
+      "The 7:30 PM early show is the family-friendly option — it lets younger guests watch fireworks and go to bed well before midnight.",
+      "The rink itself is the viewing area, so plan for ice-skating surfaces and dress accordingly."
+    ],
+    "parkingTips": [
+      "Elm Street Plaza garage and downtown Cincinnati street parking fill quickly — reserve garage space ahead of the evening."
+    ],
+    "transitTips": [
+      "Downtown Cincinnati’s transit center and Metro buses serve the plaza; check the holiday timetable for post-midnight service."
+    ],
+    "safetyNotes": [
+      "Ice and crowd density combine after dark — wear grippy soles and keep distance from the rink edge.",
+      "Bubble toast and pyrotechnics run in the same plaza, so follow staff instructions about where to stand."
+    ],
+    "image": "/images/photos/citywide-fireworks-01.webp",
+    "latitude": 39.101304,
+    "longitude": -84.5159787
+  },
+  {
+    "id": "cincinnati-elm-street-midnight-fireworks-2026",
+    "title": "Cincinnati Elm Street Plaza Midnight Fireworks",
+    "slug": "cincinnati-elm-street-plaza-midnight-fireworks-2027",
+    "country": "US",
+    "state": "OH",
+    "city": "Cincinnati",
+    "venue": "Elm Street Plaza",
+    "address": "150 West Fifth Street, Cincinnati, OH 45202",
+    "startDate": "2026-12-31T21:00:00-05:00",
+    "fireworksAt": "2027-01-01T00:00:00-05:00",
+    "endDate": "2027-01-01T01:00:00-05:00",
+    "timezone": "America/New_York",
+    "eventType": "nye",
+    "status": "confirmed",
+    "isFree": true,
+    "admissionType": "free",
+    "displayType": "aerial-fireworks",
+    "verificationStatus": "verified",
+    "officialUrl": "https://elmstreetplazacincy.com/event/new-years-eve-at-elm-street-plaza/",
+    "sourceName": "Elm Street Plaza (3CDC)",
+    "organizer": {
+      "name": "3CDC"
+    },
+    "seriesId": "cincinnati-elm-street-plaza-2026",
+    "verifiedAt": "2026-12-16",
+    "lastUpdated": "2026-12-16",
+    "summary": "After the early show, Elm Street Plaza adds a second midnight fireworks display as the rink stays open until 1:00 AM.",
+    "description": "Elm Street Plaza keeps its New Year’s Eve celebration running late for guests who want to see the countdown itself. The official listing says the rink will be open late and will feature an additional midnight fireworks show as it shows the Times Square Ball Drop on the LED board, with the event window running from 6:00 PM to 1:00 AM on December 31. That midnight display is the counterpart to the plaza’s earlier 7:30 PM show, and both are free to attend, so the plaza offers two separate chances to watch fireworks on the same night.",
+    "viewingTips": [
+      "Stay for the midnight display to see fireworks and the ball drop on the rink’s LED board at the same moment.",
+      "The plaza runs until 1:00 AM, so it also works as a base for a longer downtown evening."
+    ],
+    "parkingTips": [
+      "Downtown garage and street parking is at its busiest after midnight — walk rather than drive for a quick exit."
+    ],
+    "transitTips": [
+      "Metro and bus service runs late downtown; check the holiday timetable and expect crowded platforms at 1 AM."
+    ],
+    "safetyNotes": [
+      "Late-night ice crowds thin out after midnight — keep children with you and stay clear of the rink edge.",
+      "Follow plaza staff instructions during the midnight sequence when the LED board and fireworks run together."
+    ],
+    "image": "/images/photos/nye-fireworks-02.webp",
+    "latitude": 39.101304,
+    "longitude": -84.5159787
+  },
+  {
+    "id": "pittsburgh-first-night-nye-2026",
+    "title": "Highmark First Night Pittsburgh Fireworks at Arts Landing",
+    "slug": "pittsburgh-first-night-new-year-2027",
+    "country": "US",
+    "state": "PA",
+    "city": "Pittsburgh",
+    "venue": "Arts Landing and Stanwix Street, Downtown Pittsburgh",
+    "address": "Stanwix Street, Pittsburgh, PA 15222",
+    "startDate": "2026-12-31T21:00:00-05:00",
+    "fireworksAt": "2027-01-01T00:00:00-05:00",
+    "timezone": "America/New_York",
+    "eventType": "nye",
+    "status": "confirmed",
+    "isFree": true,
+    "admissionType": "free",
+    "displayType": "hybrid",
+    "verificationStatus": "verified",
+    "officialUrl": "https://www.trustarts.org/pct_home/first-night/plan-your-visit",
+    "sourceName": "Pittsburgh Cultural Trust",
+    "organizer": {
+      "name": "Pittsburgh Cultural Trust"
+    },
+    "verifiedAt": "2026-12-16",
+    "lastUpdated": "2026-12-16",
+    "summary": "Highmark First Night Pittsburgh runs 9 PM to midnight at Arts Landing, ending with the Future of Pittsburgh Ball Rise and fireworks.",
+    "description": "Highmark First Night Pittsburgh is held on New Year’s Eve, December 31, from 9 PM to midnight at Arts Landing and Downtown Pittsburgh, with indoor ticketed events starting at 7 PM across the Cultural District venues. The organizer’s plan-your-visit page describes the evening as the Citizens New Year’s Bash with Highmark Winter Glow, live entertainment, food and beverages, followed by the River of Light Processional leading to the Visit PA Countdown to Midnight on Stanwix Street. As midnight approaches, Pittsburgh comes together for the Future of Pittsburgh Ball Rise, “Auld Lang Syne,” and fireworks to celebrate the first moments of 2027, with the festival produced by the Pittsburgh Cultural Trust.",
+    "viewingTips": [
+      "The public sequence runs along Stanwix Street, so the countdown square is where the ball rise and fireworks come together.",
+      "Indoor ticketed programming opens earlier at 7 PM, which is a good option if you want a warm place to wait out the cold."
+    ],
+    "parkingTips": [
+      "Downtown Pittsburgh garages and street parking fill ahead of the 9 PM start — use a garage outside the festival footprint."
+    ],
+    "transitTips": [
+      "Port Authority light rail and buses serve the Cultural District; check the holiday timetable for post-midnight trips."
+    ],
+    "safetyNotes": [
+      "Stanwix Street becomes a processional route — follow volunteer marshals and stay out of the closed roadway.",
+      "The riverfront is cold and open after midnight; bring layers for the walk back to transit."
+    ],
+    "image": "/images/photos/bridge-fireworks.webp",
+    "latitude": 40.4443185,
+    "longitude": -79.9990653
+  },
+  {
+    "id": "indianapolis-family-new-year-2026",
+    "title": "Family New Year’s Eve Celebration Crossing at the Indiana State Museum",
+    "slug": "indianapolis-family-new-year-2027",
+    "country": "US",
+    "state": "IN",
+    "city": "Indianapolis",
+    "venue": "Indiana State Museum, Great Hall (Celebration Crossing)",
+    "address": "650 W. Washington St., Indianapolis, IN 46204",
+    "startDate": "2026-12-31T18:00:00-05:00",
+    "endDate": "2026-12-31T20:30:00-05:00",
+    "timezone": "America/Indiana/Indianapolis",
+    "eventType": "nye",
+    "status": "confirmed",
+    "isFree": false,
+    "admissionType": "paid",
+    "displayType": "ball-drop",
+    "verificationStatus": "verified",
+    "officialUrl": "https://www.indianamuseum.org/event/family-new-years-eve/",
+    "sourceName": "Indiana State Museum and Historic Sites",
+    "organizer": {
+      "name": "Indiana State Museum and Historic Sites"
+    },
+    "verifiedAt": "2026-12-16",
+    "lastUpdated": "2026-12-16",
+    "summary": "The Indiana State Museum hosts a ticketed family New Year’s Eve party with a giant balloon drop in the Great Hall at 8:30 PM.",
+    "description": "The Indiana State Museum’s Family New Year’s Eve celebration runs on December 31 from 6:00 PM to 8:30 PM at Celebration Crossing, and the museum’s official event page states that at 8:30 PM guests will count down to 2027 and welcome the new year with a giant balloon drop in the Great Hall. Admission requires a separate ticket, and the program is alcohol-free, with a live DJ, the Snowfall Express train ride, face painting, and hands-on activities for the whole family. This is a daytime-and-early-evening balloon drop celebration rather than an aerial fireworks show, which is why it is catalogued separately from the confirmed fireworks listings.",
+    "viewingTips": [
+      "The balloon drop happens indoors in the Great Hall, which makes it a workable family option in cold weather.",
+      "The event is alcohol-free and finishes at 8:30 PM, well before the midnight fireworks window."
+    ],
+    "parkingTips": [
+      "Museum and Celebration Crossing parking fills quickly for a ticketed holiday event — arrive early in the afternoon."
+    ],
+    "transitTips": [
+      "IndyGo buses stop near Washington Street and the canal; check holiday schedules for the late-evening return."
+    ],
+    "safetyNotes": [
+      "The balloon drop releases into a crowded indoor hall — follow staff instructions and keep children clear of the drop zone.",
+      "The museum sets separate ticket requirements for admission and for some rides; check what your ticket covers."
+    ],
+    "image": "/images/photos/family-fireworks.webp",
+    "latitude": 39.7688297,
+    "longitude": -86.1693361
+  },
+  {
+    "id": "milwaukee-cheer-district-nye-2026",
+    "title": "Milwaukee Cheer District New Year’s Eve Fireworks",
+    "slug": "milwaukee-cheer-district-new-year-2027",
+    "country": "US",
+    "state": "WI",
+    "city": "Milwaukee",
+    "venue": "Deer District Plaza at Fiserv Forum",
+    "address": "Deer District Plaza, 1111 N. Vel Phillips Street, Milwaukee, WI 53203",
+    "startDate": "2026-12-31T19:30:00-06:00",
+    "fireworksAt": "2026-12-31T19:30:00-06:00",
+    "timezone": "America/Chicago",
+    "eventType": "nye",
+    "status": "confirmed",
+    "isFree": true,
+    "admissionType": "free",
+    "displayType": "aerial-fireworks",
+    "verificationStatus": "verified",
+    "officialUrl": "https://deerdistrict.com/cheerdistrict2026/",
+    "sourceName": "Deer District",
+    "organizer": {
+      "name": "Deer District (Head of the Herd)"
+    },
+    "verifiedAt": "2026-12-16",
+    "lastUpdated": "2026-12-16",
+    "summary": "The Deer District’s Cheer District fireworks launch at 7:30 PM on New Year’s Eve, free to attend in front of Fiserv Forum.",
+    "description": "The Deer District’s official Cheer District schedule lists fireworks on New Year’s Eve at 7:30 PM, and states that the Cheer District, presented by the We Energies Foundation, will display fireworks for the community on December 31. The fireworks are free to attend, and attendees are encouraged to bring their own chairs and blankets, which signals a plaza-style crowd rather than a ticketed event. The Cheer District is the plaza outside Fiserv Forum, and the same seasonal program also hosts the City of Milwaukee Christmas Tree lighting.",
+    "viewingTips": [
+      "The organizer asks guests to bring chairs and blankets, so plan for a plaza-style evening with a clear view across the open square.",
+      "A 7:30 PM launch is early enough for families and for an easy night before the rest of the country’s midnight shows."
+    ],
+    "parkingTips": [
+      "The Deer District sits next to Fiserv Forum, so event traffic fills nearby garages and lots early — reserve ahead."
+    ],
+    "transitTips": [
+      "Milwaukee County Transit buses serve the Deer District and downtown; check the holiday schedule for service after 7:30 PM."
+    ],
+    "safetyNotes": [
+      "Bring a blanket and layers — the plaza is open and unheated in December.",
+      "Follow event staff instructions around the launch area and keep the perimeter clear."
+    ],
+    "image": "/images/photos/downtown-fireworks.webp",
+    "latitude": 43.0450096,
+    "longitude": -87.9174871
+  },
+  {
+    "id": "buffalo-electric-tower-nye-2026",
+    "title": "39th Annual City of Buffalo New Year’s Eve Ball Drop and Fireworks",
+    "slug": "buffalo-electric-tower-new-year-2027",
+    "country": "US",
+    "state": "NY",
+    "city": "Buffalo",
+    "venue": "Electric Tower, Roosevelt Plaza",
+    "address": "Main St at Huron St., Buffalo, NY 14202",
+    "startDate": "2026-12-31T22:00:00-05:00",
+    "fireworksAt": "2027-01-01T00:00:00-05:00",
+    "timezone": "America/New_York",
+    "eventType": "nye",
+    "status": "confirmed",
+    "isFree": true,
+    "admissionType": "free",
+    "displayType": "hybrid",
+    "verificationStatus": "verified",
+    "officialUrl": "https://buffalopal.com/new-years-eve-ball-drop/",
+    "sourceName": "Police Athletic League of Buffalo",
+    "organizer": {
+      "name": "Police Athletic League of Buffalo"
+    },
+    "verifiedAt": "2026-12-16",
+    "lastUpdated": "2026-12-16",
+    "summary": "Buffalo’s 39th annual Electric Tower New Year’s Eve celebration starts at 10 PM with a free ball drop and a midnight fireworks show.",
+    "description": "The organizer’s listing gives the details for the 39th Annual City of Buffalo New Year’s Eve Ball Drop and Fireworks Celebration at the Electric Tower, presented by M&T Bank: December 31st, 2026, at the Electric Tower, Main at Huron St., Buffalo, with times from 10 PM and free admission. The celebration kicks off at 10:00 PM with live music and community spirit, and a spectacular fireworks show runs at midnight to ring in 2027. The Electric Tower and Roosevelt Plaza form the downtown gathering point, and the ball drop and fireworks are the closing moments of the night.",
+    "viewingTips": [
+      "The Electric Tower at Main and Huron is the focal point; Roosevelt Plaza around it is where the crowd gathers.",
+      "Arriving for the 10 PM start keeps you in place for both the ball drop and the midnight fireworks."
+    ],
+    "parkingTips": [
+      "Downtown Buffalo street and garage parking is restricted around the Electric Tower for the event — park nearby and walk."
+    ],
+    "transitTips": [
+      "Metro Rail and NFTA buses serve downtown Buffalo; check the holiday timetable for post-midnight service."
+    ],
+    "safetyNotes": [
+      "Roosevelt Plaza is a dense, open crowd — keep children close and follow police and event staff directions.",
+      "Lake-effect wind off Lake Erie makes the plaza brutally cold after midnight; dress for wind."
+    ],
+    "image": "/images/photos/skyline-fireworks.webp",
+    "latitude": 42.8886146,
+    "longitude": -78.8718721
+  },
+  {
+    "id": "reno-downtown-nye-2026",
+    "title": "Downtown Reno New Year’s Eve Fireworks at the Reno Arch",
+    "slug": "reno-downtown-new-year-2027",
+    "country": "US",
+    "state": "NV",
+    "city": "Reno",
+    "venue": "Virginia Street and the Reno Arch (launched from THE ROW casino rooftops)",
+    "address": "Virginia Street, Reno, NV 89501",
+    "startDate": "2026-12-31T23:30:00-08:00",
+    "fireworksAt": "2027-01-01T00:00:00-08:00",
+    "timezone": "America/Los_Angeles",
+    "eventType": "nye",
+    "status": "confirmed",
+    "isFree": true,
+    "admissionType": "free",
+    "displayType": "aerial-fireworks",
+    "verificationStatus": "verified",
+    "officialUrl": "https://www.newtoreno.com/new-years-eve-reno-lake-tahoe.htm",
+    "sourceName": "NewToReno (Reno-Sparks Convention & Visitors Authority)",
+    "organizer": {
+      "name": "Reno-Sparks Convention & Visitors Authority"
+    },
+    "verifiedAt": "2026-12-16",
+    "lastUpdated": "2026-12-16",
+    "summary": "Downtown Reno fires a big midnight fireworks show centered on the Reno Arch, launched from the rooftops of the THE ROW casinos.",
+    "description": "The official Reno-Sparks Convention and Visitors Authority guide confirms New Year’s Eve falls on Thursday, December 31, 2026, and that downtown Reno is party central, with a big fireworks show starting at midnight centered around the Reno Arch and fired off from the rooftops of THE ROW casinos, which comprise Silver Legacy, Eldorado, and Circus Circus. Because the shells are fired from casino rooftops along Virginia Street, the downtown core is the viewing zone rather than a single fenced event site. The same guide notes a separate Mt. Rose ski-area fireworks display earlier in the afternoon, which is a different venue from the downtown midnight show.",
+    "viewingTips": [
+      "The shells are fired from the rooftops of THE ROW casinos, so Virginia Street and the surrounding downtown blocks give the clearest view.",
+      "The Reno Arch is the visual anchor the show is centered on — position along the arch corridor before midnight."
+    ],
+    "parkingTips": [
+      "Downtown Reno garages fill early on New Year’s Eve; the casino self-parking structures are a backup once the public lots close."
+    ],
+    "transitTips": [
+      "RTC buses and the Reno Streetcar cover downtown Virginia Street; check the holiday schedule for post-midnight service."
+    ],
+    "safetyNotes": [
+      "Rooftop launch zones mean parts of the downtown core close on the night — follow police and closure signage.",
+      "Sierra Nevada cold makes an outdoor midnight street viewing genuinely frigid; dress for it."
+    ],
+    "image": "/images/photos/citywide-fireworks-06.webp",
+    "latitude": 39.5281346,
+    "longitude": -119.813659
+  },
+  {
+    "id": "long-beach-queen-mary-nye-2026",
+    "title": "Queen Mary New Year’s Eve Masquerade and Harbor Fireworks",
+    "slug": "long-beach-queen-mary-new-year-2027",
+    "country": "US",
+    "state": "CA",
+    "city": "Long Beach",
+    "venue": "The Queen Mary",
+    "address": "1126 Queens Hwy, Long Beach, CA 90802",
+    "startDate": "2026-12-31T20:00:00-08:00",
+    "endDate": "2027-01-01T00:00:00-08:00",
+    "timezone": "America/Los_Angeles",
+    "eventType": "nye",
+    "status": "confirmed",
+    "isFree": false,
+    "admissionType": "paid",
+    "displayType": "aerial-fireworks",
+    "verificationStatus": "verified",
+    "officialUrl": "https://www.visitlongbeach.com/events/new-years-eve-masquerade-on-the-queen-mary/",
+    "sourceName": "Visit Long Beach",
+    "organizer": {
+      "name": "The Queen Mary"
+    },
+    "verifiedAt": "2026-12-16",
+    "lastUpdated": "2026-12-16",
+    "summary": "The Queen Mary’s Glitz & Glamour Masquerade runs 8 PM to midnight and culminates in a 15-minute fireworks spectacular over Long Beach Harbor.",
+    "description": "Visit Long Beach lists the Queen Mary’s New Year’s Eve Masquerade on December 31, 2026, from 8:00 PM to 12:00 AM, and the official listing describes the evening as culminating in a 15-minute fireworks spectacular over Long Beach Harbor. The masquerade is a ticketed event with tickets and overnight hotel reservations sold through the Queen Mary’s own site, so attendance inside the vessel requires a paid ticket. The official page does not publish a fireworks clock time — it describes the show as the finale of the evening — so no launch time is recorded for this listing.",
+    "viewingTips": [
+      "The display is over Long Beach Harbor rather than inside the venue, so the harbor waterfront is the natural public vantage for the shells.",
+      "The published window ends at 12:00 AM and the fireworks run about 15 minutes, so treat it as a midnight-adjacent finale."
+    ],
+    "parkingTips": [
+      "The Queen Mary campus and the surrounding waterfront parking fill early on holiday nights — arrive in the afternoon."
+    ],
+    "transitTips": [
+      "Long Beach Transit and the Downtown Long Beach promenade are the practical options for leaving after midnight without driving."
+    ],
+    "safetyNotes": [
+      "Harbor-edge viewing areas are open and unlit in places — bring a light and stay back from the water’s edge.",
+      "Inside the venue, ticket and bag rules apply for the masquerade."
+    ],
+    "image": "/images/photos/los-angeles-fireworks-02.webp",
+    "latitude": 33.7528971,
+    "longitude": -118.1898134
   }
 ]

@@ -4,7 +4,29 @@
 
 **[Browse all Maryland fireworks →](https://fireworksnearme.top/en/us/md/fireworks)**
 
-1 verified event · Last updated: 2026-11-24
+2 verified events · Last updated: 2026-12-16
+
+---
+
+## Baltimore New Year’s Eve Spectacular on the Inner Harbor
+
+| Field | Value |
+|---|---|
+| Date | December 31, 2026 at 7:00 PM EST |
+
+| Venue | Inner Harbor (fireworks barges between Point Park and Domino Sugar) |
+| Address | 401 Light Street, Baltimore, MD 21202 |
+| Free | Yes |
+| Status | Confirmed |
+| Coordinates | 39.2859597, -76.6120433 |
+
+**Viewing tips:**
+- Barges sit between Point Park and Domino Sugar and in the Inner Harbor Channel, so the display reads from the Harbor and from Federal Hill.
+- Pre-firework entertainment begins in the early evening, giving families a long window before the midnight launch.
+
+**[Full details & viewing guide →](https://fireworksnearme.top/en/us/md/fireworks)**
+**[This event →](https://fireworksnearme.top/en/events/baltimore-inner-harbor-new-year-2027)**
+**[Official page →](https://www.baltimorecity.gov/mayor/news-media/press-releases/2026-12-01-mayor-brandon-m-scott-and-the-mayors-office-of-arts-culture-entertainment-to-present-baltimores-second-annual-new-years-eve-spectacular)**
 
 ---
 

@@ -4,7 +4,7 @@
 
 **[Browse all Washington D.C. fireworks →](https://fireworksnearme.top/en/us/dc/fireworks)**
 
-2 verified events · Last updated: 2026-11-24
+2 verified events · Last updated: 2026-12-16
 
 ---
 

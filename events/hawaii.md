@@ -4,7 +4,7 @@
 
 **[Browse all Hawaii fireworks →](https://fireworksnearme.top/en/us/hi/fireworks)**
 
-2 verified events · Last updated: 2026-11-24
+2 verified events · Last updated: 2026-12-16
 
 ---
 
@@ -39,7 +39,7 @@
 | Venue | Waikiki Beach & Duke Kahanamoku Lagoon |
 | Address | 2005 Kalia Rd, Honolulu, HI 96815 |
 | Free | Yes |
-| Status | Confirmed |
+| Status | Past |
 | Coordinates | 21.3069, -157.8583 |
 
 **Viewing tips:**

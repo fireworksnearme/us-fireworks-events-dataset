@@ -4,7 +4,7 @@
 
 **[Browse all Massachusetts fireworks →](https://fireworksnearme.top/en/us/ma/fireworks)**
 
-4 verified events · Last updated: 2026-11-24
+4 verified events · Last updated: 2026-12-16
 
 ---
 
@@ -12,7 +12,7 @@
 
 | Field | Value |
 |---|---|
-| Date | December 31, 2026 at 12:00 PM EST |
+| Date | January 1, 2027 at 12:00 AM EST |
 
 | Venue | Boston Inner Harbor |
 | Address | Boston Inner Harbor, Boston, MA |

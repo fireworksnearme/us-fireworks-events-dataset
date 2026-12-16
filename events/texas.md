@@ -4,7 +4,7 @@
 
 **[Browse all Texas fireworks →](https://fireworksnearme.top/en/us/tx/fireworks)**
 
-20 verified events · Last updated: 2026-11-24
+25 verified events · Last updated: 2026-12-16
 
 ---
 
@@ -12,7 +12,7 @@
 
 | Field | Value |
 |---|---|
-| Date | December 31, 2026 at 10:00 PM CST |
+| Date | December 31, 2026 at 11:59 PM CST |
 
 | Venue | Reunion Tower |
 | Address | 300 Reunion Blvd E, Dallas, TX 75207 |
@@ -21,12 +21,122 @@
 | Coordinates | 32.7758, -96.8087 |
 
 **Viewing tips:**
-- Reunion Tower is closed to the public for the show; the free viewing areas are the surrounding lawns, the civic plaza, and the designated zones published each year.
-- Arrive early to claim a spot with a clear sightline to the tower, and confirm the official viewing zones before you head out.
+- Important: No public viewing is permitted on the GeO-Deck or Reunion Tower Lawn (reserved for Hyatt Regency Dallas and Crown Block guests).
+- Official nearby public viewing locations include Trinity Groves, the Ronald Kirk Bridge, Riverfront Blvd., and North Beckley Ave.
 
 **[Full details & viewing guide →](https://fireworksnearme.top/en/us/tx/dallas/fireworks)**
 **[This event →](https://fireworksnearme.top/en/events/dallas-reunion-tower-nye-2027)**
 **[Official page →](https://reuniontower.com/things-to-do/new-years-eve/)**
+
+---
+
+## Austin’s New Year Fireworks at Auditorium Shores
+
+| Field | Value |
+|---|---|
+| Date | December 31, 2026 at 6:00 PM CST |
+| Ends | January 1, 2027 at 12:30 AM CST |
+| Venue | Auditorium Shores |
+| Address | 800 W Riverside Dr., Austin, TX 78704 |
+| Free | Yes |
+| Status | Confirmed |
+| Coordinates | 30.2602413, -97.7500989 |
+
+**Viewing tips:**
+- The show fires over Lady Bird Lake, so shoreline stretches south of the Auditorium Shores main lawn give a wide view of the reflection.
+- Gates open at 6 PM for a six-hour block of programming before the midnight finale — the earlier hours are family-friendly.
+
+**[Full details & viewing guide →](https://fireworksnearme.top/en/us/tx/austin/fireworks)**
+**[This event →](https://fireworksnearme.top/en/events/austin-new-year-fireworks-2027)**
+**[Official page →](https://www.austintexas.gov/ace/events/austins-new-year)**
+
+---
+
+## Celebrate SA New Year’s Eve Party and Countdown Fireworks
+
+| Field | Value |
+|---|---|
+| Date | December 31, 2026 at 6:00 PM CST |
+| Ends | January 1, 2027 at 12:00 AM CST |
+| Venue | Hemisfair (Civic Park at Hemisfair) |
+| Address | 434 South Alamo Street, San Antonio, TX |
+| Free | Yes |
+| Status | Confirmed |
+| Coordinates | 29.419853, -98.4840819 |
+
+**Viewing tips:**
+- The party footprint covers Civic Park at Hemisfair plus the South Alamo Street and La Villita blocks, so sightlines vary by where you settle.
+- The fireworks are the midnight closer, so an early arrival gets the full dance party and rides before the finale.
+
+**[Full details & viewing guide →](https://fireworksnearme.top/en/us/tx/san-antonio/fireworks)**
+**[This event →](https://fireworksnearme.top/en/events/san-antonio-celebrate-sa-new-year-2027)**
+**[Official page →](https://saparks.org/events/celebrate-sa-nye-party-and-countdown-4/)**
+
+---
+
+## Six Flags Fiesta Texas New Year’s 360 Fireworks
+
+| Field | Value |
+|---|---|
+| Date | December 31, 2026 at 10:00 PM CST |
+| Ends | December 31, 2026 at 11:00 PM CST |
+| Venue | Six Flags Fiesta Texas |
+| Address | 17000 IH-10 West, San Antonio, TX 78257 |
+| Free | No |
+| Status | Confirmed |
+| Coordinates | 29.5997891, -98.6088715 |
+
+**Viewing tips:**
+- The quarry walls are the backdrop, so in-park sightlines are dramatically different from anything visible from the highway.
+- The 10:00 PM launch is a family-friendly hour and the park closes at 11:00 PM, which makes it an easy early finish.
+
+**[Full details & viewing guide →](https://fireworksnearme.top/en/us/tx/san-antonio/fireworks)**
+**[This event →](https://fireworksnearme.top/en/events/san-antonio-six-flags-new-year-2027)**
+**[Official page →](https://www.sixflags.com/fiestatexas/events/new-years-fireworks-celebration)**
+
+---
+
+## Kemah Boardwalk New Year’s Eve Fireworks over Galveston Bay
+
+| Field | Value |
+|---|---|
+| Date | December 31, 2026 at 1:00 PM CST |
+| Ends | December 31, 2026 at 9:30 PM CST |
+| Venue | Kemah Boardwalk |
+| Address | 215 Kipp Avenue, Kemah, TX 77565 |
+| Free | Yes |
+| Status | Confirmed |
+| Coordinates | 29.546962, -95.0179043 |
+
+**Viewing tips:**
+- The boardwalk frontage onto Clear Lake and Galveston Bay is the viewing ground; arrive in the afternoon for a frontage spot.
+- Fireworks at 9:30 PM means you are home before the worst of the midnight traffic on the Houston side of the bay.
+
+**[Full details & viewing guide →](https://fireworksnearme.top/en/us/tx/fireworks)**
+**[This event →](https://fireworksnearme.top/en/events/kemah-boardwalk-new-year-2027)**
+**[Official page →](https://www.kemahboardwalk.com/nye-celebration)**
+
+---
+
+## POST Houston Skylawn New Year’s Eve Fireworks
+
+| Field | Value |
+|---|---|
+| Date | December 31, 2026 at 9:00 PM CST |
+| Ends | January 1, 2027 at 2:00 AM CST |
+| Venue | POST Houston — Skylawn rooftop |
+| Address | 401 Franklin St, Houston, TX 77201 |
+| Free | No |
+| Status | Confirmed |
+| Coordinates | 29.7661433, -95.3645401 |
+
+**Viewing tips:**
+- The fireworks launch from multiple zones, so the whole rooftop has a view rather than one designated stage — upgrade to a VIP tier only if you want a specific vantage.
+- Tickets are required for every individual and prices rise as the date approaches.
+
+**[Full details & viewing guide →](https://fireworksnearme.top/en/us/tx/houston/fireworks)**
+**[This event →](https://fireworksnearme.top/en/events/houston-post-new-year-2027)**
+**[Official page →](https://www.posthtx.com/event/post-new-years-eve-celebration-2)**
 
 ---
 

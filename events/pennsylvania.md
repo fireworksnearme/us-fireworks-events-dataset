@@ -4,7 +4,73 @@
 
 **[Browse all Pennsylvania fireworks →](https://fireworksnearme.top/en/us/pa/fireworks)**
 
-4 verified events · Last updated: 2026-11-24
+7 verified events · Last updated: 2026-12-16
+
+---
+
+## Philadelphia Waterfront Fireworks — 6 PM Rocky Tribute Show
+
+| Field | Value |
+|---|---|
+| Date | December 31, 2026 at 6:00 PM EST |
+
+| Venue | Delaware River Waterfront (Race Street Pier, Penn’s Landing) |
+| Address | Race Street & North Christopher Columbus Boulevard, Philadelphia, PA 19106 |
+| Free | Yes |
+| Status | Confirmed |
+| Coordinates | 39.9530994, -75.1386646 |
+
+**Viewing tips:**
+- Race Street Pier and Penn’s Landing face the launch corridor across the river; the organizer lists Race Street Pier, Penn’s Landing, Spruce Street Harbor Park, Pier 68, and Washington Avenue Pier as free viewing locations.
+- The 6 PM show is broadcast live on NBC10 and Telemundo62, so an early arrival still catches a full display before the midnight crowd builds.
+
+**[Full details & viewing guide →](https://fireworksnearme.top/en/us/pa/philadelphia/fireworks)**
+**[This event →](https://fireworksnearme.top/en/events/philadelphia-waterfront-fireworks-6pm-2027)**
+**[Official page →](https://www.delawareriverwaterfront.com/what-to-do/new-year-s-eve-fireworks-on-the-waterfront-2027)**
+
+---
+
+## Philadelphia Waterfront Fireworks — Midnight New Year Show
+
+| Field | Value |
+|---|---|
+| Date | January 1, 2027 at 12:00 AM EST |
+| Ends | January 1, 2027 at 12:30 AM EST |
+| Venue | Delaware River Waterfront (Race Street Pier, Penn’s Landing) |
+| Address | Race Street & North Christopher Columbus Boulevard, Philadelphia, PA 19106 |
+| Free | Yes |
+| Status | Confirmed |
+| Coordinates | 39.9530994, -75.1386646 |
+
+**Viewing tips:**
+- The published program runs to 12:30 AM, so plan for the crowd to begin moving during the finale rather than at the first shell.
+- Spruce Street Harbor Park and Washington Avenue Pier are listed free viewing areas and spread the late-night crowd along the waterfront.
+
+**[Full details & viewing guide →](https://fireworksnearme.top/en/us/pa/philadelphia/fireworks)**
+**[This event →](https://fireworksnearme.top/en/events/philadelphia-waterfront-fireworks-midnight-2027)**
+**[Official page →](https://www.delawareriverwaterfront.com/what-to-do/new-year-s-eve-fireworks-on-the-waterfront-2027)**
+
+---
+
+## Highmark First Night Pittsburgh Fireworks at Arts Landing
+
+| Field | Value |
+|---|---|
+| Date | December 31, 2026 at 9:00 PM EST |
+
+| Venue | Arts Landing and Stanwix Street, Downtown Pittsburgh |
+| Address | Stanwix Street, Pittsburgh, PA 15222 |
+| Free | Yes |
+| Status | Confirmed |
+| Coordinates | 40.4443185, -79.9990653 |
+
+**Viewing tips:**
+- The public sequence runs along Stanwix Street, so the countdown square is where the ball rise and fireworks come together.
+- Indoor ticketed programming opens earlier at 7 PM, which is a good option if you want a warm place to wait out the cold.
+
+**[Full details & viewing guide →](https://fireworksnearme.top/en/us/pa/fireworks)**
+**[This event →](https://fireworksnearme.top/en/events/pittsburgh-first-night-new-year-2027)**
+**[Official page →](https://www.trustarts.org/pct_home/first-night/plan-your-visit)**
 
 ---
 

@@ -4,7 +4,7 @@
 
 **[Browse all Michigan fireworks →](https://fireworksnearme.top/en/us/mi/fireworks)**
 
-1 verified event · Last updated: 2026-11-24
+1 verified event · Last updated: 2026-12-16
 
 ---
 

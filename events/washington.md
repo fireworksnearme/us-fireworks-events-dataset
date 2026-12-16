@@ -4,7 +4,7 @@
 
 **[Browse all Washington fireworks →](https://fireworksnearme.top/en/us/wa/fireworks)**
 
-3 verified events · Last updated: 2026-11-24
+3 verified events · Last updated: 2026-12-16
 
 ---
 
@@ -13,7 +13,7 @@
 | Field | Value |
 |---|---|
 | Date | December 31, 2026 at 8:00 PM PST |
-| Ends | January 1, 2027 at 12:15 AM PST |
+
 | Venue | Seattle Center & Space Needle |
 | Address | 400 Broad St, Seattle, WA 98109 |
 | Free | Yes |
@@ -21,9 +21,8 @@
 | Coordinates | 47.6205, -122.3493 |
 
 **Viewing tips:**
-- The International Fountain Lawn and the space around Fisher Pavilion are the classic open viewing spots for the tower show.
-- Arrive well before the 8 PM opening bell — prime lawn space near the fountain fills hours before the 11:56 PM launch.
-- Watching from the Space Needle observation deck requires a separate ticket that typically sells out; book only through the official site.
+- The Space Needle official guide recommends the International Fountain Lawn and the area near Fisher Pavilion; arrive early.
+- Progressively limited access exclusion zones near the Space Needle begin at 4:30 PM PT on December 31 for fireworks safety.
 
 **[Full details & viewing guide →](https://fireworksnearme.top/en/us/wa/seattle/fireworks)**
 **[This event →](https://fireworksnearme.top/en/events/seattle-space-needle-nye-2027)**
