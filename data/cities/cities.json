@@ -160,6 +160,23 @@
   },
   {
     "country": "US",
+    "state": "CT",
+    "stateSlug": "ct",
+    "city": "Hartford",
+    "slug": "hartford",
+    "timezone": "America/New_York",
+    "intro": "First Night Hartford, Connecticut's largest New Year's Eve celebration, fills downtown and Bushnell Park with two fireworks displays — an early 6:00 PM show and the midnight countdown — alongside free family programming across the city.",
+    "bestViewingAreas": [
+      "Bushnell Park central lawn",
+      "Bushnell Park paths facing the display",
+      "Downtown Hartford streets around the park"
+    ],
+    "transitTips": [
+      "CTtransit routes serve downtown Hartford and Bushnell Park; overnight service on New Year's Eve is reduced, so confirm the last departures before the countdown."
+    ]
+  },
+  {
+    "country": "US",
     "state": "DC",
     "stateSlug": "dc",
     "city": "Washington",
@@ -443,6 +460,60 @@
   },
   {
     "country": "US",
+    "state": "NE",
+    "stateSlug": "ne",
+    "city": "Omaha",
+    "slug": "omaha",
+    "timezone": "America/Chicago",
+    "intro": "Omaha closes its Holiday Lights Festival with a New Year's Eve fireworks spectacular over the Missouri River at The RiverFront, choreographed to a live STAR 104.5 broadcast from 5:00 to 8:00 PM.",
+    "bestViewingAreas": [
+      "Gene Leahy Mall riverfront",
+      "Heartland of America Park lawns",
+      "The RiverFront's Missouri River edges"
+    ],
+    "parkingTips": [
+      "Downtown garages fill before evening events — use a garage outside the riverfront core and walk in."
+    ],
+    "transitTips": [
+      "Metro buses serve the Gene Leahy Mall and Old Market areas; check the holiday schedule for service after the evening program."
+    ]
+  },
+  {
+    "country": "US",
+    "state": "NH",
+    "stateSlug": "nh",
+    "city": "Portsmouth",
+    "slug": "portsmouth",
+    "timezone": "America/New_York",
+    "intro": "Pro Portsmouth's First Night celebration runs 3:00–8:00 PM around South Mill Pond, culminating with the annual fireworks show at 7:30 PM and an ice sculpture installation by artist Jeff Day.",
+    "bestViewingAreas": [
+      "South Mill Pond walkways",
+      "The pond's perimeter paths within the event footprint"
+    ],
+    "transitTips": [
+      "Downtown Portsmouth is walkable from the peripheral lots; the city offers three-hour holiday free parking in the Foundry and High Hanover garages on event day, per its December 18, 2026 notice."
+    ],
+    "localGovernmentUrl": "https://www.portsmouthnh.gov"
+  },
+  {
+    "country": "US",
+    "state": "NH",
+    "stateSlug": "nh",
+    "city": "Waterville Valley",
+    "slug": "waterville-valley",
+    "timezone": "America/New_York",
+    "intro": "The ski resort village of Waterville Valley stages a New Year's Eve fireworks show over Corcoran Pond at 7:00 PM sharp from the Town Square, one of New Hampshire's earliest countdowns of the night.",
+    "bestViewingAreas": [
+      "Town Square open area",
+      "Corcoran Pond shoreline for reflections",
+      "Village paths around the Town Square"
+    ],
+    "transitTips": [
+      "Waterville Valley is a drive-in mountain resort with no fixed transit; mountain roads can ice over in December, so check conditions and carry chains if required."
+    ]
+  },
+  {
+    "country": "US",
     "state": "NV",
     "stateSlug": "nv",
     "city": "Las Vegas",
@@ -547,6 +618,41 @@
       "Use a station and walking route outside the densest closure area."
     ],
     "localSafetyUrl": "https://july4thphilly.com/"
+  },
+  {
+    "country": "US",
+    "state": "RI",
+    "stateSlug": "ri",
+    "city": "Providence",
+    "slug": "providence",
+    "timezone": "America/New_York",
+    "intro": "Providence rings in the New Year with Illuminate PVD, the fourth annual citywide fireworks display at 195 District Park on the Providence River waterfront, launching at 8:30 PM sharp as the city's free family countdown.",
+    "bestViewingAreas": [
+      "195 District Park waterfront on both sides of the Providence River",
+      "Michael S. Van Leesten Memorial Pedestrian Bridge area",
+      "South End riverfront walkways near the park"
+    ],
+    "transitTips": [
+      "RIPTA buses serve the South End and downtown Providence; check the holiday schedule for the return after the evening program.",
+      "The park is walkable from downtown Providence garages; street parking is limited on event nights."
+    ]
+  },
+  {
+    "country": "US",
+    "state": "RI",
+    "stateSlug": "ri",
+    "city": "Warwick",
+    "slug": "warwick",
+    "timezone": "America/New_York",
+    "intro": "Warwick's family New Year's Eve celebration fires fireworks over Narragansett Bay at Rocky Point Park at 6:00 PM, with food trucks, festive music, and giveaways from 3:00 PM.",
+    "bestViewingAreas": [
+      "Rocky Point Park beachfront",
+      "Rocky Point Avenue waterfront path",
+      "Park lawn facing the bay"
+    ],
+    "transitTips": [
+      "RIPTA routes serve Warwick's Westside; check the holiday timetable before driving, since park access roads back up after the show."
+    ]
   },
   {
     "country": "US",
@@ -840,6 +946,40 @@
       "Plan staged departures because stadium exits can move slowly."
     ],
     "localSafetyUrl": "https://www.freedomfestival.org/event/stadium-of-fire/"
+  },
+  {
+    "country": "US",
+    "state": "VA",
+    "stateSlug": "va",
+    "city": "Alexandria",
+    "slug": "alexandria",
+    "timezone": "America/New_York",
+    "intro": "Alexandria celebrates New Year's Eve on the historic Old Town waterfront with two fireworks displays over the Potomac River — an early 8:00 PM show and a midnight countdown from the Waterfront Park area.",
+    "bestViewingAreas": [
+      "Waterfront Park at 1 Prince Street",
+      "Old Town riverfront along Prince Street",
+      "Potomac shoreline views south of the Old Town core"
+    ],
+    "transitTips": [
+      "The King Street–Old Town Metro station and DASH routes serve the waterfront; WMATA runs reduced holiday service, so plan the late-night return in advance."
+    ]
+  },
+  {
+    "country": "US",
+    "state": "VT",
+    "stateSlug": "vt",
+    "city": "Burlington",
+    "slug": "burlington",
+    "timezone": "America/New_York",
+    "intro": "Highlight's Waterfront Park celebration brings s'mores, lawn games, food trucks, and DJs to Lake Champlain's edge, culminating with 7:00 PM fireworks and the beloved tradition of setting the wooden Champ sculpture alight.",
+    "bestViewingAreas": [
+      "Waterfront Park lakefront",
+      "The park's open lawn facing Lake Champlain",
+      "College Street waterfront path"
+    ],
+    "transitTips": [
+      "Green Mountain Transit routes serve downtown Burlington and the Waterfront Park area; check the holiday schedule for the post-show return."
+    ]
   },
   {
     "country": "US",
