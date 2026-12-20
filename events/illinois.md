@@ -4,7 +4,7 @@
 
 **[Browse all Illinois fireworks →](https://fireworksnearme.top/en/us/il/fireworks)**
 
-11 verified events · Last updated: 2026-12-16
+11 verified events · Last updated: 2026-12-20
 
 ---
 
@@ -83,7 +83,7 @@
 | Venue | Navy Pier |
 | Address | 600 E Grand Ave, Chicago, IL 60611 |
 | Free | Yes |
-| Status | Confirmed |
+| Status | Past |
 | Coordinates | 41.8916, -87.6079 |
 
 **Viewing tips:**

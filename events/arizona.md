@@ -4,7 +4,51 @@
 
 **[Browse all Arizona fireworks →](https://fireworksnearme.top/en/us/az/fireworks)**
 
-3 verified events · Last updated: 2026-12-16
+5 verified events · Last updated: 2026-12-20
+
+---
+
+## Tucson Downtown Bowl Bash — 8:30 PM Taquito Touchdown Fireworks
+
+| Field | Value |
+|---|---|
+| Date | December 31, 2026 at 8:30 PM MST |
+
+| Venue | Jácome Plaza |
+| Address | 101 N Stone Avenue, Tucson, AZ 85701 |
+| Free | Yes |
+| Status | Confirmed |
+| Coordinates | 32.2233928, -110.9724347 |
+
+**Viewing tips:**
+- The 8:30 PM Taquito Touchdown includes a mini fireworks display — Jácome Plaza is the anchor, with downtown blocks around it for viewing.
+- The midnight main show is a separate moment; see the midnight record for that display.
+
+**[Full details & viewing guide →](https://fireworksnearme.top/en/us/az/fireworks)**
+**[This event →](https://fireworksnearme.top/en/events/tucson-downtown-bowl-bash-early-fireworks-2027)**
+**[Official page →](https://www.visittucson.org/event/taco-bell-new-years-eve-downtown-bowl-bash/15986/)**
+
+---
+
+## Tucson Downtown Bowl Bash — Midnight Taco Touchdown Fireworks
+
+| Field | Value |
+|---|---|
+| Date | January 1, 2027 at 12:00 AM MST |
+
+| Venue | Jácome Plaza |
+| Address | 101 N Stone Avenue, Tucson, AZ 85701 |
+| Free | Yes |
+| Status | Confirmed |
+| Coordinates | 32.2233928, -110.9724347 |
+
+**Viewing tips:**
+- The midnight Taco Touchdown is the main fireworks moment — Jácome Plaza and the surrounding downtown blocks are the viewing ground.
+- Live music, food trucks, and the Silent Disco run after the countdown, so the area stays active into the early morning.
+
+**[Full details & viewing guide →](https://fireworksnearme.top/en/us/az/fireworks)**
+**[This event →](https://fireworksnearme.top/en/events/tucson-downtown-bowl-bash-midnight-fireworks-2027)**
+**[Official page →](https://www.visittucson.org/event/taco-bell-new-years-eve-downtown-bowl-bash/15986/)**
 
 ---
 

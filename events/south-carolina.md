@@ -4,7 +4,7 @@
 
 **[Browse all South Carolina fireworks →](https://fireworksnearme.top/en/us/sc/fireworks)**
 
-1 verified event · Last updated: 2026-12-16
+1 verified event · Last updated: 2026-12-20
 
 ---
 

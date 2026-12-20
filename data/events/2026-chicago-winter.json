@@ -152,7 +152,7 @@
     "seriesId": "chicago-navy-pier-winter-2026",
     "timezone": "America/Chicago",
     "eventType": "public-display",
-    "status": "confirmed",
+    "status": "past",
     "isFree": true,
     "admissionType": "free",
     "displayType": "aerial-fireworks",

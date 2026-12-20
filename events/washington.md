@@ -4,7 +4,7 @@
 
 **[Browse all Washington fireworks →](https://fireworksnearme.top/en/us/wa/fireworks)**
 
-3 verified events · Last updated: 2026-12-16
+4 verified events · Last updated: 2026-12-20
 
 ---
 
@@ -27,6 +27,28 @@
 **[Full details & viewing guide →](https://fireworksnearme.top/en/us/wa/seattle/fireworks)**
 **[This event →](https://fireworksnearme.top/en/events/seattle-space-needle-nye-2027)**
 **[Official page →](https://www.spaceneedle.com/newyears)**
+
+---
+
+## Spokane New Year’s Eve Fireworks Celebration at Riverfront Park
+
+| Field | Value |
+|---|---|
+| Date | December 31, 2026 at 4:30 PM PST |
+| Ends | January 1, 2027 at 12:00 AM PST |
+| Venue | Riverfront Park (near the Clock Tower) |
+| Address | 509 N Howard St., Spokane, WA |
+| Free | Yes |
+| Status | Confirmed |
+| Coordinates | 47.6617033, -117.4199071 |
+
+**Viewing tips:**
+- Fireworks launch near the Clock Tower at 9:00 PM — the Riverfront Park bowl around the tower is the natural viewing area.
+- The 11:00 PM–midnight countdown is a separate moment for those who stay past the fireworks.
+
+**[Full details & viewing guide →](https://fireworksnearme.top/en/us/wa/fireworks)**
+**[This event →](https://fireworksnearme.top/en/events/spokane-riverfront-new-year-2027)**
+**[Official page →](https://www.visitspokane.com/events/new-years-eve-fireworks-celebration/)**
 
 ---
 

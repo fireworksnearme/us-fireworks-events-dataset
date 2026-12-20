@@ -4,7 +4,7 @@
 
 **[Browse all Tennessee fireworks →](https://fireworksnearme.top/en/us/tn/fireworks)**
 
-3 verified events · Last updated: 2026-12-16
+5 verified events · Last updated: 2026-12-20
 
 ---
 
@@ -17,16 +17,62 @@
 | Venue | Bicentennial Capitol Mall State Park |
 | Address | 600 James Robertson Pkwy, Nashville, TN 37243 |
 | Free | Yes |
-| Status | Tentative |
+| Status | Confirmed |
 | Coordinates | 36.1706, -86.7894 |
 
 **Viewing tips:**
 - The park's great lawn faces the main stage area where the New Year's celebration is centered.
 - Arrive before gates reach capacity — this free event draws one of the largest NYE crowds in the Southeast.
+- The Music Note drops at the stroke of midnight with a 90-second fireworks display from the tower and additional fireworks over Capitol Hill — the concert viewing area at Bicentennial Capitol Mall State Park is the main viewing ground.
+- Gates open at 5:30 PM, so an early arrival gets the full concert block before the midnight countdown.
 
 **[Full details & viewing guide →](https://fireworksnearme.top/en/us/tn/nashville/fireworks)**
 **[This event →](https://fireworksnearme.top/en/events/nashville-bash-on-broadway-new-year-2027)**
-**[Official page →](https://www.visitmusiccity.com/media/press-release/2026/little-big-town-red-clay-strays-and-hardy-to-headline-new-years-eve-live)**
+**[Official page →](https://www.visitmusiccity.com/media/press-release/2026/new-years-eve-live-nashvilles-big-bash-fact-sheet-2026)**
+
+---
+
+## New Year’s Eve Midnight Fireworks at The Island in Pigeon Forge
+
+| Field | Value |
+|---|---|
+| Date | December 31, 2026 at 12:00 PM EST |
+
+| Venue | The Island in Pigeon Forge |
+| Address | 131 The Island Dr, Pigeon Forge, TN |
+| Free | Yes |
+| Status | Confirmed |
+| Coordinates | 35.8035355, -83.5708504 |
+
+**Viewing tips:**
+- Midnight fireworks are the evening headline; the noon countdown is the family-friendly earlier option at the same riverfront venue.
+- Free admission and free parking apply, but the riverfront promenade fills fast — arrive before the evening concert for a viewing spot.
+
+**[Full details & viewing guide →](https://fireworksnearme.top/en/us/tn/fireworks)**
+**[This event →](https://fireworksnearme.top/en/events/pigeon-forge-island-new-year-2027)**
+**[Official page →](https://islandinpigeonforge.com/events/new-years-eve)**
+
+---
+
+## Gatlinburg New Year’s Eve Celebration, Ball Drop & Fireworks Finale
+
+| Field | Value |
+|---|---|
+| Date | December 31, 2026 at 10:00 PM EST |
+
+| Venue | Gatlinburg Space Needle |
+| Address | 115 Airport Road, Gatlinburg, TN 37738 |
+| Free | Yes |
+| Status | Confirmed |
+| Coordinates | 35.7107036, -83.5180568 |
+
+**Viewing tips:**
+- The drone show begins around 11:50 PM above the Convention Center and transitions into the fireworks finale and ball drop — the Space Needle and Airport Road corridor are the viewing ground.
+- The 10:00 PM concert by We Got the Beat runs before the countdown sequence.
+
+**[Full details & viewing guide →](https://fireworksnearme.top/en/us/tn/fireworks)**
+**[This event →](https://fireworksnearme.top/en/events/gatlinburg-new-year-2027)**
+**[Official page →](https://www.gatlinburg.com/event/gatlinburg-new-year%E2%80%99s-eve-celebration-and-ball-drop/19/)**
 
 ---
 

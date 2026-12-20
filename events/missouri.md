@@ -4,7 +4,7 @@
 
 **[Browse all Missouri fireworks →](https://fireworksnearme.top/en/us/mo/fireworks)**
 
-4 verified events · Last updated: 2026-12-16
+4 verified events · Last updated: 2026-12-20
 
 ---
 

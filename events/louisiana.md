@@ -4,7 +4,7 @@
 
 **[Browse all Louisiana fireworks →](https://fireworksnearme.top/en/us/la/fireworks)**
 
-2 verified events · Last updated: 2026-12-16
+2 verified events · Last updated: 2026-12-20
 
 ---
 

@@ -3,40 +3,6 @@
   "features": [
     {
       "type": "Feature",
-      "id": "chicago-navy-pier-winter-fireworks-2026-12-19",
-      "geometry": {
-        "type": "Point",
-        "coordinates": [
-          -87.6079,
-          41.8916
-        ]
-      },
-      "properties": {
-        "title": "Navy Pier Winter Fireworks — Saturday, December 19, 2026",
-        "slug": "chicago-navy-pier-winter-fireworks-2026-12-19",
-        "url": "https://fireworksnearme.top/en/events/chicago-navy-pier-winter-fireworks-2026-12-19",
-        "country": "US",
-        "state": "IL",
-        "city": "Chicago",
-        "venue": "Navy Pier",
-        "address": "600 E Grand Ave, Chicago, IL 60611",
-        "startDate": "2026-12-19T20:00:00-06:00",
-        "fireworksAt": "2026-12-19T20:00:00-06:00",
-        "endDate": "2026-12-19T20:15:00-06:00",
-        "timezone": "America/Chicago",
-        "status": "confirmed",
-        "admissionType": "free",
-        "isFree": true,
-        "displayType": "aerial-fireworks",
-        "officialUrl": "https://navypier.org/pier-events/winter-fireworks/",
-        "sourceName": "Navy Pier",
-        "verifiedAt": "2026-11-23",
-        "lastUpdated": "2026-11-23",
-        "summary": "Free winter fireworks at Navy Pier on Saturday, December 19, 2026 — an 8 PM Central show over Lake Michigan."
-      }
-    },
-    {
-      "type": "Feature",
       "id": "chicago-navy-pier-winter-fireworks-2026-12-26",
       "geometry": {
         "type": "Point",
@@ -271,6 +237,40 @@
         "verifiedAt": "2026-12-14",
         "lastUpdated": "2026-12-14",
         "summary": "The Countdown Miami brings a free New Year's Eve celebration to Bayfront Park with doors at 5:00 PM ET and fireworks over Biscayne Bay at midnight."
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "nashville-bash-music-city-nye-2026",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -86.7894,
+          36.1706
+        ]
+      },
+      "properties": {
+        "title": "Nashville's Big Bash at Bicentennial Mall New Year 2027",
+        "slug": "nashville-bash-on-broadway-new-year-2027",
+        "url": "https://fireworksnearme.top/en/events/nashville-bash-on-broadway-new-year-2027",
+        "country": "US",
+        "state": "TN",
+        "city": "Nashville",
+        "venue": "Bicentennial Capitol Mall State Park",
+        "address": "600 James Robertson Pkwy, Nashville, TN 37243",
+        "startDate": "2026-12-31T17:30:00-06:00",
+        "fireworksAt": "2027-01-01T00:00:00-06:00",
+        "endDate": null,
+        "timezone": "America/Chicago",
+        "status": "confirmed",
+        "admissionType": "free",
+        "isFree": true,
+        "displayType": "hybrid",
+        "officialUrl": "https://www.visitmusiccity.com/media/press-release/2026/new-years-eve-live-nashvilles-big-bash-fact-sheet-2026",
+        "sourceName": "Nashville Convention & Visitors Corp",
+        "verifiedAt": "2026-12-20",
+        "lastUpdated": "2026-12-20",
+        "summary": "Nashville’s Big Bash returns to Bicentennial Capitol Mall State Park on December 31, 2026 with free gates at 5:30 PM and a 90-second fireworks display at midnight alongside the Music Note drop."
       }
     },
     {
@@ -1495,6 +1495,720 @@
         "verifiedAt": "2026-12-16",
         "lastUpdated": "2026-12-16",
         "summary": "The Queen Mary’s Glitz & Glamour Masquerade runs 8 PM to midnight and culminates in a 15-minute fireworks spectacular over Long Beach Harbor."
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "providence-illuminate-pvd-nye-2026",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -71.3898172,
+          41.8174647
+        ]
+      },
+      "properties": {
+        "title": "Providence Illuminate PVD New Year’s Eve Fireworks",
+        "slug": "providence-nye-illuminate-pvd-fireworks-2027",
+        "url": "https://fireworksnearme.top/en/events/providence-nye-illuminate-pvd-fireworks-2027",
+        "country": "US",
+        "state": "RI",
+        "city": "Providence",
+        "venue": "195 District Park & Michael Van Leesten Memorial Pedestrian Bridge",
+        "address": "195 District Park, Providence, RI 02903",
+        "startDate": "2026-12-31T17:00:00-05:00",
+        "fireworksAt": "2026-12-31T20:30:00-05:00",
+        "endDate": "2026-12-31T21:00:00-05:00",
+        "timezone": "America/New_York",
+        "status": "confirmed",
+        "admissionType": "free",
+        "isFree": true,
+        "displayType": "aerial-fireworks",
+        "officialUrl": "https://www.providencetourismcouncil.org/nye",
+        "sourceName": "Providence Tourism Council",
+        "verifiedAt": "2026-12-20",
+        "lastUpdated": "2026-12-20",
+        "summary": "Providence rings in 2027 with its fourth annual New Year’s Eve Celebration and Illuminate PVD fireworks display at 195 District Park, launching at 8:30 PM sharp."
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "warwick-rocky-point-nye-2026",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -71.3662754,
+          41.6903928
+        ]
+      },
+      "properties": {
+        "title": "Warwick New Year’s Eve Fireworks at Rocky Point Park",
+        "slug": "warwick-rocky-point-new-year-2027",
+        "url": "https://fireworksnearme.top/en/events/warwick-rocky-point-new-year-2027",
+        "country": "US",
+        "state": "RI",
+        "city": "Warwick",
+        "venue": "Rocky Point Park",
+        "address": "1 Rocky Point Ave, Warwick, RI 02888",
+        "startDate": "2026-12-31T15:00:00-05:00",
+        "fireworksAt": "2026-12-31T18:00:00-05:00",
+        "endDate": "2026-12-31T18:30:00-05:00",
+        "timezone": "America/New_York",
+        "status": "confirmed",
+        "admissionType": "unknown",
+        "isFree": true,
+        "displayType": "aerial-fireworks",
+        "officialUrl": "https://visitwarwickri.com/event/new-years-eve-fireworks/",
+        "sourceName": "Visit Warwick RI",
+        "verifiedAt": "2026-12-20",
+        "lastUpdated": "2026-12-20",
+        "summary": "Warwick’s New Year’s Eve fireworks light up Rocky Point Park at 6:00 PM, with food trucks, festive music, and giveaways from 3:00 PM."
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "alexandria-waterfront-nye-early-2026",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -77.0394352,
+          38.8033778
+        ]
+      },
+      "properties": {
+        "title": "Alexandria Waterfront New Year’s Eve Fireworks — 8 PM Show",
+        "slug": "alexandria-waterfront-fireworks-8pm-2027",
+        "url": "https://fireworksnearme.top/en/events/alexandria-waterfront-fireworks-8pm-2027",
+        "country": "US",
+        "state": "VA",
+        "city": "Alexandria",
+        "venue": "Waterfront Park",
+        "address": "1 Prince St., Alexandria, VA 22314",
+        "startDate": "2026-12-31T20:00:00-05:00",
+        "fireworksAt": "2026-12-31T20:00:00-05:00",
+        "endDate": null,
+        "timezone": "America/New_York",
+        "status": "confirmed",
+        "admissionType": "unknown",
+        "isFree": true,
+        "displayType": "aerial-fireworks",
+        "officialUrl": "https://apps.alexandriava.gov/CalendarTest/Detail.aspx?si=63793",
+        "sourceName": "City of Alexandria",
+        "verifiedAt": "2026-12-20",
+        "lastUpdated": "2026-12-20",
+        "summary": "Alexandria’s first of two New Year’s Eve fireworks displays over the Potomac fires at 8:00 PM from the Waterfront Park area."
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "alexandria-waterfront-nye-midnight-2026",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -77.0394352,
+          38.8033778
+        ]
+      },
+      "properties": {
+        "title": "Alexandria Waterfront New Year’s Eve Fireworks — Midnight Show",
+        "slug": "alexandria-waterfront-fireworks-midnight-2027",
+        "url": "https://fireworksnearme.top/en/events/alexandria-waterfront-fireworks-midnight-2027",
+        "country": "US",
+        "state": "VA",
+        "city": "Alexandria",
+        "venue": "Waterfront Park",
+        "address": "1 Prince St., Alexandria, VA 22314",
+        "startDate": "2027-01-01T00:00:00-05:00",
+        "fireworksAt": "2027-01-01T00:00:00-05:00",
+        "endDate": null,
+        "timezone": "America/New_York",
+        "status": "confirmed",
+        "admissionType": "unknown",
+        "isFree": true,
+        "displayType": "aerial-fireworks",
+        "officialUrl": "https://apps.alexandriava.gov/CalendarTest/Detail.aspx?si=63793",
+        "sourceName": "City of Alexandria",
+        "verifiedAt": "2026-12-20",
+        "lastUpdated": "2026-12-20",
+        "summary": "Alexandria’s midnight fireworks display welcomes 2027 over the Potomac River from the Waterfront Park area."
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "pigeonforge-island-nye-2026",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -83.5708504,
+          35.8035355
+        ]
+      },
+      "properties": {
+        "title": "New Year’s Eve Midnight Fireworks at The Island in Pigeon Forge",
+        "slug": "pigeon-forge-island-new-year-2027",
+        "url": "https://fireworksnearme.top/en/events/pigeon-forge-island-new-year-2027",
+        "country": "US",
+        "state": "TN",
+        "city": "Pigeon Forge",
+        "venue": "The Island in Pigeon Forge",
+        "address": "131 The Island Dr, Pigeon Forge, TN",
+        "startDate": "2026-12-31T12:00:00-05:00",
+        "fireworksAt": "2027-01-01T00:00:00-05:00",
+        "endDate": null,
+        "timezone": "America/New_York",
+        "status": "confirmed",
+        "admissionType": "free",
+        "isFree": true,
+        "displayType": "aerial-fireworks",
+        "officialUrl": "https://islandinpigeonforge.com/events/new-years-eve",
+        "sourceName": "The Island in Pigeon Forge",
+        "verifiedAt": "2026-12-20",
+        "lastUpdated": "2026-12-20",
+        "summary": "The Island in Pigeon Forge doubles its holiday programming with a noon family countdown and midnight fireworks on December 31, with free admission and parking."
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "spokane-riverfront-nye-2026",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -117.4199071,
+          47.6617033
+        ]
+      },
+      "properties": {
+        "title": "Spokane New Year’s Eve Fireworks Celebration at Riverfront Park",
+        "slug": "spokane-riverfront-new-year-2027",
+        "url": "https://fireworksnearme.top/en/events/spokane-riverfront-new-year-2027",
+        "country": "US",
+        "state": "WA",
+        "city": "Spokane",
+        "venue": "Riverfront Park (near the Clock Tower)",
+        "address": "509 N Howard St., Spokane, WA",
+        "startDate": "2026-12-31T16:30:00-08:00",
+        "fireworksAt": "2026-12-31T21:00:00-08:00",
+        "endDate": "2027-01-01T00:00:00-08:00",
+        "timezone": "America/Los_Angeles",
+        "status": "confirmed",
+        "admissionType": "free",
+        "isFree": true,
+        "displayType": "aerial-fireworks",
+        "officialUrl": "https://www.visitspokane.com/events/new-years-eve-fireworks-celebration/",
+        "sourceName": "Visit Spokane",
+        "verifiedAt": "2026-12-20",
+        "lastUpdated": "2026-12-20",
+        "summary": "Spokane’s Riverfront Park New Year’s Eve celebration fires fireworks at 9:00 PM near the Clock Tower, with a midnight countdown from 11:00 PM."
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "tucson-jacome-early-2026",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -110.9724347,
+          32.2233928
+        ]
+      },
+      "properties": {
+        "title": "Tucson Downtown Bowl Bash — 8:30 PM Taquito Touchdown Fireworks",
+        "slug": "tucson-downtown-bowl-bash-early-fireworks-2027",
+        "url": "https://fireworksnearme.top/en/events/tucson-downtown-bowl-bash-early-fireworks-2027",
+        "country": "US",
+        "state": "AZ",
+        "city": "Tucson",
+        "venue": "Jácome Plaza",
+        "address": "101 N Stone Avenue, Tucson, AZ 85701",
+        "startDate": "2026-12-31T20:30:00-07:00",
+        "fireworksAt": "2026-12-31T20:30:00-07:00",
+        "endDate": null,
+        "timezone": "America/Phoenix",
+        "status": "confirmed",
+        "admissionType": "unknown",
+        "isFree": true,
+        "displayType": "aerial-fireworks",
+        "officialUrl": "https://www.visittucson.org/event/taco-bell-new-years-eve-downtown-bowl-bash/15986/",
+        "sourceName": "Visit Tucson",
+        "verifiedAt": "2026-12-20",
+        "lastUpdated": "2026-12-20",
+        "summary": "Tucson’s Downtown Bowl Bash opens with a family-friendly 8:30 PM Taquito Touchdown countdown and mini fireworks display at Jácome Plaza."
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "tucson-jacome-midnight-2026",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -110.9724347,
+          32.2233928
+        ]
+      },
+      "properties": {
+        "title": "Tucson Downtown Bowl Bash — Midnight Taco Touchdown Fireworks",
+        "slug": "tucson-downtown-bowl-bash-midnight-fireworks-2027",
+        "url": "https://fireworksnearme.top/en/events/tucson-downtown-bowl-bash-midnight-fireworks-2027",
+        "country": "US",
+        "state": "AZ",
+        "city": "Tucson",
+        "venue": "Jácome Plaza",
+        "address": "101 N Stone Avenue, Tucson, AZ 85701",
+        "startDate": "2027-01-01T00:00:00-07:00",
+        "fireworksAt": "2027-01-01T00:00:00-07:00",
+        "endDate": null,
+        "timezone": "America/Phoenix",
+        "status": "confirmed",
+        "admissionType": "unknown",
+        "isFree": true,
+        "displayType": "aerial-fireworks",
+        "officialUrl": "https://www.visittucson.org/event/taco-bell-new-years-eve-downtown-bowl-bash/15986/",
+        "sourceName": "Visit Tucson",
+        "verifiedAt": "2026-12-20",
+        "lastUpdated": "2026-12-20",
+        "summary": "The Downtown Bowl Bash’s main event is the midnight Taco Touchdown and spectacular fireworks display over Jácome Plaza in downtown Tucson."
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "portaransas-roberts-point-nye-2026",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -97.0653121,
+          27.8404876
+        ]
+      },
+      "properties": {
+        "title": "Port Aransas New Year’s Eve Fireworks at Roberts Point Park",
+        "slug": "port-aransas-new-year-2027",
+        "url": "https://fireworksnearme.top/en/events/port-aransas-new-year-2027",
+        "country": "US",
+        "state": "TX",
+        "city": "Port Aransas",
+        "venue": "Roberts Point Park",
+        "address": "301 J.C. Barr Blvd., Port Aransas, TX 78373",
+        "startDate": "2026-12-31T19:00:00-06:00",
+        "fireworksAt": "2026-12-31T19:00:00-06:00",
+        "endDate": null,
+        "timezone": "America/Chicago",
+        "status": "confirmed",
+        "admissionType": "unknown",
+        "isFree": true,
+        "displayType": "aerial-fireworks",
+        "officialUrl": "https://www.portaransas.org/event/new-years-eve-fireworks-display/6150/",
+        "sourceName": "Port Aransas Tourism Bureau & Chamber of Commerce",
+        "verifiedAt": "2026-12-20",
+        "lastUpdated": "2026-12-20",
+        "summary": "The City of Port Aransas stages its New Year’s Eve fireworks display at Roberts Point Park, scheduled to begin around 7:00 PM on December 31."
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "omaha-riverfront-nye-2026",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -95.9239776,
+          41.2571729
+        ]
+      },
+      "properties": {
+        "title": "Omaha New Year’s Eve Fireworks Spectacular at The RiverFront",
+        "slug": "omaha-heartland-nye-fireworks-2027",
+        "url": "https://fireworksnearme.top/en/events/omaha-heartland-nye-fireworks-2027",
+        "country": "US",
+        "state": "NE",
+        "city": "Omaha",
+        "venue": "Gene Leahy Mall & Heartland of America Park (The RiverFront)",
+        "address": "Gene Leahy Mall, Omaha, NE",
+        "startDate": "2026-12-31T17:00:00-06:00",
+        "fireworksAt": "2026-12-31T17:00:00-06:00",
+        "endDate": "2026-12-31T20:00:00-06:00",
+        "timezone": "America/Chicago",
+        "status": "confirmed",
+        "admissionType": "unknown",
+        "isFree": true,
+        "displayType": "aerial-fireworks",
+        "officialUrl": "https://theriverfrontomaha.com/event/new-years-eve-fireworks-spectacular/",
+        "sourceName": "The RiverFront (Omaha)",
+        "verifiedAt": "2026-12-20",
+        "lastUpdated": "2026-12-20",
+        "summary": "The RiverFront closes its Holiday Lights Festival with a New Year’s Eve fireworks spectacular over Heartland of America Park, 5:00–8:00 PM."
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "hartford-bushnell-early-2026",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -72.6809518,
+          41.7653815
+        ]
+      },
+      "properties": {
+        "title": "First Night Hartford — 6:00 PM Fireworks at Bushnell Park",
+        "slug": "hartford-first-night-early-fireworks-2027",
+        "url": "https://fireworksnearme.top/en/events/hartford-first-night-early-fireworks-2027",
+        "country": "US",
+        "state": "CT",
+        "city": "Hartford",
+        "venue": "Bushnell Park",
+        "address": "Bushnell Park, Hartford, CT",
+        "startDate": "2026-12-31T18:00:00-05:00",
+        "fireworksAt": "2026-12-31T18:00:00-05:00",
+        "endDate": null,
+        "timezone": "America/New_York",
+        "status": "confirmed",
+        "admissionType": "free",
+        "isFree": true,
+        "displayType": "aerial-fireworks",
+        "officialUrl": "https://firstnighthartford.org/new-page-2",
+        "sourceName": "First Night Hartford, Inc.",
+        "verifiedAt": "2026-12-20",
+        "lastUpdated": "2026-12-20",
+        "summary": "First Night Hartford’s first of two fireworks displays fires at 6:00 PM in Bushnell Park, Connecticut’s biggest New Year’s Eve celebration."
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "hartford-bushnell-midnight-2026",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -72.6809518,
+          41.7653815
+        ]
+      },
+      "properties": {
+        "title": "First Night Hartford — Midnight Fireworks at Bushnell Park",
+        "slug": "hartford-first-night-midnight-fireworks-2027",
+        "url": "https://fireworksnearme.top/en/events/hartford-first-night-midnight-fireworks-2027",
+        "country": "US",
+        "state": "CT",
+        "city": "Hartford",
+        "venue": "Bushnell Park",
+        "address": "Bushnell Park, Hartford, CT",
+        "startDate": "2027-01-01T00:00:00-05:00",
+        "fireworksAt": "2027-01-01T00:00:00-05:00",
+        "endDate": null,
+        "timezone": "America/New_York",
+        "status": "confirmed",
+        "admissionType": "free",
+        "isFree": true,
+        "displayType": "aerial-fireworks",
+        "officialUrl": "https://firstnighthartford.org/new-page-2",
+        "sourceName": "First Night Hartford, Inc.",
+        "verifiedAt": "2026-12-20",
+        "lastUpdated": "2026-12-20",
+        "summary": "First Night Hartford’s midnight fireworks display in Bushnell Park closes out Connecticut’s biggest New Year’s Eve celebration."
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "waterville-town-square-nye-2026",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -71.5042364,
+          43.951084
+        ]
+      },
+      "properties": {
+        "title": "Waterville Valley New Year’s Eve Fireworks at Town Square",
+        "slug": "waterville-valley-new-year-2027",
+        "url": "https://fireworksnearme.top/en/events/waterville-valley-new-year-2027",
+        "country": "US",
+        "state": "NH",
+        "city": "Waterville Valley",
+        "venue": "Town Square (Corcoran Pond)",
+        "address": "Town Square, Waterville Valley, NH",
+        "startDate": "2026-12-31T19:00:00-05:00",
+        "fireworksAt": "2026-12-31T19:00:00-05:00",
+        "endDate": null,
+        "timezone": "America/New_York",
+        "status": "confirmed",
+        "admissionType": "unknown",
+        "isFree": true,
+        "displayType": "aerial-fireworks",
+        "officialUrl": "https://www.visitwhitemountains.com/event/new-years-eve-fireworks-at-town-square/489/",
+        "sourceName": "White Mountains Attractions Association (Visit White Mountains)",
+        "verifiedAt": "2026-12-20",
+        "lastUpdated": "2026-12-20",
+        "summary": "Waterville Valley’s resort Town Square stages a New Year’s Eve fireworks show over Corcoran Pond starting at 7:00 PM sharp."
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "foxborough-patriot-place-nye-2026",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -71.2601121,
+          42.0901113
+        ]
+      },
+      "properties": {
+        "title": "First Night at Patriot Place — Foxborough New Year’s Eve Fireworks",
+        "slug": "foxborough-patriot-place-new-year-2027",
+        "url": "https://fireworksnearme.top/en/events/foxborough-patriot-place-new-year-2027",
+        "country": "US",
+        "state": "MA",
+        "city": "Foxborough",
+        "venue": "Patriot Place",
+        "address": "Patriot Place, Foxborough, MA 02035",
+        "startDate": "2026-12-31T16:00:00-05:00",
+        "fireworksAt": "2026-12-31T19:00:00-05:00",
+        "endDate": "2026-12-31T19:00:00-05:00",
+        "timezone": "America/New_York",
+        "status": "confirmed",
+        "admissionType": "unknown",
+        "isFree": true,
+        "displayType": "aerial-fireworks",
+        "officialUrl": "https://www.patriot-place.com/nye-celebrations/",
+        "sourceName": "Patriot Place",
+        "verifiedAt": "2026-12-20",
+        "lastUpdated": "2026-12-20",
+        "summary": "Patriot Place in Foxborough rings in 2027 with First Night programming from 4:00 PM and a fireworks display at 7:00 PM."
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "st-augustine-beach-ocean-pier-nye-2026",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -81.2672837,
+          29.8573633
+        ]
+      },
+      "properties": {
+        "title": "Light Up the NIGHT! New Year’s Eve Firework Show at St. Augustine Beach",
+        "slug": "st-augustine-beach-new-year-2027",
+        "url": "https://fireworksnearme.top/en/events/st-augustine-beach-new-year-2027",
+        "country": "US",
+        "state": "FL",
+        "city": "St. Augustine Beach",
+        "venue": "St. Johns County Ocean Pier Park",
+        "address": "350 A1A Beach Blvd., St. Augustine Beach, FL 32080",
+        "startDate": "2026-12-31T20:30:00-05:00",
+        "fireworksAt": "2026-12-31T20:30:00-05:00",
+        "endDate": "2026-12-31T22:00:00-05:00",
+        "timezone": "America/New_York",
+        "status": "confirmed",
+        "admissionType": "free",
+        "isFree": true,
+        "displayType": "aerial-fireworks",
+        "officialUrl": "https://www.floridashistoriccoast.com/events/light-up-the-night-new-years-eve-firework-show/",
+        "sourceName": "St. Augustine, Ponte Vedra & The Beaches Visitors & Convention Bureau",
+        "verifiedAt": "2026-12-20",
+        "lastUpdated": "2026-12-20",
+        "summary": "St. Augustine Beach fires its New Year’s Eve fireworks at 8:30 PM from the St. Johns County Ocean Pier, free to the public."
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "burlington-waterfront-nye-2026",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -73.2213569,
+          44.4789342
+        ]
+      },
+      "properties": {
+        "title": "Highlight at the Waterfront — Burlington New Year’s Eve Fireworks",
+        "slug": "burlington-highlight-waterfront-new-year-2027",
+        "url": "https://fireworksnearme.top/en/events/burlington-highlight-waterfront-new-year-2027",
+        "country": "US",
+        "state": "VT",
+        "city": "Burlington",
+        "venue": "Waterfront Park",
+        "address": "10 College St., Burlington, VT",
+        "startDate": "2026-12-31T14:00:00-05:00",
+        "fireworksAt": "2026-12-31T19:00:00-05:00",
+        "endDate": "2026-12-31T21:00:00-05:00",
+        "timezone": "America/New_York",
+        "status": "confirmed",
+        "admissionType": "free",
+        "isFree": true,
+        "displayType": "aerial-fireworks",
+        "officialUrl": "https://highlight.community/event/waterfront-fest/",
+        "sourceName": "Highlight (festival organizer)",
+        "verifiedAt": "2026-12-20",
+        "lastUpdated": "2026-12-20",
+        "summary": "Highlight’s Waterfront Park New Year’s Eve celebration on Lake Champlain culminates with fireworks at 7:00 PM and the Champ sculpture burn."
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "gatlinburg-space-needle-nye-2026",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -83.5180568,
+          35.7107036
+        ]
+      },
+      "properties": {
+        "title": "Gatlinburg New Year’s Eve Celebration, Ball Drop & Fireworks Finale",
+        "slug": "gatlinburg-new-year-2027",
+        "url": "https://fireworksnearme.top/en/events/gatlinburg-new-year-2027",
+        "country": "US",
+        "state": "TN",
+        "city": "Gatlinburg",
+        "venue": "Gatlinburg Space Needle",
+        "address": "115 Airport Road, Gatlinburg, TN 37738",
+        "startDate": "2026-12-31T22:00:00-05:00",
+        "fireworksAt": "2026-12-31T22:00:00-05:00",
+        "endDate": null,
+        "timezone": "America/New_York",
+        "status": "confirmed",
+        "admissionType": "free",
+        "isFree": true,
+        "displayType": "hybrid",
+        "officialUrl": "https://www.gatlinburg.com/event/gatlinburg-new-year%E2%80%99s-eve-celebration-and-ball-drop/19/",
+        "sourceName": "Explore Gatlinburg (Gatlinburg Convention & Visitors Bureau)",
+        "verifiedAt": "2026-12-20",
+        "lastUpdated": "2026-12-20",
+        "summary": "Gatlinburg’s Space Needle celebration runs from 10:00 PM with a drone show at 11:50 PM flowing into a fireworks finale and the Mega LED Ball Drop."
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "portsmouth-south-mill-pond-nye-2026",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -70.7530919,
+          43.0725431
+        ]
+      },
+      "properties": {
+        "title": "First Night Portsmouth — South Mill Pond New Year’s Eve Fireworks",
+        "slug": "portsmouth-first-night-new-year-2027",
+        "url": "https://fireworksnearme.top/en/events/portsmouth-first-night-new-year-2027",
+        "country": "US",
+        "state": "NH",
+        "city": "Portsmouth",
+        "venue": "South Mill Pond",
+        "address": "South Mill Pond, Portsmouth, NH",
+        "startDate": "2026-12-31T15:00:00-05:00",
+        "fireworksAt": "2026-12-31T19:30:00-05:00",
+        "endDate": "2026-12-31T20:00:00-05:00",
+        "timezone": "America/New_York",
+        "status": "confirmed",
+        "admissionType": "unknown",
+        "isFree": true,
+        "displayType": "aerial-fireworks",
+        "officialUrl": "https://www.portsmouthnh.gov/city/press-releases/city-portsmouth-nh-announces-parking-and-road-closure-details-pro-portsmouths",
+        "sourceName": "City of Portsmouth, NH",
+        "verifiedAt": "2026-12-20",
+        "lastUpdated": "2026-12-20",
+        "summary": "Pro Portsmouth’s First Night 2027 runs 3:00–8:00 PM on December 31, culminating with the annual fireworks show at 7:30 PM at South Mill Pond."
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "naples-pier-nye-2026",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -81.8077312,
+          26.1315525
+        ]
+      },
+      "properties": {
+        "title": "City of Naples New Year’s Eve Fireworks",
+        "slug": "naples-new-year-2027",
+        "url": "https://fireworksnearme.top/en/events/naples-new-year-2027",
+        "country": "US",
+        "state": "FL",
+        "city": "Naples",
+        "venue": "Naples Pier and city beaches",
+        "address": "Naples Pier, Naples, FL",
+        "startDate": "2026-12-31T18:30:00-05:00",
+        "fireworksAt": "2026-12-31T18:30:00-05:00",
+        "endDate": "2026-12-31T19:00:00-05:00",
+        "timezone": "America/New_York",
+        "status": "confirmed",
+        "admissionType": "free",
+        "isFree": true,
+        "displayType": "aerial-fireworks",
+        "officialUrl": "https://www.visitnaplesfl.com/event/city-of-naples-new-year-s-eve-fireworks-5_e54a1c",
+        "sourceName": "Visit Naples (official CVB)",
+        "verifiedAt": "2026-12-20",
+        "lastUpdated": "2026-12-20",
+        "summary": "The City of Naples returns its New Year’s Eve fireworks to the traditional date, firing at 6:30 PM and viewable from Naples Pier and city beaches."
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "treasure-island-gulf-front-nye-2026",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -82.7679566,
+          27.7655852
+        ]
+      },
+      "properties": {
+        "title": "NYE Fireworks on Treasure Island at Gulf Front Park",
+        "slug": "treasure-island-new-year-2027",
+        "url": "https://fireworksnearme.top/en/events/treasure-island-new-year-2027",
+        "country": "US",
+        "state": "FL",
+        "city": "Treasure Island",
+        "venue": "Gulf Front Park beachfront",
+        "address": "10400 Gulf Blvd., Treasure Island, FL 33706",
+        "startDate": "2026-12-31T23:59:00-05:00",
+        "fireworksAt": "2026-12-31T23:59:00-05:00",
+        "endDate": null,
+        "timezone": "America/New_York",
+        "status": "confirmed",
+        "admissionType": "unknown",
+        "isFree": true,
+        "displayType": "aerial-fireworks",
+        "officialUrl": "https://www.visitstpeteclearwater.com/event/treasure-island-new-years-fireworks/48731",
+        "sourceName": "Visit St. Petersburg–Clearwater (official DMO)",
+        "verifiedAt": "2026-12-20",
+        "lastUpdated": "2026-12-20",
+        "summary": "The City of Treasure Island lights up the night sky just after 11:59 PM on December 31 with its New Year’s Eve fireworks over Gulf Front Park."
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "sarasota-bayfront-nye-2026",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -82.543026,
+          27.336556
+        ]
+      },
+      "properties": {
+        "title": "Downtown Sarasota New Year’s Eve Pineapple Drop & Fireworks",
+        "slug": "sarasota-pineapple-drop-new-year-2027",
+        "url": "https://fireworksnearme.top/en/events/sarasota-pineapple-drop-new-year-2027",
+        "country": "US",
+        "state": "FL",
+        "city": "Sarasota",
+        "venue": "Selby Five Points Park & Sarasota bayfront",
+        "address": "Selby Five Points Park, Main Street at Pineapple Avenue, Sarasota, FL 34236",
+        "startDate": "2027-01-01T00:00:00-05:00",
+        "fireworksAt": "2027-01-01T00:00:00-05:00",
+        "endDate": null,
+        "timezone": "America/New_York",
+        "status": "confirmed",
+        "admissionType": "unknown",
+        "isFree": true,
+        "displayType": "hybrid",
+        "officialUrl": "https://www.sarasotafl.gov/Events-directory/Downtown-Sarasota-New-Years-Eve-Pineapple-Drop",
+        "sourceName": "City of Sarasota",
+        "verifiedAt": "2026-12-20",
+        "lastUpdated": "2026-12-20",
+        "summary": "Sarasota’s Pineapple Drop tradition returns: a downtown block party culminates with the midnight Pineapple Drop followed by a fireworks show over the bayfront."
       }
     }
   ]

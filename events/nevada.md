@@ -4,7 +4,7 @@
 
 **[Browse all Nevada fireworks →](https://fireworksnearme.top/en/us/nv/fireworks)**
 
-6 verified events · Last updated: 2026-12-16
+6 verified events · Last updated: 2026-12-20
 
 ---
 

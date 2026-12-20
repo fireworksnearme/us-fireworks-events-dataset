@@ -4,7 +4,7 @@
 
 **[Browse all Texas fireworks →](https://fireworksnearme.top/en/us/tx/fireworks)**
 
-25 verified events · Last updated: 2026-12-16
+26 verified events · Last updated: 2026-12-20
 
 ---
 
@@ -137,6 +137,28 @@
 **[Full details & viewing guide →](https://fireworksnearme.top/en/us/tx/houston/fireworks)**
 **[This event →](https://fireworksnearme.top/en/events/houston-post-new-year-2027)**
 **[Official page →](https://www.posthtx.com/event/post-new-years-eve-celebration-2)**
+
+---
+
+## Port Aransas New Year’s Eve Fireworks at Roberts Point Park
+
+| Field | Value |
+|---|---|
+| Date | December 31, 2026 at 7:00 PM CST |
+
+| Venue | Roberts Point Park |
+| Address | 301 J.C. Barr Blvd., Port Aransas, TX 78373 |
+| Free | Yes |
+| Status | Confirmed |
+| Coordinates | 27.8404876, -97.0653121 |
+
+**Viewing tips:**
+- The show begins around 7:00 PM at Roberts Point Park — arrive in the early evening for a waterfront spot on the park’s bay side.
+- Because the official time is approximate, treat 7:00 PM as a window rather than a guaranteed launch minute.
+
+**[Full details & viewing guide →](https://fireworksnearme.top/en/us/tx/fireworks)**
+**[This event →](https://fireworksnearme.top/en/events/port-aransas-new-year-2027)**
+**[Official page →](https://www.portaransas.org/event/new-years-eve-fireworks-display/6150/)**
 
 ---
 

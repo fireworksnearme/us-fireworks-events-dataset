@@ -4,7 +4,7 @@
 
 **[Browse all Massachusetts fireworks →](https://fireworksnearme.top/en/us/ma/fireworks)**
 
-4 verified events · Last updated: 2026-12-16
+5 verified events · Last updated: 2026-12-20
 
 ---
 
@@ -49,6 +49,28 @@
 **[Full details & viewing guide →](https://fireworksnearme.top/en/us/ma/boston/fireworks)**
 **[This event →](https://fireworksnearme.top/en/events/boston-first-night-family-fireworks-2026)**
 **[Official page →](https://www.firstnightboston.org/fireworks/)**
+
+---
+
+## First Night at Patriot Place — Foxborough New Year’s Eve Fireworks
+
+| Field | Value |
+|---|---|
+| Date | December 31, 2026 at 4:00 PM EST |
+| Ends | December 31, 2026 at 7:00 PM EST |
+| Venue | Patriot Place |
+| Address | Patriot Place, Foxborough, MA 02035 |
+| Free | Yes |
+| Status | Confirmed |
+| Coordinates | 42.0901113, -71.2601121 |
+
+**Viewing tips:**
+- The fireworks display fires at 7:00 PM — the Patriot Place open areas around the event give the clearest view.
+- The 4:00–7:00 PM program is family-oriented, so it suits earlier bedtimes better than midnight shows.
+
+**[Full details & viewing guide →](https://fireworksnearme.top/en/us/ma/fireworks)**
+**[This event →](https://fireworksnearme.top/en/events/foxborough-patriot-place-new-year-2027)**
+**[Official page →](https://www.patriot-place.com/nye-celebrations/)**
 
 ---
 

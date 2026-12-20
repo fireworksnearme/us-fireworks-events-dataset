@@ -4,7 +4,7 @@
 
 **[Browse all Florida fireworks →](https://fireworksnearme.top/en/us/fl/fireworks)**
 
-13 verified events · Last updated: 2026-12-16
+17 verified events · Last updated: 2026-12-20
 
 ---
 
@@ -114,6 +114,94 @@
 **[Full details & viewing guide →](https://fireworksnearme.top/en/us/fl/fireworks)**
 **[This event →](https://fireworksnearme.top/en/events/jacksonville-st-johns-river-new-year-2027)**
 **[Official page →](https://events.jacksonville.gov/special-events/new-year-s-eve)**
+
+---
+
+## Light Up the NIGHT! New Year’s Eve Firework Show at St. Augustine Beach
+
+| Field | Value |
+|---|---|
+| Date | December 31, 2026 at 8:30 PM EST |
+| Ends | December 31, 2026 at 10:00 PM EST |
+| Venue | St. Johns County Ocean Pier Park |
+| Address | 350 A1A Beach Blvd., St. Augustine Beach, FL 32080 |
+| Free | Yes |
+| Status | Confirmed |
+| Coordinates | 29.8573633, -81.2672837 |
+
+**Viewing tips:**
+- The display launches at 8:30 PM from the Ocean Pier — the pier park and adjacent beach give the open-water view.
+- Admission is free; arrive in the early evening since pier parking is limited on holiday nights.
+
+**[Full details & viewing guide →](https://fireworksnearme.top/en/us/fl/fireworks)**
+**[This event →](https://fireworksnearme.top/en/events/st-augustine-beach-new-year-2027)**
+**[Official page →](https://www.floridashistoriccoast.com/events/light-up-the-night-new-years-eve-firework-show/)**
+
+---
+
+## City of Naples New Year’s Eve Fireworks
+
+| Field | Value |
+|---|---|
+| Date | December 31, 2026 at 6:30 PM EST |
+| Ends | December 31, 2026 at 7:00 PM EST |
+| Venue | Naples Pier and city beaches |
+| Address | Naples Pier, Naples, FL |
+| Free | Yes |
+| Status | Confirmed |
+| Coordinates | 26.1315525, -81.8077312 |
+
+**Viewing tips:**
+- The fireworks fire at 6:30 PM — Naples Pier and the adjacent city beaches give the open Gulf view.
+- It is a free event, but pier parking is limited on holiday evenings; arrive before dusk for a spot.
+
+**[Full details & viewing guide →](https://fireworksnearme.top/en/us/fl/fireworks)**
+**[This event →](https://fireworksnearme.top/en/events/naples-new-year-2027)**
+**[Official page →](https://www.visitnaplesfl.com/event/city-of-naples-new-year-s-eve-fireworks-5_e54a1c)**
+
+---
+
+## NYE Fireworks on Treasure Island at Gulf Front Park
+
+| Field | Value |
+|---|---|
+| Date | December 31, 2026 at 11:59 PM EST |
+
+| Venue | Gulf Front Park beachfront |
+| Address | 10400 Gulf Blvd., Treasure Island, FL 33706 |
+| Free | Yes |
+| Status | Confirmed |
+| Coordinates | 27.7655852, -82.7679566 |
+
+**Viewing tips:**
+- The fireworks launch just after 11:59 PM — Gulf Front Park’s main beach area is the official best-viewing spot.
+- The city publishes parking guidance for city-owned lots near the fireworks; check the city’s notice before arriving.
+
+**[Full details & viewing guide →](https://fireworksnearme.top/en/us/fl/fireworks)**
+**[This event →](https://fireworksnearme.top/en/events/treasure-island-new-year-2027)**
+**[Official page →](https://www.visitstpeteclearwater.com/event/treasure-island-new-years-fireworks/48731)**
+
+---
+
+## Downtown Sarasota New Year’s Eve Pineapple Drop & Fireworks
+
+| Field | Value |
+|---|---|
+| Date | January 1, 2027 at 12:00 AM EST |
+
+| Venue | Selby Five Points Park & Sarasota bayfront |
+| Address | Selby Five Points Park, Main Street at Pineapple Avenue, Sarasota, FL 34236 |
+| Free | Yes |
+| Status | Confirmed |
+| Coordinates | 27.336556, -82.543026 |
+
+**Viewing tips:**
+- The Pineapple Drop happens at midnight, immediately followed by the bayfront fireworks — Selby Five Points Park and the surrounding downtown streets are the viewing ground.
+- The block party with food, games, and rides runs through the evening, so an early arrival gets the full program.
+
+**[Full details & viewing guide →](https://fireworksnearme.top/en/us/fl/sarasota/fireworks)**
+**[This event →](https://fireworksnearme.top/en/events/sarasota-pineapple-drop-new-year-2027)**
+**[Official page →](https://www.sarasotafl.gov/Events-directory/Downtown-Sarasota-New-Years-Eve-Pineapple-Drop)**
 
 ---
 

@@ -4,7 +4,7 @@
 
 **[Browse all Maryland fireworks →](https://fireworksnearme.top/en/us/md/fireworks)**
 
-2 verified events · Last updated: 2026-12-16
+2 verified events · Last updated: 2026-12-20
 
 ---
 
