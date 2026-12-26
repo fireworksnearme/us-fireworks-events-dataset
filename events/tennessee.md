@@ -4,7 +4,7 @@
 
 **[Browse all Tennessee fireworks →](https://fireworksnearme.top/en/us/tn/fireworks)**
 
-5 verified events · Last updated: 2026-12-20
+5 verified events · Last updated: 2026-12-26
 
 ---
 

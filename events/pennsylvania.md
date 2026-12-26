@@ -4,7 +4,7 @@
 
 **[Browse all Pennsylvania fireworks →](https://fireworksnearme.top/en/us/pa/fireworks)**
 
-7 verified events · Last updated: 2026-12-20
+7 verified events · Last updated: 2026-12-26
 
 ---
 

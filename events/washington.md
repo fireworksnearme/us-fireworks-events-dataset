@@ -4,7 +4,7 @@
 
 **[Browse all Washington fireworks →](https://fireworksnearme.top/en/us/wa/fireworks)**
 
-4 verified events · Last updated: 2026-12-20
+4 verified events · Last updated: 2026-12-26
 
 ---
 

@@ -4,7 +4,7 @@
 
 **[Browse all Colorado fireworks →](https://fireworksnearme.top/en/us/co/fireworks)**
 
-5 verified events · Last updated: 2026-12-20
+5 verified events · Last updated: 2026-12-26
 
 ---
 

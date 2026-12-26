@@ -4,7 +4,7 @@
 
 **[Browse all Texas fireworks →](https://fireworksnearme.top/en/us/tx/fireworks)**
 
-26 verified events · Last updated: 2026-12-20
+26 verified events · Last updated: 2026-12-26
 
 ---
 

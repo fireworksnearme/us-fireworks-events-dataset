@@ -4,7 +4,7 @@
 
 **[Browse all Florida fireworks →](https://fireworksnearme.top/en/us/fl/fireworks)**
 
-17 verified events · Last updated: 2026-12-20
+17 verified events · Last updated: 2026-12-26
 
 ---
 

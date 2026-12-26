@@ -4,7 +4,7 @@
 
 **[Browse all Virginia fireworks →](https://fireworksnearme.top/en/us/va/fireworks)**
 
-2 verified events · Last updated: 2026-12-20
+2 verified events · Last updated: 2026-12-26
 
 ---
 

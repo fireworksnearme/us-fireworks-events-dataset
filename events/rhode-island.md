@@ -4,7 +4,7 @@
 
 **[Browse all Rhode Island fireworks →](https://fireworksnearme.top/en/us/ri/fireworks)**
 
-2 verified events · Last updated: 2026-12-20
+2 verified events · Last updated: 2026-12-26
 
 ---
 

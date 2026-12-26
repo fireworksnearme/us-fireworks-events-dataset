@@ -4,7 +4,7 @@
 
 **[Browse all Georgia fireworks →](https://fireworksnearme.top/en/us/ga/fireworks)**
 
-5 verified events · Last updated: 2026-12-20
+5 verified events · Last updated: 2026-12-26
 
 ---
 

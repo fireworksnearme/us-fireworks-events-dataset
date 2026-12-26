@@ -4,7 +4,7 @@
 
 **[Browse all New York fireworks →](https://fireworksnearme.top/en/us/ny/fireworks)**
 
-8 verified events · Last updated: 2026-12-20
+8 verified events · Last updated: 2026-12-26
 
 ---
 

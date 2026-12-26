@@ -4,7 +4,7 @@
 
 **[Browse all Minnesota fireworks →](https://fireworksnearme.top/en/us/mn/fireworks)**
 
-1 verified event · Last updated: 2026-12-20
+1 verified event · Last updated: 2026-12-26
 
 ---
 

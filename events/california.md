@@ -4,7 +4,7 @@
 
 **[Browse all California fireworks →](https://fireworksnearme.top/en/us/ca/fireworks)**
 
-22 verified events · Last updated: 2026-12-20
+22 verified events · Last updated: 2026-12-26
 
 ---
 

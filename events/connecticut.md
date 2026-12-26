@@ -4,7 +4,7 @@
 
 **[Browse all Connecticut fireworks →](https://fireworksnearme.top/en/us/ct/fireworks)**
 
-2 verified events · Last updated: 2026-12-20
+2 verified events · Last updated: 2026-12-26
 
 ---
 
