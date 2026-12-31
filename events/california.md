@@ -4,7 +4,7 @@
 
 **[Browse all California fireworks →](https://fireworksnearme.top/en/us/ca/fireworks)**
 
-22 verified events · Last updated: 2026-12-26
+22 verified events · Last updated: 2026-12-31
 
 ---
 
@@ -39,7 +39,7 @@
 | Venue | Burton Chace Park |
 | Address | 13650 Mindanao Way, Marina del Rey, CA 90292 |
 | Free | Yes |
-| Status | Confirmed |
+| Status | Cancelled |
 | Coordinates | 33.9784, -118.4419 |
 
 **Viewing tips:**
@@ -48,7 +48,7 @@
 
 **[Full details & viewing guide →](https://fireworksnearme.top/en/us/ca/fireworks)**
 **[This event →](https://fireworksnearme.top/en/events/los-angeles-marina-del-rey-nye-2027)**
-**[Official page →](https://beaches.lacounty.gov/events/marina-del-rey-nye-fireworks-glow-party/)**
+**[Official page →](https://beaches.lacounty.gov/2026-marina-del-rey-nye-fireworks-glow-party-canceled/)**
 
 ---
 

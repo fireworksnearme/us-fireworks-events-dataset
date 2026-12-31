@@ -3,40 +3,6 @@
   "features": [
     {
       "type": "Feature",
-      "id": "chicago-navy-pier-winter-fireworks-2026-12-26",
-      "geometry": {
-        "type": "Point",
-        "coordinates": [
-          -87.6079,
-          41.8916
-        ]
-      },
-      "properties": {
-        "title": "Navy Pier Winter Fireworks — Saturday, December 26, 2026",
-        "slug": "chicago-navy-pier-winter-fireworks-2026-12-26",
-        "url": "https://fireworksnearme.top/en/events/chicago-navy-pier-winter-fireworks-2026-12-26",
-        "country": "US",
-        "state": "IL",
-        "city": "Chicago",
-        "venue": "Navy Pier",
-        "address": "600 E Grand Ave, Chicago, IL 60611",
-        "startDate": "2026-12-26T20:00:00-06:00",
-        "fireworksAt": "2026-12-26T20:00:00-06:00",
-        "endDate": "2026-12-26T20:15:00-06:00",
-        "timezone": "America/Chicago",
-        "status": "confirmed",
-        "admissionType": "free",
-        "isFree": true,
-        "displayType": "aerial-fireworks",
-        "officialUrl": "https://navypier.org/pier-events/winter-fireworks/",
-        "sourceName": "Navy Pier",
-        "verifiedAt": "2026-12-20",
-        "lastUpdated": "2026-12-20",
-        "summary": "The final Saturday of Navy Pier's 2026 Winter Fireworks series fires a free 8 PM Central show over Lake Michigan on December 26."
-      }
-    },
-    {
-      "type": "Feature",
       "id": "chicago-navy-pier-new-years-eve-fireworks-2026",
       "geometry": {
         "type": "Point",
@@ -67,40 +33,6 @@
         "verifiedAt": "2026-12-14",
         "lastUpdated": "2026-12-14",
         "summary": "Navy Pier rings in 2027 on Thursday, December 31, 2026 with a free NYE Drone & Fireworks Show beginning at 11:53 PM CT followed by midnight fireworks over Lake Michigan."
-      }
-    },
-    {
-      "type": "Feature",
-      "id": "sydney-nye-2026",
-      "geometry": {
-        "type": "Point",
-        "coordinates": [
-          151.2153,
-          -33.857
-        ]
-      },
-      "properties": {
-        "title": "Sydney NYE Fireworks 2026",
-        "slug": "sydney-nye-fireworks-2026",
-        "url": "https://fireworksnearme.top/en/events/sydney-nye-fireworks-2026",
-        "country": "AU",
-        "state": "NSW",
-        "city": "Sydney",
-        "venue": "Sydney Harbour",
-        "address": "Sydney Harbour, Sydney NSW",
-        "startDate": "2026-12-31T19:30:00+11:00",
-        "fireworksAt": "2027-01-01T00:00:00+11:00",
-        "endDate": null,
-        "timezone": "Australia/Sydney",
-        "status": "confirmed",
-        "admissionType": "free",
-        "isFree": true,
-        "displayType": "aerial-fireworks",
-        "officialUrl": "https://www.sydneynewyearseve.com/fireworks",
-        "sourceName": "Sydney New Year's Eve Official Site",
-        "verifiedAt": "2026-12-14",
-        "lastUpdated": "2026-12-14",
-        "summary": "Official Sydney Harbour New Year's Eve program with evening harbour events from 7:30 PM, 9:00 PM Calling Country fireworks, and midnight fireworks from the Sydney Harbour Bridge and Opera House."
       }
     },
     {
@@ -441,40 +373,6 @@
         "verifiedAt": "2026-12-25",
         "lastUpdated": "2026-12-25",
         "summary": "First Night Boston's early New Year's Eve finale: free family fireworks over Boston Common at 7:00 PM ET on December 31, 2026, part of the country's oldest First Night celebration, now in its 50th anniversary year."
-      }
-    },
-    {
-      "type": "Feature",
-      "id": "los-angeles-marina-del-rey-nye-2026",
-      "geometry": {
-        "type": "Point",
-        "coordinates": [
-          -118.4419,
-          33.9784
-        ]
-      },
-      "properties": {
-        "title": "Marina del Rey New Year's Eve Fireworks 2027",
-        "slug": "los-angeles-marina-del-rey-nye-2027",
-        "url": "https://fireworksnearme.top/en/events/los-angeles-marina-del-rey-nye-2027",
-        "country": "US",
-        "state": "CA",
-        "city": "Marina del Rey",
-        "venue": "Burton Chace Park",
-        "address": "13650 Mindanao Way, Marina del Rey, CA 90292",
-        "startDate": "2026-12-31T19:00:00-08:00",
-        "fireworksAt": "2026-12-31T23:59:00-08:00",
-        "endDate": "2027-01-01T00:09:00-08:00",
-        "timezone": "America/Los_Angeles",
-        "status": "confirmed",
-        "admissionType": "rsvp",
-        "isFree": true,
-        "displayType": "aerial-fireworks",
-        "officialUrl": "https://beaches.lacounty.gov/events/marina-del-rey-nye-fireworks-glow-party/",
-        "sourceName": "LA County Department of Beaches and Harbors",
-        "verifiedAt": "2026-12-14",
-        "lastUpdated": "2026-12-14",
-        "summary": "LA County's free Marina del Rey NYE Fireworks & Glow Party runs 7:00 PM–midnight on December 31, 2026 at Burton Chace Park, with a 10-minute fireworks display starting at 11:59 PM PT from the south jetty."
       }
     },
     {
@@ -883,6 +781,40 @@
         "verifiedAt": "2026-12-16",
         "lastUpdated": "2026-12-16",
         "summary": "Charlotte’s official New Year’s Eve celebration returns to Truist Field with a ticketed festival and a fireworks show at midnight."
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "raleigh-first-night-2026",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -78.6399624,
+          35.7753341
+        ]
+      },
+      "properties": {
+        "title": "First Night Raleigh 2027 — Acorn Drop and New Year’s Eve Countdown",
+        "slug": "raleigh-first-night-new-year-2027",
+        "url": "https://fireworksnearme.top/en/events/raleigh-first-night-new-year-2027",
+        "country": "US",
+        "state": "NC",
+        "city": "Raleigh",
+        "venue": "Fayetteville Street and City Plaza, Downtown Raleigh",
+        "address": "400 Fayetteville St, Raleigh, NC 27601",
+        "startDate": "2026-12-31T14:00:00-05:00",
+        "fireworksAt": "2026-12-31T14:00:00-05:00",
+        "endDate": "2027-01-01T00:00:00-05:00",
+        "timezone": "America/New_York",
+        "status": "confirmed",
+        "admissionType": "paid",
+        "isFree": false,
+        "displayType": "ball-drop",
+        "officialUrl": "https://www.artsplosure.org/events",
+        "sourceName": "Artsplosure (First Night Raleigh organizer)",
+        "verifiedAt": "2026-12-31",
+        "lastUpdated": "2026-12-31",
+        "summary": "First Night Raleigh 2027 runs 2 PM to midnight on Fayetteville Street with early and late Acorn Drops; the organizer says the laser light shows replace the fireworks display this year."
       }
     },
     {
@@ -1561,7 +1493,7 @@
         "officialUrl": "https://visitwarwickri.com/event/new-years-eve-fireworks/",
         "sourceName": "Visit Warwick RI",
         "verifiedAt": "2026-12-20",
-        "lastUpdated": "2026-12-20",
+        "lastUpdated": "2026-12-31",
         "summary": "Warwick’s New Year’s Eve fireworks light up Rocky Point Park at 6:00 PM, with food trucks, festive music, and giveaways from 3:00 PM."
       }
     },

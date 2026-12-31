@@ -12,7 +12,7 @@
     "fireworksAt": "2027-01-01T00:00:00+11:00",
     "timezone": "Australia/Sydney",
     "eventType": "nye",
-    "status": "confirmed",
+    "status": "past",
     "isFree": true,
     "admissionType": "free",
     "displayType": "aerial-fireworks",
@@ -550,21 +550,21 @@
     "fireworksAt": "2026-12-31T23:59:00-08:00",
     "timezone": "America/Los_Angeles",
     "eventType": "nye",
-    "status": "confirmed",
+    "status": "cancelled",
     "isFree": true,
     "admissionType": "rsvp",
     "displayType": "aerial-fireworks",
     "verificationStatus": "verified",
     "seriesId": "marina-del-rey-nye",
-    "officialUrl": "https://beaches.lacounty.gov/events/marina-del-rey-nye-fireworks-glow-party/",
+    "officialUrl": "https://beaches.lacounty.gov/2026-marina-del-rey-nye-fireworks-glow-party-canceled/",
     "sourceName": "LA County Department of Beaches and Harbors",
     "organizer": {
       "name": "Los Angeles County Department of Beaches and Harbors"
     },
-    "verifiedAt": "2026-12-14",
-    "lastUpdated": "2026-12-14",
-    "summary": "LA County's free Marina del Rey NYE Fireworks & Glow Party runs 7:00 PM–midnight on December 31, 2026 at Burton Chace Park, with a 10-minute fireworks display starting at 11:59 PM PT from the south jetty.",
-    "description": "The Los Angeles County Department of Beaches & Harbors confirms the Marina del Rey NYE Fireworks & Glow Party for Thursday, December 31, 2026 (rain or shine) at Burton Chace Park, 13650 Mindanao Way. Free Glow Party festivities run from 7:00 PM to midnight PT (with a free ticket RSVP option published on beaches.lacounty.gov/nye/), including music, food trucks, performers, and a live Times Square LED screen. A 10-minute aerial fireworks display begins at 11:59 PM PT from the south jetty and is visible across Marina del Rey. Westbound Mindanao Way closes at 5:00 PM PT.",
+    "verifiedAt": "2026-12-31",
+    "lastUpdated": "2026-12-31",
+    "summary": "Canceled (Dec 29, 2026 notice): LA County canceled the Marina del Rey New Year's Eve Fireworks & Glow Party at Burton Chace Park ahead of a forecast severe weather event. No fireworks will be launched on December 31, 2026.",
+    "description": "The Los Angeles County Department of Beaches and Harbors announced on December 29, 2026 that the Marina del Rey New Year's Eve Fireworks & Glow Party, scheduled for December 31 at Burton Chace Park, has been canceled due to a forecasted severe weather event. The county made the decision after consulting the L.A. County Office of Emergency Management and the National Weather Service, citing an atmospheric river expected to bring heavy rain, high winds, and potential thunderstorms to the Los Angeles area from Wednesday evening through New Year's Day.",
     "viewingTips": [
       "Burton Chace Park and Fisherman's Village are popular public waterfront viewing spots, and the official county guide notes the south jetty show is visible from nearly anywhere in Marina del Rey.",
       "Arrive early — westbound Mindanao Way closes at 5:00 PM PT and marina parking lots fill quickly."
@@ -583,7 +583,8 @@
     ],
     "image": "/images/photos/los-angeles-fireworks-01.webp",
     "latitude": 33.9784,
-    "longitude": -118.4419
+    "longitude": -118.4419,
+    "eventStatus": "cancelled"
   },
   {
     "country": "US",
@@ -1141,20 +1142,20 @@
     "endDate": "2027-01-01T00:00:00-05:00",
     "timezone": "America/New_York",
     "eventType": "nye",
-    "status": "tentative",
+    "status": "confirmed",
     "isFree": false,
     "admissionType": "paid",
-    "displayType": "hybrid",
-    "verificationStatus": "pending",
-    "officialUrl": "https://www.visitraleigh.com/event/first-night-raleigh-2027/113238/",
-    "sourceName": "Visit Raleigh / Greater Raleigh Convention and Visitors Bureau",
+    "displayType": "ball-drop",
+    "verificationStatus": "verified",
+    "officialUrl": "https://www.artsplosure.org/events",
+    "sourceName": "Artsplosure (First Night Raleigh organizer)",
     "organizer": {
       "name": "Artsplosure"
     },
-    "verifiedAt": "2026-12-20",
-    "lastUpdated": "2026-12-20",
-    "summary": "First Night Raleigh 2027 runs 2 PM to midnight on Fayetteville Street with the Raleigh Acorn Drop, and pyrotechnics remain unconfirmed by the organizer.",
-    "description": "Visit Raleigh lists First Night Raleigh 2027 for December 31, 2026 from 2 PM to midnight on Fayetteville Street, presented by Artsplosure, with adult tickets at $17.43, children $16, and children five and under free. The visitor bureau describes the night as capped off with the famous Raleigh Acorn Drop and a spectacular fireworks show. The organizer’s own published schedule, however, lists an early Acorn Drop at 7:00 PM and a late Acorn Drop at 12:00 AM alongside an early countdown and laser light show at 7:00 PM and a midnight countdown and laser light show at 12:00 AM, with no fireworks entry and no launch time. Re-checked December 20, 2026: the Visit Raleigh page still describes a spectacular fireworks show, while the Artsplosure site and its events page still list only the 7:00 PM and midnight Acorn Drops plus countdown and laser light shows, with no fireworks entry; an Artsplosure social-media lineup post reportedly adds \"Midnight Acorn Drop + Fireworks: 12:00 AM\" but could not be confirmed on the organizer's own pages. Because the official sources still disagree on whether pyrotechnics are part of the program, this listing remains tentative and no fireworks launch time is recorded.",
+    "verifiedAt": "2026-12-31",
+    "lastUpdated": "2026-12-31",
+    "summary": "First Night Raleigh 2027 runs 2 PM to midnight on Fayetteville Street with early and late Acorn Drops; the organizer says the laser light shows replace the fireworks display this year.",
+    "description": "First Night Raleigh, presented by Artsplosure, runs December 31, 2026 from 2 PM to midnight on Fayetteville Street in downtown Raleigh. The organizer's events page lists an early Acorn Drop at 7:00 PM and the late Acorn Drop at 12:00 AM, each followed by a Laser Light Show. It states that \"due to new construction in Downtown Raleigh, the Laser Light show will replace our fireworks display this year\" — no fireworks are scheduled for this edition. Tickets include access to the Acorn Drop in City Plaza, amusement rides, indoor venues, musical performances, and the Children's Celebration. Visit Raleigh's event page still describes a fireworks show, but the organizer's own page is authoritative and confirms that pyrotechnics are not part of the 2026-2027 program.",
     "viewingTips": [
       "The Acorn Drop is the confirmed centerpiece and is visible from Fayetteville Street and City Plaza; it happens twice, at 7:00 PM and again at midnight.",
       "A ticket is required for the Acorn Drop, the amusement rides, and the indoor venues — pick up credentials early to avoid the queue."
@@ -2062,7 +2063,7 @@
     "officialUrl": "https://visitwarwickri.com/event/new-years-eve-fireworks/",
     "sourceName": "Visit Warwick RI",
     "verifiedAt": "2026-12-20",
-    "lastUpdated": "2026-12-20",
+    "lastUpdated": "2026-12-31",
     "summary": "Warwick’s New Year’s Eve fireworks light up Rocky Point Park at 6:00 PM, with food trucks, festive music, and giveaways from 3:00 PM.",
     "description": "Visit Warwick’s official events calendar lists the New Year’s Eve FIREWORKS at Rocky Point Park on December 31 from 3:00 to 6:30 PM: “The event will begin at 3PM with fireworks to light the sky at 6PM.” The evening includes food trucks, festive music, giveaways, and a DJ (88.5) for those watching from their cars, on the Narragansett Bay waterfront at Rocky Point Park. It is one of the earliest fireworks of the holiday night in Rhode Island and an easy pre-midnight option for families on the Westside.",
     "viewingTips": [
@@ -2079,7 +2080,7 @@
       "Keep clear of the launch area and follow staff directions on the park grounds.",
       "Bayfront wind is chilly at dusk — dress in layers for an evening by the water."
     ],
-    "image": "/images/photos/beach-fireworks.webp",
+    "image": "/images/photos/nye-fireworks-05.webp",
     "latitude": 41.6903928,
     "longitude": -71.3662754
   },

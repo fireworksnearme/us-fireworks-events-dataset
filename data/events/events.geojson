@@ -160,7 +160,7 @@
         "fireworksAt": "2026-12-26T20:00:00-06:00",
         "endDate": "2026-12-26T20:15:00-06:00",
         "timezone": "America/Chicago",
-        "status": "confirmed",
+        "status": "past",
         "admissionType": "free",
         "isFree": true,
         "displayType": "aerial-fireworks",
@@ -228,7 +228,7 @@
         "fireworksAt": "2027-01-01T00:00:00+11:00",
         "endDate": null,
         "timezone": "Australia/Sydney",
-        "status": "confirmed",
+        "status": "past",
         "admissionType": "free",
         "isFree": true,
         "displayType": "aerial-fireworks",
@@ -636,15 +636,15 @@
         "fireworksAt": "2026-12-31T23:59:00-08:00",
         "endDate": "2027-01-01T00:09:00-08:00",
         "timezone": "America/Los_Angeles",
-        "status": "confirmed",
+        "status": "cancelled",
         "admissionType": "rsvp",
         "isFree": true,
         "displayType": "aerial-fireworks",
-        "officialUrl": "https://beaches.lacounty.gov/events/marina-del-rey-nye-fireworks-glow-party/",
+        "officialUrl": "https://beaches.lacounty.gov/2026-marina-del-rey-nye-fireworks-glow-party-canceled/",
         "sourceName": "LA County Department of Beaches and Harbors",
-        "verifiedAt": "2026-12-14",
-        "lastUpdated": "2026-12-14",
-        "summary": "LA County's free Marina del Rey NYE Fireworks & Glow Party runs 7:00 PM–midnight on December 31, 2026 at Burton Chace Park, with a 10-minute fireworks display starting at 11:59 PM PT from the south jetty."
+        "verifiedAt": "2026-12-31",
+        "lastUpdated": "2026-12-31",
+        "summary": "Canceled (Dec 29, 2026 notice): LA County canceled the Marina del Rey New Year's Eve Fireworks & Glow Party at Burton Chace Park ahead of a forecast severe weather event. No fireworks will be launched on December 31, 2026."
       }
     },
     {
@@ -1078,15 +1078,15 @@
         "fireworksAt": "2026-12-31T14:00:00-05:00",
         "endDate": "2027-01-01T00:00:00-05:00",
         "timezone": "America/New_York",
-        "status": "tentative",
+        "status": "confirmed",
         "admissionType": "paid",
         "isFree": false,
-        "displayType": "hybrid",
-        "officialUrl": "https://www.visitraleigh.com/event/first-night-raleigh-2027/113238/",
-        "sourceName": "Visit Raleigh / Greater Raleigh Convention and Visitors Bureau",
-        "verifiedAt": "2026-12-20",
-        "lastUpdated": "2026-12-20",
-        "summary": "First Night Raleigh 2027 runs 2 PM to midnight on Fayetteville Street with the Raleigh Acorn Drop, and pyrotechnics remain unconfirmed by the organizer."
+        "displayType": "ball-drop",
+        "officialUrl": "https://www.artsplosure.org/events",
+        "sourceName": "Artsplosure (First Night Raleigh organizer)",
+        "verifiedAt": "2026-12-31",
+        "lastUpdated": "2026-12-31",
+        "summary": "First Night Raleigh 2027 runs 2 PM to midnight on Fayetteville Street with early and late Acorn Drops; the organizer says the laser light shows replace the fireworks display this year."
       }
     },
     {
@@ -1765,7 +1765,7 @@
         "officialUrl": "https://visitwarwickri.com/event/new-years-eve-fireworks/",
         "sourceName": "Visit Warwick RI",
         "verifiedAt": "2026-12-20",
-        "lastUpdated": "2026-12-20",
+        "lastUpdated": "2026-12-31",
         "summary": "Warwick’s New Year’s Eve fireworks light up Rocky Point Park at 6:00 PM, with food trucks, festive music, and giveaways from 3:00 PM."
       }
     },

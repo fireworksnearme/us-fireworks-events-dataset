@@ -4,7 +4,7 @@
 
 **[Browse all Massachusetts fireworks →](https://fireworksnearme.top/en/us/ma/fireworks)**
 
-5 verified events · Last updated: 2026-12-26
+5 verified events · Last updated: 2026-12-31
 
 ---
 

@@ -4,7 +4,7 @@
 
 **[Browse all North Carolina fireworks →](https://fireworksnearme.top/en/us/nc/fireworks)**
 
-4 verified events · Last updated: 2026-12-26
+4 verified events · Last updated: 2026-12-31
 
 ---
 
@@ -39,7 +39,7 @@
 | Venue | Fayetteville Street and City Plaza, Downtown Raleigh |
 | Address | 400 Fayetteville St, Raleigh, NC 27601 |
 | Free | No |
-| Status | Tentative |
+| Status | Confirmed |
 | Coordinates | 35.7753341, -78.6399624 |
 
 **Viewing tips:**
@@ -48,7 +48,7 @@
 
 **[Full details & viewing guide →](https://fireworksnearme.top/en/us/nc/raleigh/fireworks)**
 **[This event →](https://fireworksnearme.top/en/events/raleigh-first-night-new-year-2027)**
-**[Official page →](https://www.visitraleigh.com/event/first-night-raleigh-2027/113238/)**
+**[Official page →](https://www.artsplosure.org/events)**
 
 ---
 
