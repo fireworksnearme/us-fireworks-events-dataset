@@ -4,7 +4,29 @@
 
 **[Browse all Michigan fireworks →](https://fireworksnearme.top/en/us/mi/fireworks)**
 
-1 verified event · Last updated: 2026-12-31
+2 verified events · Last updated: 2026-12-31
+
+---
+
+## Mount Clemens New Year's Eve Gala 2027
+
+| Field | Value |
+|---|---|
+| Date | December 31, 2026 at 9:30 PM EST |
+| Ends | January 1, 2027 at 12:30 AM EST |
+| Venue | Downtown Mount Clemens (Main Street) |
+| Address | Main Street, Mount Clemens, MI 48043 |
+| Free | Yes |
+| Status | Confirmed |
+| Coordinates | 42.5934, -82.8799 |
+
+**Viewing tips:**
+- The gala footprint is along Main Street in downtown Mount Clemens; the midnight show is the main fireworks display.
+- The early children's ball drop and fireworks are scheduled at 9 PM, before the gala start time.
+
+**[Full details & viewing guide →](https://fireworksnearme.top/en/us/mi/fireworks)**
+**[This event →](https://fireworksnearme.top/en/events/mount-clemens-new-years-eve-gala-2027)**
+**[Official page →](https://downtownmountclemens.org/)**
 
 ---
 

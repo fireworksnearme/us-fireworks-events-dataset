@@ -4,7 +4,7 @@
 
 **[Browse all Florida fireworks →](https://fireworksnearme.top/en/us/fl/fireworks)**
 
-17 verified events · Last updated: 2026-12-31
+20 verified events · Last updated: 2026-12-31
 
 ---
 
@@ -202,6 +202,72 @@
 **[Full details & viewing guide →](https://fireworksnearme.top/en/us/fl/sarasota/fireworks)**
 **[This event →](https://fireworksnearme.top/en/events/sarasota-pineapple-drop-new-year-2027)**
 **[Official page →](https://www.sarasotafl.gov/Events-directory/Downtown-Sarasota-New-Years-Eve-Pineapple-Drop)**
+
+---
+
+## Magic Kingdom New Year's Eve Fireworks 2027
+
+| Field | Value |
+|---|---|
+| Date | December 31, 2026 at 11:50 PM EST |
+
+| Venue | Magic Kingdom Park, Walt Disney World Resort |
+| Address | 1180 Seven Seas Dr, Lake Buena Vista, FL 32830 |
+| Free | No |
+| Status | Confirmed |
+| Coordinates | 28.4191, -81.5817 |
+
+**Viewing tips:**
+- Theme-park viewing requires a valid Magic Kingdom park ticket; check park hours and party rules before traveling.
+- The midnight show is the 11:50 PM fireworks; an earlier 6:30 PM show is also scheduled on December 30 and 31.
+
+**[Full details & viewing guide →](https://fireworksnearme.top/en/us/fl/orlando/fireworks)**
+**[This event →](https://fireworksnearme.top/en/events/orlando-disney-magic-kingdom-new-year-2027)**
+**[Official page →](https://disneyparksblog.com/wdw/new-years-eve-at-disney-world)**
+
+---
+
+## Disney's Hollywood Studios New Year's Eve Fireworks 2027
+
+| Field | Value |
+|---|---|
+| Date | December 31, 2026 at 11:57 PM EST |
+
+| Venue | Disney's Hollywood Studios |
+| Address | 351 Showbiz Blvd, Lake Buena Vista, FL 32830 |
+| Free | No |
+| Status | Confirmed |
+| Coordinates | 28.3573, -81.5606 |
+
+**Viewing tips:**
+- The fireworks finale is in front of the Chinese Theater; arrive early for a spot inside the park.
+- Kids countdowns begin at 7 PM in Pixar Plaza; valid Hollywood Studios park admission is required.
+
+**[Full details & viewing guide →](https://fireworksnearme.top/en/us/fl/orlando/fireworks)**
+**[This event →](https://fireworksnearme.top/en/events/orlando-disney-hollywood-studios-new-year-2027)**
+**[Official page →](https://disneyparksblog.com/wdw/new-years-eve-at-disney-world)**
+
+---
+
+## EPCOT New Year's Eve Fireworks 2027
+
+| Field | Value |
+|---|---|
+| Date | December 31, 2026 at 11:54 PM EST |
+
+| Venue | EPCOT |
+| Address | 200 Epcot Center Dr, Lake Buena Vista, FL 32821 |
+| Free | No |
+| Status | Confirmed |
+| Coordinates | 28.3714, -81.549 |
+
+**Viewing tips:**
+- EPCOT viewing requires a valid park ticket; the evening includes Luminous at 6:30 PM and the 11:54 PM celebration.
+- Arrive early to choose a viewing area around World Showcase Lagoon.
+
+**[Full details & viewing guide →](https://fireworksnearme.top/en/us/fl/orlando/fireworks)**
+**[This event →](https://fireworksnearme.top/en/events/orlando-disney-epcot-new-year-2027)**
+**[Official page →](https://disneyparksblog.com/wdw/new-years-eve-at-disney-world)**
 
 ---
 

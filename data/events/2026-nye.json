@@ -2930,5 +2930,495 @@
     "image": "/images/photos/citywide-fireworks-03.webp",
     "latitude": 27.336556,
     "longitude": -82.543026
+  },
+  {
+    "id": "nyc-prospect-park-nye-2026",
+    "title": "Prospect Park (Brooklyn) New Year's Eve Fireworks 2027",
+    "slug": "prospect-park-brooklyn-new-year-2027",
+    "country": "US",
+    "state": "NY",
+    "city": "Brooklyn",
+    "venue": "Grand Army Plaza, Prospect Park",
+    "address": "Grand Army Plaza, Brooklyn, NY 11238",
+    "startDate": "2026-12-31T22:00:00-05:00",
+    "fireworksAt": "2027-01-01T00:00:00-05:00",
+    "timezone": "America/New_York",
+    "eventType": "nye",
+    "status": "confirmed",
+    "isFree": true,
+    "admissionType": "free",
+    "displayType": "aerial-fireworks",
+    "verificationStatus": "verified",
+    "officialUrl": "https://www.prospectpark.org/new-years-eve-fireworks-in-prospect-park",
+    "sourceName": "Prospect Park Alliance",
+    "organizer": {
+      "name": "Prospect Park Alliance"
+    },
+    "verifiedAt": "2026-12-31",
+    "lastUpdated": "2026-12-31",
+    "summary": "Prospect Park Alliance's 46th annual New Year's Eve celebration gathers at Grand Army Plaza for live music from 10 PM and a midnight fireworks display over Prospect Park. Free, with an RSVP link on the organizer's page.",
+    "description": "Prospect Park Alliance published its New Year's Eve Fireworks in Prospect Park page on November 3, 2026 for the 46th Annual New Year's Eve Fireworks Celebration at Grand Army Plaza in Prospect Park. Live entertainment by Quintessential Playlist starts at 10 PM, followed by a fireworks display at midnight above Brooklyn's Backyard. The page tags the event free and links to an Eventbrite RSVP listing. The Alliance describes the tradition as a decades-long Brooklyn gathering and marks both the celebration's 46th anniversary and the organization's 40th anniversary. Expect heavy crowds around Grand Army Plaza, Flatbush Avenue and Eastern Parkway; arrive early and follow park and police directions.",
+    "viewingTips": [
+      "The gathering and public viewing are centered on Grand Army Plaza in Prospect Park; arrive early to find a spot.",
+      "The Alliance asks attendees to RSVP through the Eventbrite listing linked from its event page."
+    ],
+    "parkingTips": [
+      "Street parking around Grand Army Plaza and Park Slope is extremely limited on New Year's Eve; plan to walk, bike or take transit."
+    ],
+    "transitTips": [
+      "MTA subway and bus service serves Grand Army Plaza; check the MTA's holiday and late-night schedules before traveling."
+    ],
+    "safetyNotes": [
+      "Follow Prospect Park Alliance, NYPD and event-staff directions around barriers and roadway closures.",
+      "Leave personal fireworks at home; this is a public professional display."
+    ],
+    "image": "/images/photos/new-york-fireworks-02.webp",
+    "latitude": 40.6762,
+    "longitude": -73.9717
+  },
+  {
+    "id": "savannah-waterfront-nye-2026",
+    "title": "Savannah's Waterfront New Year's Eve Midnight Fireworks 2027",
+    "slug": "savannah-waterfront-new-year-2027",
+    "country": "US",
+    "state": "GA",
+    "city": "Savannah",
+    "venue": "Savannah's Waterfront (River Street)",
+    "address": "River Street, Savannah, GA 31401",
+    "startDate": "2026-12-31T23:59:00-05:00",
+    "endDate": "2027-01-01T00:09:00-05:00",
+    "fireworksAt": "2026-12-31T23:59:00-05:00",
+    "timezone": "America/New_York",
+    "eventType": "nye",
+    "status": "confirmed",
+    "isFree": true,
+    "admissionType": "unknown",
+    "displayType": "aerial-fireworks",
+    "verificationStatus": "verified",
+    "officialUrl": "https://savannahswaterfront.com/event/new-years-celebration",
+    "sourceName": "Savannah's Waterfront",
+    "organizer": {
+      "name": "Savannah's Waterfront"
+    },
+    "verifiedAt": "2026-12-31",
+    "lastUpdated": "2026-12-31",
+    "summary": "Savannah's Waterfront New Year's Eve Midnight Fireworks Show runs from 11:59 PM on December 31 to about 12:09 AM on January 1 over the Savannah River, with the city coordinating downtown road closures and rideshare zones.",
+    "description": "The official Savannah's Waterfront calendar lists its New Year's Eve Midnight Fireworks Show for December 31, 2026 from 11:59 PM to January 1, 2027 at 12:09 AM, with restaurants, bars and hotels along the riverfront hosting live music, dining and celebrations through the evening. The City of Savannah's December 30, 2026 notice says the celebration begins at 11:59 PM in downtown Savannah. Parking on Congress Street and St. Julian Street is restricted from noon December 31 through 4 AM January 1. River Street and its ramps close to vehicles during the afternoon closure window through 4 AM, and Congress Street and St. Julian Street close from 8 PM to 4 AM. The city established two rideshare zones, Indian Street (blue) and Johnson Square (purple), and warns that vehicles left in no-parking zones will be towed.",
+    "viewingTips": [
+      "The show is centered on Savannah's Waterfront along River Street; plan to watch from the public riverfront and nearby squares.",
+      "Expect heavy pedestrian traffic downtown before and after midnight."
+    ],
+    "parkingTips": [
+      "Parking on Congress Street and St. Julian Street is restricted from noon December 31 through 4 AM January 1; vehicles in no-parking zones will be towed.",
+      "Use the city's designated rideshare zones: Indian Street (blue) and Johnson Square (purple)."
+    ],
+    "transitTips": [
+      "Use the city-designated rideshare pick-up and drop-off zones at Indian Street and Johnson Square rather than stopping inside the riverfront closure area."
+    ],
+    "safetyNotes": [
+      "Follow Savannah police, traffic and event-staff directions; River Street and its ramps close to vehicles beginning in the afternoon closure window on December 31."
+    ],
+    "image": "/images/photos/citywide-fireworks-05.webp",
+    "latitude": 32.081,
+    "longitude": -81.0905
+  },
+  {
+    "id": "honolulu-waikiki-nye-2026",
+    "title": "Waikiki New Year's Eve Fireworks 2027",
+    "slug": "honolulu-waikiki-new-year-2027",
+    "country": "US",
+    "state": "HI",
+    "city": "Honolulu",
+    "venue": "Waikiki Beach (offshore barge)",
+    "address": "Waikiki Beach, Honolulu, HI 96815",
+    "startDate": "2027-01-01T00:00:00-10:00",
+    "endDate": "2027-01-01T00:10:00-10:00",
+    "fireworksAt": "2027-01-01T00:00:00-10:00",
+    "timezone": "Pacific/Honolulu",
+    "eventType": "nye",
+    "status": "confirmed",
+    "isFree": true,
+    "admissionType": "free",
+    "displayType": "aerial-fireworks",
+    "verificationStatus": "verified",
+    "officialUrl": "https://waikikiimprovement.com/events",
+    "sourceName": "Waikiki Improvement Association",
+    "organizer": {
+      "name": "Waikiki Improvement Association"
+    },
+    "verifiedAt": "2026-12-31",
+    "lastUpdated": "2026-12-31",
+    "summary": "The Waikiki Improvement Association's 2027 Waikiki New Year's Eve Fireworks launches at midnight from a barge off Waikiki Beach; the 10-minute display is free to watch from the shoreline.",
+    "description": "The Waikiki Improvement Association's events page announces that the 2027 Waikiki New Year's Fireworks is on, saying it will welcome 2027 with a fireworks display sponsored by its members and presented with the Hawaii Tourism Authority, Hyatt Regency Waikiki Beach Resort & Spa, the City and County of Honolulu and Aloha Festivals. Hawaii Public Radio's December 30, 2026 guide lists the show for December 31, 2026 at midnight, launched from a barge off Waikiki Beach, with free viewing along the Waikiki shoreline and a display lasting about 10 minutes. Spectators should check the organizer's page for weather updates and follow Honolulu police and event staff along the beachfront.",
+    "viewingTips": [
+      "Free viewing along the Waikiki shoreline; arrive early and expect large crowds.",
+      "The fireworks are fired from an offshore barge, not a land launch site."
+    ],
+    "parkingTips": [
+      "Waikiki parking is limited; use public transit or walk from nearby hotels."
+    ],
+    "transitTips": [
+      "TheBus and Waikiki routes serve the area; check holiday and late-night schedules before traveling."
+    ],
+    "safetyNotes": [
+      "Follow Honolulu police and event-staff directions; do not enter closed beach or ocean areas."
+    ],
+    "image": "/images/photos/nye-fireworks-03.webp",
+    "latitude": 21.2741,
+    "longitude": -157.8243
+  },
+  {
+    "id": "ewa-beach-wai-kai-nye-2026",
+    "title": "Wai Kai New Year's Eve Fireworks 2027",
+    "slug": "ewa-beach-wai-kai-new-year-2027",
+    "country": "US",
+    "state": "HI",
+    "city": "Ewa Beach",
+    "venue": "Wai Kai (Wai Kai Lagoon)",
+    "address": "91-1621 Keoneula Blvd, Ewa Beach, HI 96706",
+    "startDate": "2026-12-31T20:00:00-10:00",
+    "endDate": "2027-01-01T01:00:00-10:00",
+    "fireworksAt": "2027-01-01T00:00:00-10:00",
+    "timezone": "Pacific/Honolulu",
+    "eventType": "nye",
+    "status": "confirmed",
+    "isFree": true,
+    "admissionType": "free",
+    "displayType": "aerial-fireworks",
+    "verificationStatus": "verified",
+    "officialUrl": "https://waikai.com/events/new-years-eve",
+    "sourceName": "Wai Kai",
+    "organizer": {
+      "name": "Wai Kai"
+    },
+    "verifiedAt": "2026-12-31",
+    "lastUpdated": "2026-12-31",
+    "summary": "Wai Kai's New Year's Eve Party runs 8 PM–1 AM at its Ewa Beach lagoon, with free general admission and fireworks over the Wai Kai Lagoon at midnight.",
+    "description": "Wai Kai's official New Year's Eve Party page advertises live music, entertainment and exclusive VIP experiences at the Ewa Beach lagoon property, with the countdown to midnight and 'Midnight Fireworks Over the Wai Kai Lagoon.' The page states that no tickets are required for general access to the event lawn live music and property, and that cabana and VIP reservations are optional. Hawaii Public Radio's December 30, 2026 guide lists the event for December 31 from 8 PM to 1 AM, open to all ages, with live entertainment from 8 PM leading to fireworks at midnight.",
+    "viewingTips": [
+      "General access to the event lawn and property is free; cabana and VIP reservations are optional.",
+      "The midnight fireworks are launched over the Wai Kai Lagoon."
+    ],
+    "parkingTips": [
+      "The venue is at 91-1621 Keoneula Blvd in Ewa Beach; see the official event page for parking and arrival details."
+    ],
+    "transitTips": [
+      "Check local bus and rideshare options to Ewa Beach and allow extra time for the midnight crowd."
+    ],
+    "safetyNotes": [
+      "Follow event-staff instructions around the lagoon and keep children close at the water edge."
+    ],
+    "image": "/images/photos/beach-fireworks.webp",
+    "latitude": 21.3154,
+    "longitude": -158.0315
+  },
+  {
+    "id": "wailea-beach-nye-2026",
+    "title": "Wailea Beach New Year's Eve Fireworks 2027",
+    "slug": "wailea-beach-new-year-2027",
+    "country": "US",
+    "state": "HI",
+    "city": "Wailea",
+    "venue": "Wailea Beach",
+    "address": "Wailea Beach, Wailea, HI 96753",
+    "startDate": "2027-01-01T00:00:00-10:00",
+    "endDate": "2027-01-01T00:10:00-10:00",
+    "fireworksAt": "2027-01-01T00:00:00-10:00",
+    "timezone": "Pacific/Honolulu",
+    "eventType": "nye",
+    "status": "confirmed",
+    "isFree": true,
+    "admissionType": "free",
+    "displayType": "aerial-fireworks",
+    "verificationStatus": "verified",
+    "officialUrl": "https://www.grandwailea.com/festive",
+    "sourceName": "Grand Wailea / Wailea Community Association",
+    "organizer": {
+      "name": "Wailea Community Association"
+    },
+    "verifiedAt": "2026-12-31",
+    "lastUpdated": "2026-12-31",
+    "summary": "Grand Wailea and the Wailea Community Association present a 10-minute fireworks display over Wailea Beach at midnight on December 31; free viewing from Wailea Beach.",
+    "description": "Grand Wailea's Festive page lists NYE Movie Night & Fireworks, with two family-friendly movie showings leading up to a midnight countdown and a 10-minute fireworks display in partnership with the Wailea Community Association, steps from the resort over Wailea Beach. Hawaii Public Radio's December 30, 2026 guide puts the show at midnight on December 31 and says the fireworks can be viewed for free from Wailea Beach; the movie showings are available to registered Grand Wailea guests. The fireworks are launched over Wailea Beach.",
+    "viewingTips": [
+      "Free public viewing from Wailea Beach; the Grand Wailea movie showings are reserved for registered resort guests.",
+      "The fireworks are launched over Wailea Beach at midnight local time."
+    ],
+    "parkingTips": [
+      "Wailea Beach parking is limited; follow posted resort and public parking rules."
+    ],
+    "transitTips": [
+      "Check local shuttle, bus and rideshare options to Wailea and allow extra time for the holiday crowd."
+    ],
+    "safetyNotes": [
+      "Follow hotel and event-staff directions; stay off closed paths and keep clear of the shoreline launch perimeter."
+    ],
+    "image": "/images/photos/nye-fireworks-02.webp",
+    "latitude": 20.6826,
+    "longitude": -156.4431
+  },
+  {
+    "id": "anchorage-nye-2026",
+    "title": "Anchorage New Year's Eve Fireworks 2027",
+    "slug": "anchorage-new-year-2027",
+    "country": "US",
+    "state": "AK",
+    "city": "Anchorage",
+    "venue": "Chinook Lot (3rd Ave & E St)",
+    "address": "Chinook Lot, 3rd Ave & E St, Anchorage, AK 99501",
+    "startDate": "2026-12-31T19:00:00-09:00",
+    "endDate": "2026-12-31T21:00:00-09:00",
+    "fireworksAt": "2026-12-31T20:00:00-09:00",
+    "timezone": "America/Anchorage",
+    "eventType": "nye",
+    "status": "confirmed",
+    "isFree": true,
+    "admissionType": "free",
+    "displayType": "aerial-fireworks",
+    "verificationStatus": "verified",
+    "officialUrl": "https://www.easyparkalaska.com/post/new-years-eve-parking-advisory-chinook-lot-closure---december-31",
+    "sourceName": "EasyPark Alaska (with Anchorage Downtown Partnership)",
+    "organizer": {
+      "name": "EasyPark Alaska"
+    },
+    "verifiedAt": "2026-12-31",
+    "lastUpdated": "2026-12-31",
+    "summary": "Anchorage's free New Year's Eve Celebration & Fireworks runs 7–9 PM at the Chinook Lot on 3rd Avenue and E Street, with fireworks at 8 PM, live music, sledding and fire dancers.",
+    "description": "EasyPark's New Year's Eve page says it presents Anchorage's annual New Year's Eve Celebration & Fireworks in downtown Anchorage, a free community celebration on Thursday, December 31 from 7 to 9 PM at the Chinook Lot on 3rd Avenue and E Street. The schedule includes a spectacular fireworks display at 8 PM, live music by Raised by Elephants, a sledding hill, food trucks, a cold beer and hot toddy garden, and fire dancers. EasyPark thanks the Alaska Railroad, Atwood Foundation and Anchorage Downtown Partnership for helping bring the event together. The Chinook Lot is closed to vehicles from midnight through 11 PM on December 31; monthly permit holders are directed to the Coho Lot or the 5th & B Street garage.",
+    "viewingTips": [
+      "The celebration is at the Chinook Lot at 3rd Avenue and E Street; the fireworks launch at 8 PM.",
+      "Arrive early: the lot is closed to vehicles all day and the downtown crowd builds before the 8 PM show."
+    ],
+    "parkingTips": [
+      "Chinook Lot is closed to vehicles all day December 31; monthly permit holders may use the Coho Lot or the 5th & B Street garage.",
+      "Use downtown public parking or rideshare and walk to the lot."
+    ],
+    "transitTips": [
+      "Use local transit, rideshare or walking within downtown Anchorage; check holiday schedules and road conditions."
+    ],
+    "safetyNotes": [
+      "Dress for sub-freezing temperatures and follow event staff around the launch site."
+    ],
+    "image": "/images/photos/citywide-fireworks-04.webp",
+    "latitude": 61.2193,
+    "longitude": -149.8913
+  },
+  {
+    "id": "orlando-disney-magic-kingdom-nye-2026",
+    "title": "Magic Kingdom New Year's Eve Fireworks 2027",
+    "slug": "orlando-disney-magic-kingdom-new-year-2027",
+    "country": "US",
+    "state": "FL",
+    "city": "Orlando",
+    "venue": "Magic Kingdom Park, Walt Disney World Resort",
+    "address": "1180 Seven Seas Dr, Lake Buena Vista, FL 32830",
+    "startDate": "2026-12-31T23:50:00-05:00",
+    "fireworksAt": "2026-12-31T23:50:00-05:00",
+    "timezone": "America/New_York",
+    "eventType": "nye",
+    "status": "confirmed",
+    "isFree": false,
+    "admissionType": "paid",
+    "displayType": "aerial-fireworks",
+    "verificationStatus": "verified",
+    "officialUrl": "https://disneyparksblog.com/wdw/new-years-eve-at-disney-world",
+    "sourceName": "Disney Parks Blog (Walt Disney World)",
+    "organizer": {
+      "name": "Walt Disney World Resort"
+    },
+    "verifiedAt": "2026-12-31",
+    "lastUpdated": "2026-12-31",
+    "summary": "Walt Disney World's Magic Kingdom stages New Year's Eve fireworks on December 30 and 31, 2026 at 6:30 PM and 11:50 PM; valid park admission is required.",
+    "description": "The Disney Parks Blog's December 25, 2026 New Year's Eve guide says Magic Kingdom guests can enjoy fireworks on both December 30 and 31 at 6:30 PM and 11:50 PM while the resort rings in 2027. The same guide covers the other parks: Hollywood Studios ends the night with a countdown and fireworks finale at 11:57 PM, and EPCOT presents Luminous: The Symphony of Us at 6:30 PM followed by Cheers to the New Year: A Sparkling Celebration at 11:54 PM. Magic Kingdom viewing requires valid park admission; confirm park hours, ticketing and any event restrictions on the official Disney World site before traveling.",
+    "viewingTips": [
+      "Theme-park viewing requires a valid Magic Kingdom park ticket; check park hours and party rules before traveling.",
+      "The midnight show is the 11:50 PM fireworks; an earlier 6:30 PM show is also scheduled on December 30 and 31."
+    ],
+    "parkingTips": [
+      "Use official Walt Disney World parking or resort transportation; allow extra time for holiday traffic."
+    ],
+    "transitTips": [
+      "Resort monorail, ferry and bus service are available to Magic Kingdom; check Disney transportation hours on event day."
+    ],
+    "safetyNotes": [
+      "Follow Disney cast-member directions and park rules; stay behind designated viewing barriers."
+    ],
+    "image": "/images/photos/festival-fireworks.webp",
+    "latitude": 28.4191,
+    "longitude": -81.5817
+  },
+  {
+    "id": "orlando-disney-hollywood-studios-nye-2026",
+    "title": "Disney's Hollywood Studios New Year's Eve Fireworks 2027",
+    "slug": "orlando-disney-hollywood-studios-new-year-2027",
+    "country": "US",
+    "state": "FL",
+    "city": "Orlando",
+    "venue": "Disney's Hollywood Studios",
+    "address": "351 Showbiz Blvd, Lake Buena Vista, FL 32830",
+    "startDate": "2026-12-31T23:57:00-05:00",
+    "fireworksAt": "2026-12-31T23:57:00-05:00",
+    "timezone": "America/New_York",
+    "eventType": "nye",
+    "status": "confirmed",
+    "isFree": false,
+    "admissionType": "paid",
+    "displayType": "aerial-fireworks",
+    "verificationStatus": "verified",
+    "officialUrl": "https://disneyparksblog.com/wdw/new-years-eve-at-disney-world",
+    "sourceName": "Disney Parks Blog (Walt Disney World)",
+    "organizer": {
+      "name": "Walt Disney World Resort"
+    },
+    "verifiedAt": "2026-12-31",
+    "lastUpdated": "2026-12-31",
+    "summary": "Disney's Hollywood Studios marks New Year's Eve with hourly kids' countdowns from 7 PM and a countdown and fireworks finale at 11:57 PM on December 31; park admission required.",
+    "description": "The Disney Parks Blog's December 25, 2026 New Year's Eve guide says Disney's Hollywood Studios rings in the new year before the clock strikes midnight, with special kids' countdowns every hour beginning at 7 PM in Pixar Plaza and a countdown and fireworks finale at 11:57 PM in front of the Chinese Theater. The park also hosts its Jollywood Nights entertainment during the holiday season. Attendance requires valid park admission to Disney's Hollywood Studios; check park hours, ticketing and event details on the official Walt Disney World site before traveling.",
+    "viewingTips": [
+      "The fireworks finale is in front of the Chinese Theater; arrive early for a spot inside the park.",
+      "Kids countdowns begin at 7 PM in Pixar Plaza; valid Hollywood Studios park admission is required."
+    ],
+    "parkingTips": [
+      "Use official Walt Disney World parking or resort transportation; allow extra time for holiday traffic."
+    ],
+    "transitTips": [
+      "Disney bus, Skyliner and other resort transportation options serve Hollywood Studios; check event-day hours."
+    ],
+    "safetyNotes": [
+      "Follow Disney cast-member directions and park rules; stay behind designated viewing barriers."
+    ],
+    "image": "/images/photos/family-fireworks.webp",
+    "latitude": 28.3573,
+    "longitude": -81.5606
+  },
+  {
+    "id": "orlando-disney-epcot-nye-2026",
+    "title": "EPCOT New Year's Eve Fireworks 2027",
+    "slug": "orlando-disney-epcot-new-year-2027",
+    "country": "US",
+    "state": "FL",
+    "city": "Orlando",
+    "venue": "EPCOT",
+    "address": "200 Epcot Center Dr, Lake Buena Vista, FL 32821",
+    "startDate": "2026-12-31T23:54:00-05:00",
+    "fireworksAt": "2026-12-31T23:54:00-05:00",
+    "timezone": "America/New_York",
+    "eventType": "nye",
+    "status": "confirmed",
+    "isFree": false,
+    "admissionType": "paid",
+    "displayType": "aerial-fireworks",
+    "verificationStatus": "verified",
+    "officialUrl": "https://disneyparksblog.com/wdw/new-years-eve-at-disney-world",
+    "sourceName": "Disney Parks Blog (Walt Disney World)",
+    "organizer": {
+      "name": "Walt Disney World Resort"
+    },
+    "verifiedAt": "2026-12-31",
+    "lastUpdated": "2026-12-31",
+    "summary": "EPCOT's New Year's Eve lineup includes Luminous: The Symphony of Us at 6:30 PM and Cheers to the New Year: A Sparkling Celebration at 11:54 PM on December 31; park admission required.",
+    "description": "The Disney Parks Blog's December 25, 2026 New Year's Eve guide says EPCOT presents Luminous: The Symphony of Us beginning at 6:30 PM, followed by Cheers to the New Year: A Sparkling Celebration at 11:54 PM. The celebration is part of the resort-wide New Year's Eve lineup, which also includes Magic Kingdom fireworks at 6:30 PM and 11:50 PM on December 30 and 31 and a Hollywood Studios countdown and fireworks finale at 11:57 PM. Attendance requires valid EPCOT park admission; check park hours, ticketing and event details on the official Walt Disney World site before traveling.",
+    "viewingTips": [
+      "EPCOT viewing requires a valid park ticket; the evening includes Luminous at 6:30 PM and the 11:54 PM celebration.",
+      "Arrive early to choose a viewing area around World Showcase Lagoon."
+    ],
+    "parkingTips": [
+      "Use official Walt Disney World parking or resort transportation; allow extra time for holiday traffic."
+    ],
+    "transitTips": [
+      "Disney bus, monorail and Skyliner service options serve EPCOT; check event-day transportation hours."
+    ],
+    "safetyNotes": [
+      "Follow Disney cast-member directions and park rules; stay behind designated viewing barriers."
+    ],
+    "image": "/images/photos/nye-fireworks-04.webp",
+    "latitude": 28.3714,
+    "longitude": -81.549
+  },
+  {
+    "id": "mount-clemens-nye-gala-2026",
+    "title": "Mount Clemens New Year's Eve Gala 2027",
+    "slug": "mount-clemens-new-years-eve-gala-2027",
+    "country": "US",
+    "state": "MI",
+    "city": "Mount Clemens",
+    "venue": "Downtown Mount Clemens (Main Street)",
+    "address": "Main Street, Mount Clemens, MI 48043",
+    "startDate": "2026-12-31T21:30:00-05:00",
+    "endDate": "2027-01-01T00:30:00-05:00",
+    "fireworksAt": "2027-01-01T00:00:00-05:00",
+    "timezone": "America/Detroit",
+    "eventType": "nye",
+    "status": "confirmed",
+    "isFree": true,
+    "admissionType": "unknown",
+    "displayType": "aerial-fireworks",
+    "verificationStatus": "verified",
+    "officialUrl": "https://downtownmountclemens.org/",
+    "sourceName": "Downtown Mount Clemens (DDA)",
+    "organizer": {
+      "name": "Downtown Mount Clemens DDA"
+    },
+    "verifiedAt": "2026-12-31",
+    "lastUpdated": "2026-12-31",
+    "summary": "Mount Clemens' New Year's Eve Gala begins at 9:30 PM on Main Street, with a 9 PM children's ball drop and early fireworks plus a big midnight fireworks show to welcome 2027.",
+    "description": "Downtown Mount Clemens' official events page lists the Mount Clemens New Year's Eve Gala for December 31, 2026 from 9:30 PM to 12:30 AM on Main Street, promoting metro Detroit's best New Year's Eve fireworks show plus entertainment, dining and shopping. WXYZ's December 30, 2026 report details the city schedule: New Year's Eve Kids Night at the Discovery Center runs 4 to 8:30 PM, a children's ball drop and first fireworks show take place at 9 PM, live entertainment including a DJ and circus-style performances continues from 10 PM, and a big fireworks show fires at midnight. The page and the news report describe the same downtown gala.",
+    "viewingTips": [
+      "The gala footprint is along Main Street in downtown Mount Clemens; the midnight show is the main fireworks display.",
+      "The early children's ball drop and fireworks are scheduled at 9 PM, before the gala start time."
+    ],
+    "parkingTips": [
+      "Check downtown Mount Clemens parking and street-closure notices before driving; Main Street hosts the event footprint."
+    ],
+    "transitTips": [
+      "Use public parking outside the Main Street footprint or rideshare and walk in; expect heavy foot traffic after midnight."
+    ],
+    "safetyNotes": [
+      "Follow city, police and event-staff directions; expect heavy foot traffic on Main Street."
+    ],
+    "image": "/images/photos/citywide-fireworks-06.webp",
+    "latitude": 42.5934,
+    "longitude": -82.8799
+  },
+  {
+    "id": "folly-beach-nye-2026",
+    "title": "Folly Beach New Year's Eve Fireworks 2027",
+    "slug": "folly-beach-new-years-eve-fireworks-2027",
+    "country": "US",
+    "state": "SC",
+    "city": "Folly Beach",
+    "venue": "Folly Beach (Center Street & beachfront)",
+    "address": "Center Street, Folly Beach, SC 29439",
+    "startDate": "2026-12-31T20:00:00-05:00",
+    "fireworksAt": "2026-12-31T20:00:00-05:00",
+    "timezone": "America/New_York",
+    "eventType": "nye",
+    "status": "confirmed",
+    "isFree": true,
+    "admissionType": "unknown",
+    "displayType": "aerial-fireworks",
+    "verificationStatus": "verified",
+    "officialUrl": "https://visitfolly.com/festival/new-years-eve/",
+    "sourceName": "Visit Folly Beach (official visitor site)",
+    "verifiedAt": "2026-12-31",
+    "lastUpdated": "2026-12-31",
+    "summary": "Folly Beach's annual New Year's Eve Fireworks Show starts at 8 PM on December 31 above the beach; viewing from the beach and Center Street, with the Flip-Flop Drop at midnight.",
+    "description": "Visit Folly Beach's official New Year's Eve page lists Folly's annual New Year's Eve Fireworks Show for Thursday, December 31, 2026 at 8:00 PM, with viewing along the beach and throughout Center Street. The page says Center Street closes to vehicle traffic at 10 PM, and at midnight the giant flip-flops descend during the Folly Beach Flip-Flop Drop. Visitors are asked to celebrate responsibly and remove trash to protect the beach and wildlife.",
+    "viewingTips": [
+      "Viewing is available along the beach and through Center Street; the fireworks show starts at 8 PM.",
+      "Center Street closes to vehicle traffic at 10 PM before the midnight Flip-Flop Drop."
+    ],
+    "parkingTips": [
+      "Folly Beach street parking is limited on New Year's Eve; arrive early and follow posted beach and town parking rules."
+    ],
+    "transitTips": [
+      "Check local transit and rideshare options to Folly Beach and allow extra time for the evening crowds."
+    ],
+    "safetyNotes": [
+      "Follow town and event-staff directions, and take all trash with you to protect the beach and wildlife."
+    ],
+    "image": "/images/photos/waterfront-fireworks.webp",
+    "latitude": 32.6583,
+    "longitude": -79.9424
   }
 ]

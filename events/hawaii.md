@@ -4,7 +4,73 @@
 
 **[Browse all Hawaii fireworks →](https://fireworksnearme.top/en/us/hi/fireworks)**
 
-2 verified events · Last updated: 2026-12-31
+5 verified events · Last updated: 2026-12-31
+
+---
+
+## Waikiki New Year's Eve Fireworks 2027
+
+| Field | Value |
+|---|---|
+| Date | January 1, 2027 at 12:00 AM HST |
+| Ends | January 1, 2027 at 12:10 AM HST |
+| Venue | Waikiki Beach (offshore barge) |
+| Address | Waikiki Beach, Honolulu, HI 96815 |
+| Free | Yes |
+| Status | Confirmed |
+| Coordinates | 21.2741, -157.8243 |
+
+**Viewing tips:**
+- Free viewing along the Waikiki shoreline; arrive early and expect large crowds.
+- The fireworks are fired from an offshore barge, not a land launch site.
+
+**[Full details & viewing guide →](https://fireworksnearme.top/en/us/hi/fireworks)**
+**[This event →](https://fireworksnearme.top/en/events/honolulu-waikiki-new-year-2027)**
+**[Official page →](https://waikikiimprovement.com/events)**
+
+---
+
+## Wai Kai New Year's Eve Fireworks 2027
+
+| Field | Value |
+|---|---|
+| Date | December 31, 2026 at 8:00 PM HST |
+| Ends | January 1, 2027 at 1:00 AM HST |
+| Venue | Wai Kai (Wai Kai Lagoon) |
+| Address | 91-1621 Keoneula Blvd, Ewa Beach, HI 96706 |
+| Free | Yes |
+| Status | Confirmed |
+| Coordinates | 21.3154, -158.0315 |
+
+**Viewing tips:**
+- General access to the event lawn and property is free; cabana and VIP reservations are optional.
+- The midnight fireworks are launched over the Wai Kai Lagoon.
+
+**[Full details & viewing guide →](https://fireworksnearme.top/en/us/hi/fireworks)**
+**[This event →](https://fireworksnearme.top/en/events/ewa-beach-wai-kai-new-year-2027)**
+**[Official page →](https://waikai.com/events/new-years-eve)**
+
+---
+
+## Wailea Beach New Year's Eve Fireworks 2027
+
+| Field | Value |
+|---|---|
+| Date | January 1, 2027 at 12:00 AM HST |
+| Ends | January 1, 2027 at 12:10 AM HST |
+| Venue | Wailea Beach |
+| Address | Wailea Beach, Wailea, HI 96753 |
+| Free | Yes |
+| Status | Confirmed |
+| Coordinates | 20.6826, -156.4431 |
+
+**Viewing tips:**
+- Free public viewing from Wailea Beach; the Grand Wailea movie showings are reserved for registered resort guests.
+- The fireworks are launched over Wailea Beach at midnight local time.
+
+**[Full details & viewing guide →](https://fireworksnearme.top/en/us/hi/fireworks)**
+**[This event →](https://fireworksnearme.top/en/events/wailea-beach-new-year-2027)**
+**[Official page →](https://www.grandwailea.com/festive)**
 
 ---
 

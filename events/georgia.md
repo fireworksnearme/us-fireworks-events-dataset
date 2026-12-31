@@ -4,7 +4,7 @@
 
 **[Browse all Georgia fireworks →](https://fireworksnearme.top/en/us/ga/fireworks)**
 
-5 verified events · Last updated: 2026-12-31
+6 verified events · Last updated: 2026-12-31
 
 ---
 
@@ -27,6 +27,28 @@
 **[Full details & viewing guide →](https://fireworksnearme.top/en/us/ga/atlanta/fireworks)**
 **[This event →](https://fireworksnearme.top/en/events/atlanta-peach-drop-new-year-2027)**
 **[Official page →](https://www.atlantaga.gov/Home/Components/News/News/16848/1338)**
+
+---
+
+## Savannah's Waterfront New Year's Eve Midnight Fireworks 2027
+
+| Field | Value |
+|---|---|
+| Date | December 31, 2026 at 11:59 PM EST |
+| Ends | January 1, 2027 at 12:09 AM EST |
+| Venue | Savannah's Waterfront (River Street) |
+| Address | River Street, Savannah, GA 31401 |
+| Free | Yes |
+| Status | Confirmed |
+| Coordinates | 32.081, -81.0905 |
+
+**Viewing tips:**
+- The show is centered on Savannah's Waterfront along River Street; plan to watch from the public riverfront and nearby squares.
+- Expect heavy pedestrian traffic downtown before and after midnight.
+
+**[Full details & viewing guide →](https://fireworksnearme.top/en/us/ga/savannah/fireworks)**
+**[This event →](https://fireworksnearme.top/en/events/savannah-waterfront-new-year-2027)**
+**[Official page →](https://savannahswaterfront.com/event/new-years-celebration)**
 
 ---
 

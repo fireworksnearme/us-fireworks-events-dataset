@@ -4,7 +4,7 @@
 
 **[Browse all New York fireworks →](https://fireworksnearme.top/en/us/ny/fireworks)**
 
-8 verified events · Last updated: 2026-12-31
+9 verified events · Last updated: 2026-12-31
 
 ---
 
@@ -49,6 +49,28 @@
 **[Full details & viewing guide →](https://fireworksnearme.top/en/us/ny/fireworks)**
 **[This event →](https://fireworksnearme.top/en/events/buffalo-electric-tower-new-year-2027)**
 **[Official page →](https://buffalopal.com/new-years-eve-ball-drop/)**
+
+---
+
+## Prospect Park (Brooklyn) New Year's Eve Fireworks 2027
+
+| Field | Value |
+|---|---|
+| Date | December 31, 2026 at 10:00 PM EST |
+
+| Venue | Grand Army Plaza, Prospect Park |
+| Address | Grand Army Plaza, Brooklyn, NY 11238 |
+| Free | Yes |
+| Status | Confirmed |
+| Coordinates | 40.6762, -73.9717 |
+
+**Viewing tips:**
+- The gathering and public viewing are centered on Grand Army Plaza in Prospect Park; arrive early to find a spot.
+- The Alliance asks attendees to RSVP through the Eventbrite listing linked from its event page.
+
+**[Full details & viewing guide →](https://fireworksnearme.top/en/us/ny/fireworks)**
+**[This event →](https://fireworksnearme.top/en/events/prospect-park-brooklyn-new-year-2027)**
+**[Official page →](https://www.prospectpark.org/new-years-eve-fireworks-in-prospect-park)**
 
 ---
 

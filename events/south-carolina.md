@@ -4,7 +4,29 @@
 
 **[Browse all South Carolina fireworks →](https://fireworksnearme.top/en/us/sc/fireworks)**
 
-1 verified event · Last updated: 2026-12-31
+2 verified events · Last updated: 2026-12-31
+
+---
+
+## Folly Beach New Year's Eve Fireworks 2027
+
+| Field | Value |
+|---|---|
+| Date | December 31, 2026 at 8:00 PM EST |
+
+| Venue | Folly Beach (Center Street & beachfront) |
+| Address | Center Street, Folly Beach, SC 29439 |
+| Free | Yes |
+| Status | Confirmed |
+| Coordinates | 32.6583, -79.9424 |
+
+**Viewing tips:**
+- Viewing is available along the beach and through Center Street; the fireworks show starts at 8 PM.
+- Center Street closes to vehicle traffic at 10 PM before the midnight Flip-Flop Drop.
+
+**[Full details & viewing guide →](https://fireworksnearme.top/en/us/sc/fireworks)**
+**[This event →](https://fireworksnearme.top/en/events/folly-beach-new-years-eve-fireworks-2027)**
+**[Official page →](https://visitfolly.com/festival/new-years-eve/)**
 
 ---
 
